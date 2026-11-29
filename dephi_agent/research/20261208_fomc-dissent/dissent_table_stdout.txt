@@ -1,0 +1,64 @@
+20190130 True 10-0 0   10
+20190320 True 10-0 0   10
+20190501 True 10-0 0   10
+20190619 True 9-1 1 James Bullard lower 10
+20190731 True 8-2 2 Esther L. George|Eric S. Rosengren maintain 10
+20190918 True 6-3 3 James Bullard|Esther L. George|Eric S. Rosengren lower;maintain 9
+20191030 True 8-2 2 Esther L. George|Eric S. Rosengren maintain 10
+20191211 True 10-0 0   10
+20200129 True 10-0 0   10
+20200303 False 10-0 0   10
+20200315 False 9-1 1 Loretta J. Mester  10
+20200429 True 10-0 0   10
+20200610 True 10-0 0   10
+20200729 True 10-0 0   10
+20200916 True 8-2 2 Robert S. Kaplan|Neel Kashkari maintain 10
+20201105 True 10-0 0   10
+20201216 True 10-0 0   10
+20210127 True 11-0 0   11
+20210317 True 11-0 0   11
+20210428 True 11-0 0   11
+20210616 True 11-0 0   11
+20210728 True 11-0 0   11
+20210922 True 11-0 0   11
+20211103 True 11-0 0   11
+20211215 True 11-0 0   11
+20220126 True 9-0 0   9
+20220316 True 8-1 1 James Bullard raise 9
+20220504 True 9-0 0   9
+20220615 True 10-1 1 Esther L. George raise 11
+20220727 True 12-0 0   12
+20220921 True 12-0 0   12
+20221102 True 12-0 0   12
+20221214 True 12-0 0   12
+20230201 True 12-0 0   12
+20230322 True 11-0 0   11
+20230503 True 11-0 0   11
+20230614 True 11-0 0   11
+20230726 True 11-0 0   11
+20230920 True 12-0 0   12
+20231101 True 12-0 0   12
+20231213 True 12-0 0   12
+20240131 True 12-0 0   12
+20240320 True 12-0 0   12
+20240501 True 12-0 0   12
+20240612 True 12-0 0   12
+20240731 True 12-0 0   12
+20240918 True 11-1 1 Michelle W. Bowman lower 12
+20241107 True 12-0 0   12
+20241218 True 11-1 1 Beth M. Hammack maintain 12
+20250129 True 12-0 0   12
+20250319 True 11-1 1 Christopher J. Waller  12
+20250507 True 12-0 0   12
+20250618 True 12-0 0   12
+20250730 True 9-2 2 Michelle W. Bowman|Christopher J. Waller lower 11
+20250917 True 11-1 1 Stephen I. Miran lower 12
+20251029 True 10-2 2 Stephen I. Miran|Jeffrey R. Schmid lower 12
+20251210 True 9-3 3 Stephen I. Miran|Austan D. Goolsbee|Jeffrey R. Schmid lower 12
+20260128 True 10-2 2 Stephen I. Miran|Christopher J. Waller lower 12
+20260318 True 11-1 1 Stephen I. Miran lower 12
+20260429 True 8-4 4 Stephen I. Miran|Beth M. Hammack|Neel Kashkari|Lorie K. Logan lower;maintain 12
+20260617 True 12-0 0   12
+20260729 True 9-3 3 Beth M. Hammack|Neel Kashkari|Lorie K. Logan raise 12
+20260916 True 12-0 0   12
+20261028 True 10-2 2 Lisa D. Cook|Beth M. Hammack raise 12

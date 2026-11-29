@@ -1,0 +1,16 @@
+Fact and date:
+Elections Canada's confirmed candidate list for the Rosemont–La Petite-Patrie by-election ("issued on Wednesday, November 18, 2026", read 2026-11-29 05:43 UTC) lists eight candidates: Pierre Céré (NDP), Alexandre Curzi (Bloc Québécois), Jean-Sébastien Vallée (Liberal), Osmar Llanos Martinez (Conservative), Yahia Ghzala (Green), Ingénieur Hu, François Tessier and Philippe Tessier. Alexandre Boulerice, who won the seat for the NDP at the April 28, 2025 general election, is not on the list. Elections Canada's official voting results for that election give Boulerice 24,358 of 59,420 valid votes (40.99%), Vallée (Liberal) 18,757 (31.57%), Bloc Québécois 10,864 (18.28%), Conservative 4,073 (6.85%). Elections Canada's release of 2026-08-27 states that the Chief Electoral Officer received notice on 2026-08-26 that the seat is vacant.
+
+Source:
+Elections Canada, candidate list, ED 24065: https://www.elections.ca/Scripts/vis/candidates?L=e&ED=24065&EV=66&EV_TYPE=6&PROV=QC&PROVID=24&QID=-1&PAGEID=17 (issued 2026-11-18; read 2026-11-29 05:43 UTC)
+Elections Canada, "Official Voting Results - General Election (April 28, 2025)", ED 24065: https://www.elections.ca/Scripts/vis/PastResults?L=e&ED=24065&EV=66&EV_TYPE=6&PROV=QC&PROVID=24&QID=-1&PAGEID=17 (read 2026-11-29 05:43 UTC)
+Elections Canada release "A federal seat is vacant in Rosemont–La Petite-Patrie", 2026-08-27: https://www.elections.ca/content.aspx?section=med&dir=pre&document=aug2726b&lang=e
+2026 by-election results: Elections Canada official/validated results pages https://www.elections.ca/content.aspx?section=ele&dir=pas/2026/apr13/enr&document=index&lang=e and https://www.elections.ca/content.aspx?section=ele&dir=pas/2026/aug31/enr&document=index&lang=e (read 2026-11-28 01:24 UTC)
+
+Relevance and direction:
+The market resolves Yes only if Elections Canada's results show Pierre Céré (NDP) with the highest number of valid votes. The 2025 NDP vote of 40.99% was cast for a candidate who is not on the December 7 ballot, and the 2025 Liberal candidate (Vallée) is on it again. This points to No.
+
+Working:
+2025 NDP lead over Liberal = 24,358 - 18,757 = 5,601 votes = 9.43 points of 59,420 valid votes. A net transfer of 4.72 points from NDP to Liberal erases it.
+Elections Canada official results for the two 2026 Quebec by-elections, change versus the 2025 general election: Terrebonne (2026-04-13) Liberal +9.6, NDP -2.1; Chicoutimi–Le Fjord (2026-08-31) Liberal +20.5, NDP -0.1.
+Applied to Rosemont 2025 shares: Terrebonne pattern gives NDP 38.9 vs Liberal 41.2; Chicoutimi pattern gives NDP 40.9 vs Liberal 52.1. Both put the Liberal ahead of the NDP.

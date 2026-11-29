@@ -1,0 +1,36 @@
+1) Fact: Postal-vote participation for the 29 November 2026 federal vote, 3 days before the vote (2026-11-26): City of Zurich 42.3% (earlier: 39.6% on 2026-11-25, 33.9% on 2026-11-24); City of Basel 39.27% (earlier: 33.91% on 2026-11-25, 31.47% on 2026-11-24). 3 days before the 27 September 2026 federal vote (2026-09-24) the readings were Zurich 41.0% and Basel 39.56%; national turnout at that vote was 47.07%.
+
+2) Source:
+- Stadt Zürich, Stadtkanzlei, open dataset "Stimmbeteiligung in Prozent vor Urnengängen" (file Last-Modified Thu, 26 Nov 2026 16:55:24 GMT), read 2026-11-26. Linked: datastore SQL query returning every row dated 3 days before a vote. The result also lists vote days without a federal vote (municipal or cantonal ballots); the table below uses only the federal vote days. Full history: https://data.stadt-zuerich.ch/dataset/politik_stimmbeteiligung-vor-urnengangen/download/stimmbeteiligung.csv . Dataset text: "Vor Urnengängen informiert die Stadtkanzlei regelmässig über den Stand der Stimmbeteiligung per brieflicher Abgabe." Row: "2026-11-29,42.3,2026-11-26".
+- Kanton Basel-Stadt, Staatskanzlei, open dataset 100223 "Briefliche Stimmbeteiligung" ("zeigt die briefliche Stimmbeteiligung der Urnengänge für die Stadt Basel"), data processed 2026-11-26 09:30 UTC, read 2026-11-26. Linked: export filtered to "Tage bis Urnengang" = 3. Row: "Donnerstag;2026-11-26;4882;35724;39.2735427981;2026-11-29;3".
+- National turnout of past votes: Federal Statistical Office (BFS), opendata.swiss dataset "Echtzeitdaten am Abstimmungstag zu eidgenössischen Abstimmungsvorlagen", 16 separate files, one per vote day, https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-<YYYYMMDD>-eidgAbstimmung.json (e.g. ...-20260927-...), field schweiz.vorlagen[].resultat.stimmbeteiligungInProzent, read 2026-11-26.
+
+3) Relevance: The market resolves on the Federal Chancellery's turnout figure for the 29 Nov 2026 vote published at or before 2026-11-29T19:00Z (window end corrected by Delphi on 26 Nov 2026 from 14:00Z): Yes if 50.0% or higher, No if below. The composite of the two cities' readings 3 days before the vote is 40.76, against 40.27 at the same point before the 27 Sep 2026 vote (47.07% national). Its fitted relation with national turnout over 16 federal vote days gives 46.7%. gfs.bern's second SRG survey for this vote (published 18.11.2026, https://www.gfsbern.ch/en/news/2-srg-trendumfrage-zur-eidg-abstimmung-vom-29-november-2026/) reported "Intended turnout at 52%"; its second survey for the 27 Sep 2026 vote (published 16.09.2026, https://www.gfsbern.ch/en/news/2nd-srg-trend-survey-on-the-federal-vote-of-27-september-2026/) reported "Turnout intention at 49 percent", and national turnout was 47.07%. This points toward No.
+
+4) Working:
+Inputs: Zurich reading dated exactly 3 days before each federal vote day; Basel row with "Tage bis Urnengang" = 3; national turnout = highest per-object figure of the day in the BFS file. Federal vote days with both readings, 2021-09-26 to 2026-09-27 (16 days).
+Index = sqrt(Zurich x Basel). Current index = sqrt(42.3 x 39.27) = 40.76.
+
+vote day | Zurich J-3 | Basel J-3 | index | national | national/index
+2021-09-26 | 47.4 | 46.56 | 46.98 | 52.60 | 1.1198
+2021-11-28 | 47.1 | 50.32 | 48.68 | 65.73 | 1.3501
+2022-02-13 | 53.8 | 37.37 | 44.84 | 44.24 | 0.9867
+2022-05-15 | 42.0 | 34.72 | 38.19 | 40.26 | 1.0543
+2022-09-25 | 44.3 | 39.06 | 41.60 | 52.28 | 1.2568
+2023-06-18 | 37.9 | 37.89 | 37.90 | 42.51 | 1.1219
+2024-03-03 | 50.9 | 48.11 | 49.48 | 58.36 | 1.1795
+2024-06-09 | 42.6 | 33.63 | 37.85 | 45.45 | 1.2008
+2024-09-22 | 35.9 | 35.77 | 35.84 | 45.19 | 1.2611
+2024-11-24 | 45.2 | 43.24 | 44.21 | 45.06 | 1.0193
+2025-02-09 | 33.1 | 36.32 | 34.67 | 38.05 | 1.0975
+2025-09-28 | 46.5 | 37.29 | 41.64 | 49.58 | 1.1907
+2025-11-30 | 42.8 | 37.78 | 40.21 | 42.95 | 1.0683
+2026-03-08 | 51.5 | 44.58 | 47.92 | 55.82 | 1.1650
+2026-06-14 | 53.5 | 48.25 | 50.81 | 58.86 | 1.1585
+2026-09-27 | 41.0 | 39.56 | 40.27 | 47.07 | 1.1688
+2026-11-29 | 42.3 | 39.27 | 40.76 | ? | needs >= 1.2267
+
+Least squares over the 16 days: national = -4.76 + 1.263 x index; R-squared 0.71; residual standard deviation 4.25 points. At 40.76 the fit gives 46.72%; prediction standard error with a normal approximation gives P(national >= 50.0%) = 0.23.
+Ratio method: 50.0 / 40.76 = 1.2267 is needed; median ratio 1.1618 gives 47.35%; ratio >= 1.2267 on 3 of 16 days (2021-11-28, 2022-09-25, 2024-09-22).
+Nearby days, same method: 4 days before (2026-11-25; index 36.64): median ratio 47.41%, least squares 47.29%, 3 of 15 days at or above the needed ratio; 5 days before (2026-11-24; index 32.66): median ratio 48.36%, least squares 48.86%, 5 of 15 days at or above the needed ratio.
+Single-city median-ratio projections (days at or above the needed ratio): 3 days before: Zurich 46.74% (2/16), Basel 47.19% (4/16); 4 days before: Zurich 47.92% (2/15), Basel 46.91% (5/15).

@@ -1,0 +1,134 @@
+section,item,district,value,unit,source
+input_2022_vote_units,UBP,Lefkosa,649407,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,CTP,Lefkosa,526137,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,DP,Lefkosa,122059,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TKP,Lefkosa,26370,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,BY,Lefkosa,32865,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,YDP,Lefkosa,105715,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,HP,Lefkosa,111188,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TDP,Lefkosa,72952,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,IND,Lefkosa,282,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,UBP,Gazimagusa,526485,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,CTP,Gazimagusa,423685,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,DP,Gazimagusa,99699,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TKP,Gazimagusa,20719,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,BY,Gazimagusa,25643,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,YDP,Gazimagusa,86042,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,HP,Gazimagusa,88983,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TDP,Gazimagusa,58102,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,IND,Gazimagusa,313,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,UBP,Girne,443902,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,CTP,Girne,357744,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,DP,Girne,83439,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TKP,Girne,17341,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,BY,Girne,21319,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,YDP,Girne,72530,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,HP,Girne,75669,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TDP,Girne,50684,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,IND,Girne,0,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,UBP,Guzelyurt,122736,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,CTP,Guzelyurt,97685,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,DP,Guzelyurt,22247,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TKP,Guzelyurt,4581,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,BY,Guzelyurt,5701,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,YDP,Guzelyurt,19542,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,HP,Guzelyurt,19688,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TDP,Guzelyurt,12948,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,IND,Guzelyurt,0,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,UBP,Iskele,201703,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,CTP,Iskele,161885,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,DP,Iskele,37394,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TKP,Iskele,7603,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,BY,Iskele,9651,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,YDP,Iskele,32556,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,HP,Iskele,33454,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TDP,Iskele,21904,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,IND,Iskele,215,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,UBP,Lefke,81535,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,CTP,Lefke,64972,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,DP,Lefke,14820,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TKP,Lefke,3012,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,BY,Lefke,3907,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,YDP,Lefke,13062,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,HP,Lefke,13281,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,TDP,Lefke,8628,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2022_vote_units,IND,Lefke,0,vote units,"YSK 23 Jan 2022 results, district tables YSK 39C (ysk.gov.ct.tr/wp-content/uploads/2025/03/secim_sonuclari_ocak_2022_v2-2.zip)"
+input_2025_presidential,valid ballots,Lefkosa,45386,ballots,YSK 19 Oct 2025 YSK 39A district tables (ysk.gov.ct.tr/wp-content/uploads/2025/10/SecimSonuclari-1.zip)
+input_2025_presidential,Erhurman (CTP),Lefkosa,31260,votes,same
+input_2025_presidential,Tatar,Lefkosa,13538,votes,same
+input_2025_presidential,valid ballots,Gazimagusa,33724,ballots,YSK 19 Oct 2025 YSK 39A district tables (ysk.gov.ct.tr/wp-content/uploads/2025/10/SecimSonuclari-1.zip)
+input_2025_presidential,Erhurman (CTP),Gazimagusa,20057,votes,same
+input_2025_presidential,Tatar,Gazimagusa,13089,votes,same
+input_2025_presidential,valid ballots,Girne,30969,ballots,YSK 19 Oct 2025 YSK 39A district tables (ysk.gov.ct.tr/wp-content/uploads/2025/10/SecimSonuclari-1.zip)
+input_2025_presidential,Erhurman (CTP),Girne,19523,votes,same
+input_2025_presidential,Tatar,Girne,11105,votes,same
+input_2025_presidential,valid ballots,Guzelyurt,10013,ballots,YSK 19 Oct 2025 YSK 39A district tables (ysk.gov.ct.tr/wp-content/uploads/2025/10/SecimSonuclari-1.zip)
+input_2025_presidential,Erhurman (CTP),Guzelyurt,6223,votes,same
+input_2025_presidential,Tatar,Guzelyurt,3623,votes,same
+input_2025_presidential,valid ballots,Iskele,13840,ballots,YSK 19 Oct 2025 YSK 39A district tables (ysk.gov.ct.tr/wp-content/uploads/2025/10/SecimSonuclari-1.zip)
+input_2025_presidential,Erhurman (CTP),Iskele,7031,votes,same
+input_2025_presidential,Tatar,Iskele,6569,votes,same
+input_2025_presidential,valid ballots,Lefke,4907,ballots,YSK 19 Oct 2025 YSK 39A district tables (ysk.gov.ct.tr/wp-content/uploads/2025/10/SecimSonuclari-1.zip)
+input_2025_presidential,Erhurman (CTP),Lefke,3043,votes,same
+input_2025_presidential,Tatar,Lefke,1790,votes,same
+input_2026_seats,seats,Lefkosa,16,seats,"YSK Duyuru No 8, 10 Oct 2026 (ysk.gov.ct.tr/wp-content/uploads/2026/10/YSKnin-8-Nolu-Duyurusu.pdf)"
+input_2026_seats,seats,Gazimagusa,12,seats,"YSK Duyuru No 8, 10 Oct 2026 (ysk.gov.ct.tr/wp-content/uploads/2026/10/YSKnin-8-Nolu-Duyurusu.pdf)"
+input_2026_seats,seats,Girne,12,seats,"YSK Duyuru No 8, 10 Oct 2026 (ysk.gov.ct.tr/wp-content/uploads/2026/10/YSKnin-8-Nolu-Duyurusu.pdf)"
+input_2026_seats,seats,Guzelyurt,3,seats,"YSK Duyuru No 8, 10 Oct 2026 (ysk.gov.ct.tr/wp-content/uploads/2026/10/YSKnin-8-Nolu-Duyurusu.pdf)"
+input_2026_seats,seats,Iskele,5,seats,"YSK Duyuru No 8, 10 Oct 2026 (ysk.gov.ct.tr/wp-content/uploads/2026/10/YSKnin-8-Nolu-Duyurusu.pdf)"
+input_2026_seats,seats,Lefke,2,seats,"YSK Duyuru No 8, 10 Oct 2026 (ysk.gov.ct.tr/wp-content/uploads/2026/10/YSKnin-8-Nolu-Duyurusu.pdf)"
+input_poll,CTP,national,38.8,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,UBP,national,36.4,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,YDP,national,9.2,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,DP,national,5.4,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,TDP,national,5.2,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,HP,national,4.2,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,TAM,national,0.5,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+input_poll,BY,national,0.3,% of decided voters,"Gezici Arastirma 12-17 Nov 2026, n=2384, published 21 Nov 2026 (kibrispostasi.com n620562)"
+check_2022_reproduction,UBP,all,24,seats,model with 2022 seats; actual UBP 24 CTP 18 DP 3 HP 3 YDP 2
+check_2022_reproduction,CTP,all,18,seats,model with 2022 seats; actual UBP 24 CTP 18 DP 3 HP 3 YDP 2
+check_2022_reproduction,DP,all,3,seats,model with 2022 seats; actual UBP 24 CTP 18 DP 3 HP 3 YDP 2
+check_2022_reproduction,HP,all,3,seats,model with 2022 seats; actual UBP 24 CTP 18 DP 3 HP 3 YDP 2
+check_2022_reproduction,YDP,all,2,seats,model with 2022 seats; actual UBP 24 CTP 18 DP 3 HP 3 YDP 2
+output_A_2022_geography,CTP-UBP seats at lead -2.0,all,21-25,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead -2.0,all,21-24,seats,computed; district split Lefkosa:7-6 Gazimagusa:5-6 Girne:5-6 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead -1.5,all,21-25,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead -1.5,all,22-24,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:5-6 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead -1.0,all,21-25,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead -1.0,all,22-24,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:5-6 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead -0.5,all,21-25,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead -0.5,all,22-24,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:5-6 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +0.0,all,22-24,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +0.0,all,22-24,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:5-6 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +0.5,all,25-21,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +0.5,all,23-23,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:6-5 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +1.0,all,25-21,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +1.0,all,23-23,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:6-5 Guzelyurt:1-2 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +1.5,all,25-21,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +1.5,all,24-22,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +2.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +2.0,all,24-22,seats,computed; district split Lefkosa:8-6 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +2.5,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +2.5,all,24-21,seats,computed; district split Lefkosa:8-5 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +3.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +3.0,all,24-21,seats,computed; district split Lefkosa:8-5 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +3.5,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +3.5,all,24-21,seats,computed; district split Lefkosa:8-5 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +4.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +4.0,all,24-21,seats,computed; district split Lefkosa:8-5 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +4.5,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +4.5,all,24-21,seats,computed; district split Lefkosa:8-5 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +5.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +5.0,all,24-21,seats,computed; district split Lefkosa:8-5 Gazimagusa:5-6 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +5.5,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +5.5,all,25-20,seats,computed; district split Lefkosa:8-5 Gazimagusa:6-5 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +6.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +6.0,all,25-20,seats,computed; district split Lefkosa:8-5 Gazimagusa:6-5 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +6.5,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +6.5,all,25-20,seats,computed; district split Lefkosa:8-5 Gazimagusa:6-5 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +7.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +7.0,all,25-20,seats,computed; district split Lefkosa:8-5 Gazimagusa:6-5 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +7.5,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +7.5,all,25-20,seats,computed; district split Lefkosa:8-5 Gazimagusa:6-5 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1
+output_A_2022_geography,CTP-UBP seats at lead +8.0,all,25-20,seats,computed
+output_B_2025_geography,CTP-UBP seats at lead +8.0,all,25-20,seats,computed; district split Lefkosa:8-5 Gazimagusa:6-5 Girne:6-5 Guzelyurt:2-1 Iskele:2-3 Lefke:1-1

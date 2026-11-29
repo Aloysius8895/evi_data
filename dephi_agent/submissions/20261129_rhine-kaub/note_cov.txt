@@ -1,0 +1,12 @@
+Fact and date: The Federal Institute of Hydrology (BfG) 14-day probabilistic water-level forecast for Kaub (25700100), run "Probabilistische Wasserstandsvorhersage vom 2026-11-28" (file Last-Modified 2026-11-28 10:05:04 UTC, read 2026-11-29 05:45 UTC), gives these quantiles of the daily mean for 03.12.2026: 5% 85 cm, 25% 95 cm, 50% 102 cm, 75% 109 cm, 90% 115 cm, 95% 120 cm. The previous run (2026-11-27, Last-Modified 10:05 UTC) had 128 cm as the 50% value and 146 cm as the 90% value for the same day.
+
+Source: https://vorhersage.bafg.de/14-Tage-Vorhersage/Kaub_Quantile_25700100.csv (row "03.12.2026 00:00;85;89;93;95;96;99;102;104;107;109;111;115;120", columns 5% to 95%; time stamps mark the start of the daily step, GMT+1). Measured W at Kaub from PEGELONLINE: https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json (162 cm at 2026-11-29 06:30 MEZ = 05:30 UTC).
+
+Relevance and direction: The market resolves "Above 115 cm" only if PEGELONLINE W at Kaub at 12:00 UTC on 2026-12-03 is strictly greater than 115 cm. In the 2026-11-28 BfG run the 90% quantile of the 3 December daily mean equals 115 cm, so at most 10% of the forecast distribution lies above the threshold. This points to "At or below 115 cm".
+
+Working:
+- 3 Dec daily mean, 50% quantile: 102 cm, which is 115 - 102 = 13 cm below the threshold.
+- Share of the forecast distribution above 115 cm: 100% - 90% = 10% (upper bound, since the 90% value is exactly 115 cm).
+- Change between runs for 3 Dec: 50% value 128 -> 102 cm (-26 cm); 90% value 146 -> 115 cm (-31 cm).
+- Timing: the 3 Dec daily mean (00:00-24:00 MEZ) is centred on 11:00 UTC; the run's medians fall 109 -> 102 -> 94 cm from 2 to 4 Dec (about 7-8 cm per day), so 12:00 UTC sits about 0.3 cm below the daily mean.
+- Check against measurement: the run's 29 Nov daily-mean median is 159 cm; PEGELONLINE measured 162 cm at 05:30 UTC on 29 Nov, while the level was still falling (175 cm at 2026-11-28 18:45 MEZ).

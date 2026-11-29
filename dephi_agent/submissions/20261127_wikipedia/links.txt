@@ -1,0 +1,1 @@
+https://en.wikipedia.org/w/api.php?action=query&list=logevents&leaction=delete/delete&leuser=Explicit&lenamespace=0&lestart=2026-10-22T14:44:00Z&leend=2026-10-20T00:35:00Z&lelimit=500&format=json

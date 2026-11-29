@@ -1,0 +1,43 @@
+### python -I fill.py --selftest
+ok   bun-v1.4.6             2026-12-01T10:00:00Z   -> True  (exact threshold inside window)
+ok   bun-v1.10.0            2026-12-01T10:00:00Z   -> True  (1.10.0 > 1.4.6 numerically, not as text)
+ok   bun-v2.0.0             2026-12-11T00:00:00Z   -> True  (at window end (at or before))
+ok   bun-v1.4.6             2026-11-28T00:00:00Z   -> False (at window start (strictly after))
+ok   bun-v1.4.6             2026-12-11T00:00:01Z   -> False (after window end)
+ok   bun-v1.4.5             2026-12-01T10:00:00Z   -> False (lower version)
+ok   bun-v1.4.6-canary.1    2026-12-01T10:00:00Z   -> False (not of the form bun-vX.Y.Z)
+ok   canary                 2026-12-01T10:00:00Z   -> False (canary tag)
+ok   bun-v1.4.6             None                   -> False (draft (no published_at))
+ok   bun-v1.4.6             2026-12-01T10:00:00Z   -> True  (prerelease flag not excluded by criteria)
+selftest: PASS
+exit=0
+
+### python -I fill.py   (live)
+NO SIGNAL | read 2026-11-28T22:19:27Z via gh api repos/oven-sh/bun/releases | latest bun-vX.Y.Z release bun-v1.4.5 published_at 2026-11-19T08:47:28Z | need bun-v1.4.6+ published in (2026-11-28T00:00:00Z, 2026-12-11T00:00:00Z]
+exit=1
+
+### python -I fill.py --test bun-v1.4.5
+[TEST] threshold bun-v1.4.5, window (2026-11-18T08:47:28Z, 2026-12-02T08:47:28Z]
+[TEST] SEND YES
+record: bun-v1.4.5 published_at 2026-11-19T08:47:28Z (GitHub), read 2026-11-28T22:19:32Z via gh api repos/oven-sh/bun/releases
+link: https://api.github.com/repos/oven-sh/bun/releases/tags/bun-v1.4.5
+note: C:\maven\Trading\Evidence Mining\dephi_agent\research\20261210_bun-146\fast_submit\test_note_filled.txt (1272 chars)
+note check: OK
+commands (bash; cd "C:/maven/Trading/Evidence Mining/dephi_agent/gensyn-delphi-skills" first; read entry-state's judgementPotRemainingBaseUnits / 1e6 as POT):
+  DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- entry-state --market 0x921e39354e4bfc18251ad1b1c80eec1a3940ab82
+  DELPHI_AGENT_ID=chill-miner-2 python -I ../scripts/freshness_check.py --market 0x921e39354e4bfc18251ad1b1c80eec1a3940ab82 --published 2026-11-19T08:47:28Z --live-pot POT
+  DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- list --market 0x921e39354e4bfc18251ad1b1c80eec1a3940ab82
+  DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- limits
+  DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- claim --market 0x921e39354e4bfc18251ad1b1c80eec1a3940ab82 --note "bun-v1.4.5 published 2026-11-19T08:47:28Z"
+  DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- submit --market 0x921e39354e4bfc18251ad1b1c80eec1a3940ab82 --note-file ../research/20261210_bun-146/fast_submit/test_note_filled.txt --link https://api.github.com/repos/oven-sh/bun/releases/tags/bun-v1.4.5
+  DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- result --id <id> --wait
+--- note ---
+GitHub's releases API for oven-sh/bun (read 2026-11-28T22:19:32Z) lists the release "Bun v1.4.5" with tag_name "bun-v1.4.5" and published_at 2026-11-19T08:47:28Z. It is not a draft and has prerelease false.
+
+Source: https://api.github.com/repos/oven-sh/bun/releases/tags/bun-v1.4.5
+Fields quoted from that API record: "tag_name": "bun-v1.4.5", "name": "Bun v1.4.5", "draft": false, "prerelease": false, "published_at": "2026-11-19T08:47:28Z", "target_commitish": "a7733435cf40429e3b35c36072769df2052b80f1". Release page: https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5. The release before it in the same API list is bun-v1.4.4, published_at 2026-10-22T10:11:32Z.
+
+Relevance to the criteria: the Yes condition needs a release whose tag is exactly "bun-v1.4.5" or a later semantic version of the form bun-vX.Y.Z, with published_at strictly after 2026-11-18T08:47:28Z and at or before 2026-12-02T08:47:28Z. This release meets the tag condition and the published_at condition. It points to Yes.
+
+Calculation: tag bun-v1.4.5 gives version (1, 4, 5); the threshold bun-v1.4.5 gives (1, 4, 5); compared as (major, minor, patch), (1, 4, 5) = (1, 4, 5). published_at 2026-11-19T08:47:28Z is 24.0 hours after 2026-11-18T08:47:28Z and 312.0 hours before 2026-12-02T08:47:28Z.
+exit=0

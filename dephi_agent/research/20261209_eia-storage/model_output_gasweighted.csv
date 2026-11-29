@@ -1,0 +1,76 @@
+section,item,period,value,unit,source
+input,CONUS UtilityGas-weighted HDD (forecast),2026-11-27,19.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,CONUS UtilityGas-weighted HDD (forecast),2026-11-28,18.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,CONUS UtilityGas-weighted HDD (forecast),2026-11-29,18.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,CONUS UtilityGas-weighted HDD (forecast),2026-11-30,19.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,CONUS UtilityGas-weighted HDD (forecast),2026-12-01,21.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,CONUS UtilityGas-weighted HDD (forecast),2026-12-02,19.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,CONUS UtilityGas-weighted HDD (forecast),2026-12-03,16.0,HDD,CPC daily_forecasts_7day Product: Daily Heating Degree Days Forecast Based on NDFD Data Issued 0000UTC 20261127
+input,window HDD sum (raw),2026-11-27..2026-12-03,130.0,HDD,sum of rows above
+input,window HDD sum (bias-corrected),2026-11-27..2026-12-03,130.0,HDD,raw minus mean forecast error +0.00 (CPC archive 2014-2025)
+model,const,fit 2010-2025 weeks ending Nov13-Dec24,211.535,Bcf,OLS on EIA dnav NW2_EPG0_SWO_R48_BCF changes vs CPC HDD
+model,HDD coefficient,,-1.773,Bcf per HDD,same
+model,year trend,,-0.534,Bcf per year,same
+model,rmse leave-one-year-out,weeks ending Nov27-Dec11,24.5,Bcf,n=34
+model,forecast HDD error sd,0 observed days,5.48,HDD,CPC archived 7-day forecasts 2014-2025
+result,HDD needed for -50 Bcf,,145.1,HDD,const + trend + coef*HDD = -50
+result,predicted net change,week ending 2026-12-04,-23.2,Bcf,model
+result,predictive sd,,26.4,Bcf,sqrt(rmse_loo^2 + (coef*sd_hdd)^2)
+result,P(withdrawal >= 50 Bcf),,0.155,prob,normal approx
+result,P empirical (LOYO residuals),,0.088,prob,share of 34 LOYO residuals <= -50 - pred
+result,analog weeks HDD within +-10,120..140,20,weeks,weeks ending Nov13-Dec24 2010-2025
+result,analog weeks with withdrawal >= 50,,0,weeks,same
+analog,week ending | net change | HDD,2015-12-18,-32|120,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2024-11-22,-2|120,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2010-11-19,-6|121,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2017-12-01,2|122,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2021-11-19,-21|123,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2013-11-22,-14|124,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2025-11-14,-14|124,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2025-11-21,-12|124,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2012-11-23,3|125,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2020-11-27,-1|126,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2020-11-20,-18|130,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2011-12-02,-20|132,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2012-11-16,-37|132,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2023-11-24,10|132,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2014-11-14,-17|133,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2025-11-28,-11|133,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2011-11-25,-3|135,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2016-12-02,-42|138,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2017-11-24,-33|139,Bcf|HDD,EIA dnav + CPC daily_data
+analog,week ending | net change | HDD,2013-11-15,-45|140,Bcf|HDD,EIA dnav + CPC daily_data
+backtest,LOYO actual|pred|err,2010-12-03,-88|-115.1|27.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2010-12-10,-164|-178.2|14.2,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2011-12-02,-20|-19.9|-0.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2011-12-09,-101|-97.9|-3.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2012-11-30,-72|-79.1|7.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2012-12-07,2|11.7|-9.7,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2013-11-29,-162|-137.7|-24.3,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2013-12-06,-80|-77.6|-2.4,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2014-11-28,-22|-67.2|45.2,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2014-12-05,-51|-85.0|34.0,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2015-11-27,-53|-54.9|1.9,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2015-12-04,-76|-65.7|-10.3,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2015-12-11,-34|-35.0|1.0,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2016-12-02,-42|-30.6|-11.4,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2016-12-09,-147|-105.8|-41.2,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2017-12-01,2|-4.3|6.3,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2017-12-08,-69|-53.5|-15.5,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2018-11-30,-63|-94.7|31.7,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2018-12-07,-77|-100.0|23.0,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2019-11-29,-19|-55.9|36.9,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2019-12-06,-73|-100.1|27.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2020-11-27,-1|-10.1|9.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2020-12-04,-91|-69.6|-21.4,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2020-12-11,-122|-84.1|-37.9,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2021-12-03,-59|-47.7|-11.3,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2021-12-10,-88|-69.0|-19.0,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2022-12-02,-21|-72.5|51.5,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2022-12-09,-50|-92.1|42.1,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2023-12-01,-117|-134.5|17.5,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2023-12-08,-55|-65.5|10.5,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2024-11-29,-30|-60.2|30.2,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2024-12-06,-190|-159.2|-30.8,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2025-11-28,-11|-27.7|16.7,Bcf,model refit without that year
+backtest,LOYO actual|pred|err,2025-12-05,-178|-162.8|-15.2,Bcf,model refit without that year

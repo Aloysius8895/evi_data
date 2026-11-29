@@ -1,0 +1,7 @@
+The House of Representatives Committee on Rules and Administration agreed on 20 December 2024 that the 216th Diet session should be extended by 3 days, from 22 December 2024 to 24 December 2024. The House Gazette (Gazette No.18, committee proceedings, 議院運営委員会) reads: "会期は、十二月二十二日から十二月二十四日まで三日間延長すべきものと答申することに、協議決定した。" (translation: agreed to report that the session should be extended by 3 days, from December 22 to December 24).
+
+Source: House of Representatives, Gazette No.18, committee proceedings, 議院運営委員会 (衆議院公報 委員会経過 議院運営委員会), https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/5EA1A2_2161220.htm. Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 00:19:02 GMT. No plenary extension vote appeared on the House plenary proceedings (議事経過) pages at reading time.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. House of Representatives Rules arts. 20-21 have the House decide an extension after the Speaker consults the standing committee chairs; this record is the committee's agreement on that report, dated 20 December 2024, and the proposed closing date 24 December 2024 is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days). Proposed: 22 December 2024 + 3 days - 1 = 24 December 2024.

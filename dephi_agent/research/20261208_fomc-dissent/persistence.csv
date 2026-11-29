@@ -1,0 +1,34 @@
+meeting_N,action_N,dissenter,pref_N,meeting_N1,action_N1,voter_at_N1,dissented_N1,any_dissent_N1
+20190619,maintain,James Bullard,lower,20190731,lower,True,False,True
+20190731,lower,Eric S. Rosengren,maintain,20190918,lower,True,True,True
+20190731,lower,Esther L. George,maintain,20190918,lower,True,True,True
+20190918,lower,Eric S. Rosengren,lower;maintain,20191030,lower,True,True,True
+20190918,lower,Esther L. George,lower;maintain,20191030,lower,True,True,True
+20190918,lower,James Bullard,lower;maintain,20191030,lower,True,False,True
+20191030,lower,Eric S. Rosengren,maintain,20191211,maintain,True,False,False
+20191030,lower,Esther L. George,maintain,20191211,maintain,True,False,False
+20200916,?,Neel Kashkari,maintain,20201105,?,False,False,False
+20200916,?,Robert S. Kaplan,maintain,20201105,?,True,False,False
+20220316,raise,James Bullard,raise,20220504,raise,True,False,False
+20220615,raise,Esther L. George,raise,20220727,raise,True,False,False
+20240918,lower,Michelle W. Bowman,lower,20241107,lower,True,False,False
+20241218,lower,Beth M. Hammack,maintain,20250129,maintain,False,False,False
+20250319,maintain,Christopher J. Waller,,20250507,maintain,True,False,False
+20250730,maintain,Christopher J. Waller,lower,20250917,lower,True,False,True
+20250730,maintain,Michelle W. Bowman,lower,20250917,lower,True,False,True
+20250917,lower,Stephen I. Miran,lower,20251029,lower,True,True,True
+20251029,lower,Jeffrey R. Schmid,lower,20251210,lower,True,True,True
+20251029,lower,Stephen I. Miran,lower,20251210,lower,True,True,True
+20251210,lower,Austan D. Goolsbee,lower,20260128,maintain,False,False,True
+20251210,lower,Jeffrey R. Schmid,lower,20260128,maintain,False,False,True
+20251210,lower,Stephen I. Miran,lower,20260128,maintain,True,True,True
+20260128,maintain,Christopher J. Waller,lower,20260318,maintain,True,False,True
+20260128,maintain,Stephen I. Miran,lower,20260318,maintain,True,True,True
+20260318,maintain,Stephen I. Miran,lower,20260429,maintain,True,True,True
+20260429,maintain,Beth M. Hammack,lower;maintain,20260617,maintain,True,False,False
+20260429,maintain,Lorie K. Logan,lower;maintain,20260617,maintain,True,False,False
+20260429,maintain,Neel Kashkari,lower;maintain,20260617,maintain,True,False,False
+20260429,maintain,Stephen I. Miran,lower;maintain,20260617,maintain,False,False,False
+20260729,maintain,Beth M. Hammack,raise,20260916,raise,True,False,False
+20260729,maintain,Lorie K. Logan,raise,20260916,raise,True,False,False
+20260729,maintain,Neel Kashkari,raise,20260916,raise,True,False,False

@@ -1,0 +1,591 @@
+section,item,period,value,unit,source
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-01,159.7|54.5|9.2|28.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-02,161.1|54.6|10.0|32.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-03,158.0|54.3|9.2|32.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-04,142.3|38.4|10.3|36.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-05,145.3|38.6|10.3|41.4,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-06,143.8|38.5|10.9|34.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-07,142.7|38.4|10.4|35.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-08,144.9|38.6|10.7|39.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-09,147.1|38.8|11.5|40.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-10,139.7|38.2|11.1|37.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-11,142.3|38.5|10.8|40.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2025-12,131.1|37.4|11.1|31.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2025
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-01,133.0|37.5|10.2|32.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-02,139.0|38.0|10.1|35.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-03,168.7|40.8|9.5|36.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-04,182.4|38.1|9.7|44.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-05,192.0|33.0|12.3|58.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-06,172.7|31.2|10.5|57.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-07,178.6|31.8|9.3|66.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-08,177.8|31.7|10.9|59.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-09,187.5|32.7|9.6|58.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-10,183.0|30.4|10.0|54.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_monthly,regular gasoline pump price Canada (price|taxes|marketing margin|refining margin),2026-11,158.8|28.1|12.1|39.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=M&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-01-06,128.5|37.1|10.2|31.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-01-13,131.6|37.4|10.0|32.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-01-20,134.8|37.7|10.8|33.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-01-27,135.1|37.7|10.6|33.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-02-03,135.3|37.7|9.7|32.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-02-10,137.9|37.9|9.8|34.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-02-17,139.6|38.1|11.7|35.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-02-24,139.6|38.1|9.1|35.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-03-03,142.2|38.3|8.7|35.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-03-10,157.3|39.8|8.2|35.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-03-17,167.7|40.8|9.0|35.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-03-24,179.8|41.9|12.1|39.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-03-31,179.5|41.8|9.6|36.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-04-07,188.8|42.8|12.1|34.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-04-14,184.2|42.4|11.7|42.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-04-21,177.1|37.6|10.3|47.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-04-28,178.1|31.7|7.3|51.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-05-05,191.0|32.9|6.1|57.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-05-12,192.8|33.2|11.7|61.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-05-19,196.5|33.5|11.7|58.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-05-26,191.6|33.0|14.6|57.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-06-02,178.9|31.8|13.1|53.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-06-09,179.1|31.8|10.9|54.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-06-16,175.2|31.4|11.4|57.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-06-23,167.9|30.7|10.4|58.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-06-30,167.6|30.7|9.6|63.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-07-07,168.5|30.9|8.3|67.4,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-07-14,173.6|31.3|9.3|66.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-07-21,181.8|32.2|8.8|67.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-07-28,186.8|32.6|10.0|64.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-08-04,183.4|32.3|11.1|64.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-08-11,171.4|31.0|11.5|55.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-08-18,177.2|31.6|10.0|57.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-08-25,181.5|32.0|11.5|61.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-09-01,180.8|32.2|9.9|61.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-09-08,185.5|32.7|9.3|60.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-09-15,187.0|32.8|8.9|54.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-09-22,190.5|33.0|9.6|60.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-09-29,188.4|32.4|10.3|59.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-10-06,185.1|31.1|7.1|63.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-10-13,188.4|30.9|12.1|60.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-10-20,182.0|30.3|10.8|50.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-10-27,179.5|29.9|8.5|50.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-11-03,178.6|29.9|14.6|45.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-11-10,166.1|28.8|13.9|43.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-11-17,156.4|27.9|11.0|38.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-11-24,150.4|27.3|10.7|35.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_weekly,"regular gasoline Canada, week ending (price|taxes|marketing|refining)",2026-12-01,147.9|27.1|9.2|33.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=W&priceYear=2026
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-09-28,185.6|32.6|10.6|56.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-09-29,185.2|30.6|13.4|57.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-09-30,184.3|32.5|11.6|55.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-01,181.4|30.3|4.4|61.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-02,185.3|30.8|2.1|68.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-05,187.1|31.0|6.9|66.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-06,187.5|30.9|10.8|63.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-07,189.4|31.0|10.9|65.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-08,189.8|31.0|12.9|61.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-09,188.4|30.9|12.7|59.4,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-12,188.4|30.9|12.7|58.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-13,186.1|30.6|11.1|57.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-14,185.4|30.6|12.2|53.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-15,182.5|30.3|9.5|52.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-16,182.4|30.3|13.5|46.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-19,180.0|30.2|9.4|49.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-20,179.6|30.1|9.7|50.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-21,179.9|30.0|11.1|51.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-22,179.5|29.9|7.8|52.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-23,178.2|29.7|2.3|53.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-26,179.4|29.9|8.3|49.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-27,180.6|30.0|12.9|47.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-28,180.3|30.1|14.3|43.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-29,177.5|29.8|11.6|46.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-10-30,178.1|29.8|14.2|40.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-02,178.8|30.0|11.8|52.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-03,178.6|30.1|21.3|42.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-04,170.9|29.2|12.9|50.9,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-05,170.6|29.3|19.8|40.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-06,163.1|28.5|12.0|40.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-09,163.1|28.6|10.4|45.4,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-10,162.6|28.6|14.6|41.4,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-11,159.5|28.2|13.0|40.5,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-12,158.2|28.1|12.0|37.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-13,156.9|28.0|8.2|40.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-16,153.6|27.6|9.1|38.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-17,153.8|27.7|12.6|35.2,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-18,152.4|27.5|11.3|37.1,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-19,151.8|27.4|12.0|35.7,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-20,150.1|27.3|10.0|35.0,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-23,149.2|27.3|8.5|38.3,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-24,148.7|27.2|11.5|33.6,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-25,147.0|27.1|8.0|33.8,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+nrcan_daily,regular gasoline Canada (price|taxes|marketing|refining),2026-11-26,148.7|27.2|10.3|,cents/litre,https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D
+cpi,CPI All-items,2013-10,123.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2013-11,123.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2013-12,122.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-01,123.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-02,124.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-03,124.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-04,125.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-05,125.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-06,125.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-07,125.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-08,125.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-09,125.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-10,125.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-11,125.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2014-12,124.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-01,124.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-02,125.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-03,126.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-04,126.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-05,126.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-06,127.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-07,127.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-08,127.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-09,127.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-10,127.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-11,127.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2015-12,126.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-01,126.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-02,127.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-03,127.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-04,128.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-05,128.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-06,129.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-07,128.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-08,128.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-09,128.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-10,129.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-11,128.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2016-12,128.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-01,129.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-02,129.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-03,129.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-04,130.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-05,130.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-06,130.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-07,130.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-08,130.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-09,130.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-10,130.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-11,131.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2017-12,130.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-01,131.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-02,132.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-03,132.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-04,133.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-05,133.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-06,133.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-07,134.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-08,134.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-09,133.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-10,134.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-11,133.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2018-12,133.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-01,133.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-02,134.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-03,135.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-04,136.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-05,136.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-06,136.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-07,137.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-08,136.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-09,136.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-10,136.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-11,136.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2019-12,136.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-01,136.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-02,137.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-03,136.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-04,135.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-05,136.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-06,137.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-07,137.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-08,137.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-09,136.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-10,137.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-11,137.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2020-12,137.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-01,138.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-02,138.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-03,139.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-04,140.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-05,141.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-06,141.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-07,142.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-08,142.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-09,142.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-10,143.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-11,144.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2021-12,144.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-01,145.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-02,146.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-03,148.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-04,149.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-05,151.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-06,152.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-07,153.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-08,152.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-09,152.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-10,153.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-11,154.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2022-12,153.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-01,153.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-02,154.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-03,155.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-04,156.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-05,157.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-06,157.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-07,158.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-08,158.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-09,158.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-10,158.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-11,158.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2023-12,158.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-01,158.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-02,158.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-03,159.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-04,160.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-05,161.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-06,161.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-07,162.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-08,161.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-09,161.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-10,161.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-11,161.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2024-12,161.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-01,161.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-02,163.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-03,163.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-04,163.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-05,164.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-06,164.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-07,164.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-08,164.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-09,164.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-10,165.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-11,165.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2025-12,165.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-01,165.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-02,165.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-03,167.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-04,168.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-05,169.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-06,169.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-07,169.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-08,169.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-09,170.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items,2026-10,170.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2013-10,178.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2013-11,176.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2013-12,179.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-01,179.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-02,183.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-03,189.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-04,193.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-05,194.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-06,198.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-07,195.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-08,188.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-09,187.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-10,179.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-11,166.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2014-12,149.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-01,131.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-02,143.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-03,152.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-04,152.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-05,161.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-06,170.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-07,171.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-08,165.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-09,152.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-10,149.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-11,148.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2015-12,142.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-01,134.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-02,124.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-03,132.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-04,143.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-05,149.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-06,156.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-07,147.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-08,146.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-09,147.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-10,152.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-11,146.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2016-12,150.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-01,161.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-02,153.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-03,152.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-04,166.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-05,159.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-06,153.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-07,154.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-08,158.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-09,168.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-10,162.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-11,174.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2017-12,168.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-01,174.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-02,173.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-03,178.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-04,190.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-05,196.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-06,191.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-07,193.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-08,190.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-09,188.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-10,182.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-11,165.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2018-12,154.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-01,149.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-02,152.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-03,170.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-04,187.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-05,189.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-06,174.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-07,179.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-08,170.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-09,169.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-10,170.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-11,166.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2019-12,165.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-01,166.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-02,163.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-03,134.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-04,113.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-05,132.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-06,146.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-07,153.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-08,151.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-09,151.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-10,149.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-11,146.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2020-12,151.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-01,160.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-02,171.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-03,181.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-04,184.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-05,190.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-06,193.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-07,200.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-08,201.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-09,201.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-10,211.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-11,210.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2021-12,202.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-01,211.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-02,226.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-03,253.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-04,251.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-05,281.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-06,299.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-07,271.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-08,245.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-09,227.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-10,248.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-11,239.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2022-12,208.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-01,218.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-02,215.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-03,218.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-04,232.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-05,230.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-06,234.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-07,236.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-08,247.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-09,244.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-10,229.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-11,221.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2023-12,211.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-01,209.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-02,217.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-03,228.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-04,246.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-05,243.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-06,235.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-07,241.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-08,235.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-09,218.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-10,220.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-11,220.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2024-12,218.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-01,227.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-02,228.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-03,224.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-04,201.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-05,205.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-06,204.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-07,202.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-08,205.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-09,209.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-10,199.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-11,203.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2025-12,188.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-01,189.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-02,196.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-03,238.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-04,259.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-05,273.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-06,245.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-07,254.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-08,252.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-09,267.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI Gasoline,2026-10,261.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2013-10,120.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2013-11,121.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2013-12,120.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-01,120.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-02,121.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-03,122.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-04,122.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-05,123.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-06,123.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-07,123.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-08,123.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-09,123.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-10,123.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-11,123.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2014-12,123.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-01,123.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-02,124.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-03,125.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-04,125.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-05,125.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-06,125.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-07,125.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-08,125.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-09,126.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-10,126.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-11,126.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2015-12,125.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-01,126.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-02,126.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-03,127.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-04,127.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-05,127.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-06,127.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-07,128.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-08,127.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-09,127.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-10,128.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-11,127.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2016-12,127.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-01,128.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-02,128.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-03,128.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-04,129.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-05,129.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-06,129.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-07,129.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-08,129.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-09,129.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-10,129.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-11,129.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2017-12,129.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-01,130.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-02,130.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-03,131.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-04,131.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-05,131.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-06,131.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-07,132.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-08,132.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-09,131.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-10,132.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-11,132.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2018-12,132.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-01,132.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-02,133.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-03,134.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-04,134.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-05,134.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-06,134.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-07,135.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-08,135.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-09,134.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-10,135.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-11,135.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2019-12,135.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-01,135.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-02,136.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-03,136.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-04,136.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-05,135.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-06,136.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-07,136.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-08,136.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-09,136.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-10,136.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-11,137.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2020-12,136.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-01,137.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-02,137.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-03,138.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-04,138.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-05,139.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-06,139.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-07,140.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-08,140.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-09,140.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-10,141.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-11,141.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2021-12,142.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-01,143.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-02,144.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-03,145.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-04,146.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-05,148.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-06,148.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-07,149.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-08,149.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-09,150.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-10,150.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-11,151.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2022-12,151.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-01,151.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-02,152.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-03,153.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-04,153.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-05,154.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-06,154.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-07,155.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-08,155.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-09,155.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-10,156.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-11,156.6,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2023-12,156.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-01,156.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-02,156.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-03,157.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-04,157.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-05,158.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-06,158.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-07,159.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-08,159.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-09,159.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-10,159.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-11,159.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2024-12,159.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-01,159.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-02,160.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-03,161.3,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-04,161.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-05,162.7,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-06,162.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-07,163.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-08,163.1,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-09,163.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-10,163.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-11,163.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2025-12,163.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-01,163.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-02,164.5,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-03,164.9,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-04,165.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-05,166.2,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-06,166.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-07,167.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-08,167.0,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-09,166.8,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+cpi,CPI All-items excluding gasoline,2026-10,167.4,index 2002=100,"StatCan WDS table 18-10-0004-01 (Canada, not seasonally adjusted)"
+weight,"gasoline basket weight, 2025 basket, at link-month prices",2025,4.01,%,StatCan WDS table 18-10-0007-01
+nowcast,"CPI All-items Nov-2026, ex-gasoline Nov m/m = min 2014-2025 (-0.16%)",2026-11,169.139,index,computed: see script
+nowcast,"CPI All-items Nov-2026, ex-gasoline Nov m/m = median 2014-2025 (+0.03%)",2026-11,169.443,index,computed: see script
+nowcast,"CPI All-items Nov-2026, ex-gasoline Nov m/m = max 2014-2025 (+0.27%)",2026-11,169.825,index,computed: see script

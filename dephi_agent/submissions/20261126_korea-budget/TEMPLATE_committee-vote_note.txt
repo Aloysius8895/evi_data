@@ -1,0 +1,16 @@
+1) Fact
+The National Assembly's bill API (service ALLBILLV2, bill no. 2221032, "2027년도 예산안"), read {READ_UTC} UTC, records that the Special Committee on Budget and Accounts disposed of the 2027 budget on {CMTE_DATE}: JRCMIT_PROC_DT "{CMTE_DATE}", JRCMIT_PROC_RSLT "{CMTE_RESULT_KO}" ({CMTE_RESULT_EN}). At {PREV_READ_UTC} UTC both fields were empty. In the Assembly's processed-budget API the committee-vote date (예결위심사_의결일) is empty for 11 of the 12 budgets for FY2015 to FY2026. The committee's text now exists {LEAD} before 23:59 KST on 2 December, and in each of those 12 years the floor vote came within 63 minutes of the budget being called.
+
+2) Source
+- ALLBILLV2: https://open.assembly.go.kr/portal/openapi/ALLBILLV2?Type=json&ERACO=%EC%A0%9C22%EB%8C%80&BILL_NO=2221032 (it answers 400 without a browser User-Agent; the responses read at {PREV_READ_UTC} UTC and {READ_UTC} UTC are copied unchanged in the attached file, Part A).
+- Processed budgets: open API service nzgjnvnraowulzqwl ("본회의 처리안건_예산안"), read 2026-11-27 07:31 UTC. Rows in Part B, table 2.
+- Floor times: official plenary minutes (국회본회의 회의록), record.assembly.go.kr. Ids and time stamps in Part B, table 1.
+
+3) Relevance and direction
+Yes needs the plenary vote on the 2027 budget at or before 2026-12-02T14:59Z (23:59 KST on 2 Dec). The minutes of 2 December 2021 record the sitting suspended at 22:01 "예산안에 대한 수정안이 아직 제출되지 아니한 관계로" ("because the amendment to the budget has not yet been submitted"), and the vote came at a 09:00 sitting the next day. In 2025 the budget was called at 23:29. This year the committee adopted its text on {CMTE_DATE}, and the plenary sitting of 2 December is listed for {DEC2_TIME} KST. This points to Yes.
+
+4) Working
+Committee-vote date in the API: empty for FY2015, FY2016, FY2017, FY2018, FY2019, FY2020, FY2021, FY2022, FY2023, FY2024 and FY2026; 2024-11-29 for FY2025. 11 of 12 empty.
+Minutes from the budget being called to the first stamp after the vote: 47 (2014), 42 (2015), 43 (2016), 42 (2017), 63 (2018), 37 (2019), 26 (2020), 44 (2021), 35 (2022), 37 (2023), 42 (2024), 23 (2025). Maximum 63.
+{CMTE_DATETIME_KST} to 2 Dec 23:59 KST = {LEAD}.
+Limit: the one earlier committee vote, on 29 Nov 2024, was followed by a plenary vote on 10 Dec 2024.

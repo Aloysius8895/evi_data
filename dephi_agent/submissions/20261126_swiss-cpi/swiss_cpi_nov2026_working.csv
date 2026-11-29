@@ -1,0 +1,837 @@
+section,key,value,note
+0_sources,"BFS LIK detail table su-d-05.02.66 (Dec 2025=100), published 2026-11-03",,https://dam-api.bfs.admin.ch/hub/api/dam/assets/36970582/master
+0_sources,"BFS LIK press release Oct 2026 (PDF), 2026-11-03",,https://dam-api.bfs.admin.ch/hub/api/dam/assets/36894294/master
+0_sources,BFS LIK average energy prices su-d-05.02.91,,https://dam-api.bfs.admin.ch/hub/api/dam/assets/36970598/master
+0_sources,"BFS LIK Methodische Grundlagen (Dec 2020=100), 2022, p.15: petroleum priced on a fixed day at the start and in the middle of the month",,https://dam-api.bfs.admin.ch/hub/api/dam/assets/20984927/master
+0_sources,TCS average pump prices 2026 table,,https://www.tcs.ch/de/camping-reisen/reiseinformationen/wissenswertes/fahrkosten-gebuehren/benzinpreise-schweiz.php
+0_sources,"AWP via cash.ch 2026-11-06: BF95 -12 Rp, diesel -6 Rp within the week to 06.11",,https://www.cash.ch/news/benzinpreis-in-der-schweiz-sinkt-wieder-unter-2-franken-983271
+0_sources,HeizOel24 daily CH heating-oil quote (one article per weekday; URLs in section H),,https://www.heizoel24.ch/news
+0_sources,"BWO reference rate 1.25% unchanged, 2026-09-01",,https://www.admin.ch/de/newnsb/Ozmbl-Ca5Ee4
+A_threshold,LIK total Nov 2025 (Dec 2025=100),100.013,BFS su-d-05.02.66 INDEX_m
+A_threshold,LIK total Oct 2026,101.6823,BFS su-d-05.02.66 INDEX_m
+A_threshold,Oct 2026 y/y unrounded %,1.4561,published +1.5
+A_threshold,Nov 2026 index needed for y/y >= 1.55% (prints 1.6),101.5632,= Nov2025 x 1.0155
+A_threshold,Nov 2026 m/m needed %,-0.1171,
+A_threshold,Nov 2025 m/m %,-0.2095,
+A_threshold,Nov 2026 y/y if m/m repeats Nov 2025 %,1.4561,
+A_rounding_check,2024-11,0.7307,published 0.7; match=True
+A_rounding_check,2024-12,0.6264,published 0.6; match=True
+A_rounding_check,2025-01,0.4016,published 0.4; match=True
+A_rounding_check,2025-02,0.3247,published 0.3; match=True
+A_rounding_check,2025-03,0.3423,published 0.3; match=True
+A_rounding_check,2025-04,0.0343,published 0; match=True
+A_rounding_check,2025-05,-0.0998,published -0.1; match=True
+A_rounding_check,2025-06,0.0779,published 0.1; match=True
+A_rounding_check,2025-07,0.218,published 0.2; match=True
+A_rounding_check,2025-08,0.1522,published 0.2; match=True
+A_rounding_check,2025-09,0.2244,published 0.2; match=True
+A_rounding_check,2025-10,0.096,published 0.1; match=True
+A_rounding_check,2025-11,0.0212,published 0; match=True
+A_rounding_check,2025-12,0.0632,published 0.1; match=True
+A_rounding_check,2026-01,0.0581,published 0.1; match=True
+A_rounding_check,2026-02,0.1307,published 0.1; match=True
+A_rounding_check,2026-03,0.3147,published 0.3; match=True
+A_rounding_check,2026-04,0.6019,published 0.6; match=True
+A_rounding_check,2026-05,0.6159,published 0.6; match=True
+A_rounding_check,2026-06,0.4512,published 0.5; match=True
+A_rounding_check,2026-07,0.3542,published 0.4; match=True
+A_rounding_check,2026-08,0.8072,published 0.8; match=True
+A_rounding_check,2026-09,0.9901,published 1; match=True
+A_rounding_check,2026-10,1.4561,published 1.5; match=True
+A_rounding_check,"months where round(unrounded y/y,1) = published",24/24,
+B_oct2026_share,Heizöl,0.7571,weight 0.419 x index 183.7355 / 101.6823
+B_oct2026_share,Benzin,1.4259,weight 1.15 x index 126.0789 / 101.6823
+B_oct2026_share,Diesel,0.6952,weight 0.53 x index 133.3822 / 101.6823
+B_oct2026_share,Erdölprodukte,2.8783,weight 2.099 x index 139.4324 / 101.6823
+B_oct2026_share,Wohnungsmiete,18.818,weight 18.877 x index 101.3643 / 101.6823
+B_oct2026_share,check: 0.02099*Oil + 0.97901*ExOil = total,101.6823,total 101.6823
+C_bfs_avg_prices,2026-01,,HO_1501_3000=94.48; HO_3001_6000=90.79; BF95=1.66; Diesel=1.77
+C_bfs_avg_prices,2026-02,,HO_1501_3000=95.29; HO_3001_6000=91.33; BF95=1.65; Diesel=1.76
+C_bfs_avg_prices,2026-03,,HO_1501_3000=124.38; HO_3001_6000=120.58; BF95=1.72; Diesel=1.88
+C_bfs_avg_prices,2026-04,,HO_1501_3000=138.56; HO_3001_6000=134.65; BF95=1.87; Diesel=2.17
+C_bfs_avg_prices,2026-05,,HO_1501_3000=132.7; HO_3001_6000=128.86; BF95=1.89; Diesel=2.15
+C_bfs_avg_prices,2026-06,,HO_1501_3000=117.65; HO_3001_6000=113.77; BF95=1.88; Diesel=2.1
+C_bfs_avg_prices,2026-07,,HO_1501_3000=128.94; HO_3001_6000=125.04; BF95=1.84; Diesel=1.98
+C_bfs_avg_prices,2026-08,,HO_1501_3000=145.89; HO_3001_6000=142.07; BF95=1.95; Diesel=2.18
+C_bfs_avg_prices,2026-09,,HO_1501_3000=157.66; HO_3001_6000=153.94; BF95=2.02; Diesel=2.27
+C_bfs_avg_prices,2026-10,,HO_1501_3000=172.46; HO_3001_6000=168.68; BF95=2.12; Diesel=2.41
+C_tcs_readings,2026-01-01,,BF95=1.65; BF98=1.75; Diesel=1.78
+C_tcs_readings,2026-01-22,,BF95=1.62; BF98=1.73; Diesel=1.74
+C_tcs_readings,2026-02-03,,BF95=1.61; BF98=1.72; Diesel=1.73
+C_tcs_readings,2026-02-26,,BF95=1.67; BF98=1.78; Diesel=1.79
+C_tcs_readings,2026-03-11,,BF95=1.79; BF98=1.9; Diesel=1.99
+C_tcs_readings,2026-03-28,,BF95=1.86; BF98=1.97; Diesel=2.18
+C_tcs_readings,2026-04-09,,BF95=1.89; BF98=2.0; Diesel=2.16
+C_tcs_readings,2026-04-29,,BF95=1.9; BF98=2.01; Diesel=2.17
+C_tcs_readings,2026-05-13,,BF95=1.89; BF98=2.0; Diesel=2.14
+C_tcs_readings,2026-05-30,,BF95=1.91; BF98=2.02; Diesel=2.12
+C_tcs_readings,2026-06-16,,BF95=1.86; BF98=1.97; Diesel=2.06
+C_tcs_readings,2026-06-24,,BF95=1.81; BF98=1.92; Diesel=1.98
+C_tcs_readings,2026-07-10,,BF95=1.84; BF98=1.95; Diesel=2.0
+C_tcs_readings,2026-07-27,,BF95=1.96; BF98=2.07; Diesel=2.17
+C_tcs_readings,2026-08-08,,BF95=1.94; BF98=2.05; Diesel=2.14
+C_tcs_readings,2026-08-25,,BF95=1.98; BF98=2.09; Diesel=2.23
+C_tcs_readings,2026-09-03,,BF95=2.01; BF98=2.12; Diesel=2.26
+C_tcs_readings,2026-09-19,,BF95=2.14; BF98=2.25; Diesel=2.46
+C_tcs_readings,2026-10-04,,BF95=2.13; BF98=2.24; Diesel=2.43
+C_tcs_readings,2026-10-23,,BF95=2.13; BF98=2.24; Diesel=2.42
+C_tcs_readings,2026-11-06,,BF95=1.99; BF98=2.1; Diesel=2.34
+C_tcs_readings,2026-11-11,,BF95=1.94; BF98=2.05; Diesel=2.32
+C_tcs_readings,2026-11-18,,BF95=1.89; BF98=2.0; Diesel=2.29
+C_tcs_readings,2026-11-24,,BF95=1.83; BF98=1.94; Diesel=2.23
+C_tcs_vs_bfs_level,2026-08,,TCS mean BF95 1.960 vs BFS 1.95; TCS mean diesel 2.185 vs BFS 2.18
+C_tcs_vs_bfs_level,2026-09,,TCS mean BF95 2.075 vs BFS 2.02; TCS mean diesel 2.360 vs BFS 2.27
+C_tcs_vs_bfs_level,2026-10,,TCS mean BF95 2.130 vs BFS 2.12; TCS mean diesel 2.425 vs BFS 2.41
+C_fuel_nov_vs_oct,BF95,,Oct TCS base 2.130; Nov low -8.92% / central -6.92% / high -4.93%
+C_fuel_nov_vs_oct,Diesel,,Oct TCS base 2.425; Nov low -4.54% / central -3.61% / high -2.68%
+C_heating_oil_rules,"early=workday#1, mid=first workday>= 12th",-3.18,"Nov days 2026-11-02,2026-11-12; fit Sep 7.76% vs BFS 8.20%, Oct 11.17% vs BFS 9.81%; rms err 1.43pp"
+C_heating_oil_rules,"early=workday#1, mid=first workday>= 15th",-4.09,"Nov days 2026-11-02,2026-11-16; fit Sep 8.32% vs BFS 8.20%, Oct 11.35% vs BFS 9.81%; rms err 1.54pp"
+C_heating_oil_rules,"early=workday#1, mid=first workday>= 13th",-3.55,"Nov days 2026-11-02,2026-11-13; fit Sep 8.34% vs BFS 8.20%, Oct 11.36% vs BFS 9.81%; rms err 1.56pp"
+C_heating_oil_rules,"early=workday#1, mid=first workday>= 16th",-3.5,"Nov days 2026-11-02,2026-11-16; fit Sep 9.81% vs BFS 8.20%, Oct 9.16% vs BFS 9.81%; rms err 1.74pp"
+C_heating_oil_rules,"early=workday#1, mid=first workday>= 14th",-5.2,"Nov days 2026-11-02,2026-11-16; fit Sep 8.13% vs BFS 8.20%, Oct 12.83% vs BFS 9.81%; rms err 3.02pp"
+C_heating_oil_rules,"early=workday#2, mid=first workday>= 14th",-3.42,"Nov days 2026-11-03,2026-11-16; fit Sep 13.67% vs BFS 8.20%, Oct 8.08% vs BFS 9.81%; rms err 5.74pp"
+C_heating_oil_rules,"early=workday#2, mid=first workday>= 12th",-1.33,"Nov days 2026-11-03,2026-11-12; fit Sep 13.27% vs BFS 8.20%, Oct 6.47% vs BFS 9.81%; rms err 6.08pp"
+C_heating_oil_rules,"early=workday#3, mid=first workday>= 12th",-2.03,"Nov days 2026-11-04,2026-11-12; fit Sep 14.10% vs BFS 8.20%, Oct 7.56% vs BFS 9.81%; rms err 6.31pp"
+C_heating_oil_rules,"early=workday#3, mid=first workday>= 14th",-4.09,"Nov days 2026-11-04,2026-11-16; fit Sep 14.50% vs BFS 8.20%, Oct 9.17% vs BFS 9.81%; rms err 6.33pp"
+C_heating_oil_rules,"early=workday#2, mid=first workday>= 15th",-2.26,"Nov days 2026-11-03,2026-11-16; fit Sep 13.86% vs BFS 8.20%, Oct 6.65% vs BFS 9.81%; rms err 6.49pp"
+C_heating_oil_rules,"early=workday#2, mid=first workday>= 13th",-1.7,"Nov days 2026-11-03,2026-11-13; fit Sep 13.89% vs BFS 8.20%, Oct 6.65% vs BFS 9.81%; rms err 6.51pp"
+C_heating_oil_rules,"early=workday#3, mid=first workday>= 15th",-2.95,"Nov days 2026-11-04,2026-11-16; fit Sep 14.69% vs BFS 8.20%, Oct 7.73% vs BFS 9.81%; rms err 6.82pp"
+C_heating_oil_rules,"early=workday#3, mid=first workday>= 13th",-2.4,"Nov days 2026-11-04,2026-11-13; fit Sep 14.73% vs BFS 8.20%, Oct 7.74% vs BFS 9.81%; rms err 6.85pp"
+C_heating_oil_rules,"early=workday#2, mid=first workday>= 16th",-1.64,"Nov days 2026-11-03,2026-11-16; fit Sep 15.40% vs BFS 8.20%, Oct 4.57% vs BFS 9.81%; rms err 8.91pp"
+C_heating_oil_rules,"early=workday#3, mid=first workday>= 16th",-2.34,"Nov days 2026-11-04,2026-11-16; fit Sep 16.24% vs BFS 8.20%, Oct 5.64% vs BFS 9.81%; rms err 9.06pp"
+C_heating_oil_nov_vs_oct,range over 15 day rules (min/median best-5 fit/max) %,,-5.20 / -3.55 / -1.33
+D_oil_contribution,scenario high,-0.099,"heating oil -1.33%, petrol -4.93%, diesel -2.68%; ex-oil m/m needed -0.019%"
+D_oil_contribution,scenario central,-0.1507,"heating oil -3.55%, petrol -6.92%, diesel -3.61%; ex-oil m/m needed 0.035%"
+D_oil_contribution,scenario low,-0.1981,"heating oil -5.20%, petrol -8.92%, diesel -4.54%; ex-oil m/m needed 0.083%"
+E_analog_reweight_check,2008,-0.4104,actual published-basket m/m -0.6661
+E_analog_reweight_check,2009,0.1487,actual published-basket m/m 0.1931
+E_analog_reweight_check,2010,0.2094,actual published-basket m/m 0.2401
+E_analog_reweight_check,2011,-0.2475,actual published-basket m/m -0.1746
+E_analog_reweight_check,2012,-0.2719,actual published-basket m/m -0.3279
+E_analog_reweight_check,2013,-0.0097,actual published-basket m/m 0.0069
+E_analog_reweight_check,2014,0.0453,actual published-basket m/m -0.0390
+E_analog_reweight_check,2015,-0.1188,actual published-basket m/m -0.0720
+E_analog_reweight_check,2016,-0.1344,actual published-basket m/m -0.1978
+E_analog_reweight_check,2017,-0.0748,actual published-basket m/m -0.0727
+E_analog_reweight_check,2018,-0.221,actual published-basket m/m -0.2550
+E_analog_reweight_check,2019,-0.1517,actual published-basket m/m -0.1331
+E_analog_reweight_check,2020,-0.2644,actual published-basket m/m -0.2481
+E_analog_reweight_check,2021,0.0078,actual published-basket m/m 0.0386
+E_analog_reweight_check,2022,-0.0709,actual published-basket m/m 0.0039
+E_analog_reweight_check,2023,-0.3064,actual published-basket m/m -0.2418
+E_analog_reweight_check,2024,-0.1307,actual published-basket m/m -0.1349
+E_analog_reweight_check,2025,-0.176,actual published-basket m/m -0.2095
+
+E_analog_scenarios,analog_year,oil_scenario,rent_scenario,trend_adjusted,nov_mm_pct,nov_yoy_pct,prints
+E_analog_scenarios,2008,high,rent_hist,False,-0.137,1.5298,1.5
+E_analog_scenarios,2008,high,rent_hist,True,-0.2448,1.4202,1.4
+E_analog_scenarios,2008,high,rent+0.22,False,-0.2142,1.4513,1.5
+E_analog_scenarios,2008,high,rent+0.22,True,-0.3011,1.363,1.4
+E_analog_scenarios,2008,high,rent+0.45,False,-0.1709,1.4953,1.5
+E_analog_scenarios,2008,high,rent+0.45,True,-0.2578,1.407,1.4
+E_analog_scenarios,2008,high,rent+0.70,False,-0.1239,1.5432,1.5
+E_analog_scenarios,2008,high,rent+0.70,True,-0.2108,1.4548,1.5
+E_analog_scenarios,2008,central,rent_hist,False,-0.1887,1.4772,1.5
+E_analog_scenarios,2008,central,rent_hist,True,-0.2965,1.3676,1.4
+E_analog_scenarios,2008,central,rent+0.22,False,-0.2659,1.3988,1.4
+E_analog_scenarios,2008,central,rent+0.22,True,-0.3528,1.3104,1.3
+E_analog_scenarios,2008,central,rent+0.45,False,-0.2226,1.4428,1.4
+E_analog_scenarios,2008,central,rent+0.45,True,-0.3095,1.3544,1.4
+E_analog_scenarios,2008,central,rent+0.70,False,-0.1756,1.4906,1.5
+E_analog_scenarios,2008,central,rent+0.70,True,-0.2625,1.4022,1.4
+E_analog_scenarios,2008,low,rent_hist,False,-0.2361,1.429,1.4
+E_analog_scenarios,2008,low,rent_hist,True,-0.3439,1.3194,1.3
+E_analog_scenarios,2008,low,rent+0.22,False,-0.3133,1.3505,1.4
+E_analog_scenarios,2008,low,rent+0.22,True,-0.4002,1.2622,1.3
+E_analog_scenarios,2008,low,rent+0.45,False,-0.27,1.3945,1.4
+E_analog_scenarios,2008,low,rent+0.45,True,-0.3569,1.3062,1.3
+E_analog_scenarios,2008,low,rent+0.70,False,-0.223,1.4424,1.4
+E_analog_scenarios,2008,low,rent+0.70,True,-0.3099,1.354,1.4
+E_analog_scenarios,2009,high,rent_hist,False,-0.0483,1.6199,1.6
+E_analog_scenarios,2009,high,rent_hist,True,-0.02,1.6487,1.6
+E_analog_scenarios,2009,high,rent+0.22,False,-0.0375,1.6309,1.6
+E_analog_scenarios,2009,high,rent+0.22,True,-0.0147,1.6541,1.7
+E_analog_scenarios,2009,high,rent+0.45,False,0.0057,1.6749,1.7
+E_analog_scenarios,2009,high,rent+0.45,True,0.0286,1.6981,1.7
+E_analog_scenarios,2009,high,rent+0.70,False,0.0528,1.7227,1.7
+E_analog_scenarios,2009,high,rent+0.70,True,0.0756,1.746,1.7
+E_analog_scenarios,2009,central,rent_hist,False,-0.1001,1.5674,1.6
+E_analog_scenarios,2009,central,rent_hist,True,-0.0717,1.5961,1.6
+E_analog_scenarios,2009,central,rent+0.22,False,-0.0893,1.5783,1.6
+E_analog_scenarios,2009,central,rent+0.22,True,-0.0664,1.6015,1.6
+E_analog_scenarios,2009,central,rent+0.45,False,-0.046,1.6223,1.6
+E_analog_scenarios,2009,central,rent+0.45,True,-0.0231,1.6455,1.6
+E_analog_scenarios,2009,central,rent+0.70,False,0.0011,1.6702,1.7
+E_analog_scenarios,2009,central,rent+0.70,True,0.0239,1.6934,1.7
+E_analog_scenarios,2009,low,rent_hist,False,-0.1475,1.5191,1.5
+E_analog_scenarios,2009,low,rent_hist,True,-0.1192,1.5479,1.5
+E_analog_scenarios,2009,low,rent+0.22,False,-0.1367,1.5301,1.5
+E_analog_scenarios,2009,low,rent+0.22,True,-0.1139,1.5533,1.6
+E_analog_scenarios,2009,low,rent+0.45,False,-0.0934,1.5741,1.6
+E_analog_scenarios,2009,low,rent+0.45,True,-0.0706,1.5973,1.6
+E_analog_scenarios,2009,low,rent+0.70,False,-0.0464,1.6219,1.6
+E_analog_scenarios,2009,low,rent+0.70,True,-0.0235,1.6452,1.6
+E_analog_scenarios,2010,high,rent_hist,False,0.057,1.7271,1.7
+E_analog_scenarios,2010,high,rent_hist,True,0.1153,1.7864,1.8
+E_analog_scenarios,2010,high,rent+0.22,False,-0.0219,1.6468,1.6
+E_analog_scenarios,2010,high,rent+0.22,True,0.0251,1.6946,1.7
+E_analog_scenarios,2010,high,rent+0.45,False,0.0214,1.6908,1.7
+E_analog_scenarios,2010,high,rent+0.45,True,0.0684,1.7386,1.7
+E_analog_scenarios,2010,high,rent+0.70,False,0.0684,1.7386,1.7
+E_analog_scenarios,2010,high,rent+0.70,True,0.1154,1.7864,1.8
+E_analog_scenarios,2010,central,rent_hist,False,0.0053,1.6745,1.7
+E_analog_scenarios,2010,central,rent_hist,True,0.0636,1.7338,1.7
+E_analog_scenarios,2010,central,rent+0.22,False,-0.0736,1.5942,1.6
+E_analog_scenarios,2010,central,rent+0.22,True,-0.0266,1.642,1.6
+E_analog_scenarios,2010,central,rent+0.45,False,-0.0304,1.6382,1.6
+E_analog_scenarios,2010,central,rent+0.45,True,0.0167,1.686,1.7
+E_analog_scenarios,2010,central,rent+0.70,False,0.0167,1.6861,1.7
+E_analog_scenarios,2010,central,rent+0.70,True,0.0637,1.7339,1.7
+E_analog_scenarios,2010,low,rent_hist,False,-0.0421,1.6263,1.6
+E_analog_scenarios,2010,low,rent_hist,True,0.0162,1.6856,1.7
+E_analog_scenarios,2010,low,rent+0.22,False,-0.1211,1.546,1.5
+E_analog_scenarios,2010,low,rent+0.22,True,-0.074,1.5938,1.6
+E_analog_scenarios,2010,low,rent+0.45,False,-0.0778,1.59,1.6
+E_analog_scenarios,2010,low,rent+0.45,True,-0.0308,1.6378,1.6
+E_analog_scenarios,2010,low,rent+0.70,False,-0.0307,1.6378,1.6
+E_analog_scenarios,2010,low,rent+0.70,True,0.0163,1.6856,1.7
+E_analog_scenarios,2011,high,rent_hist,False,-0.3955,1.2669,1.3
+E_analog_scenarios,2011,high,rent_hist,True,-0.3001,1.364,1.4
+E_analog_scenarios,2011,high,rent+0.22,False,-0.412,1.2502,1.3
+E_analog_scenarios,2011,high,rent+0.22,True,-0.3351,1.3284,1.3
+E_analog_scenarios,2011,high,rent+0.45,False,-0.3688,1.2942,1.3
+E_analog_scenarios,2011,high,rent+0.45,True,-0.2918,1.3724,1.4
+E_analog_scenarios,2011,high,rent+0.70,False,-0.3217,1.342,1.3
+E_analog_scenarios,2011,high,rent+0.70,True,-0.2448,1.4202,1.4
+E_analog_scenarios,2011,central,rent_hist,False,-0.4473,1.2144,1.2
+E_analog_scenarios,2011,central,rent_hist,True,-0.3518,1.3114,1.3
+E_analog_scenarios,2011,central,rent+0.22,False,-0.4638,1.1976,1.2
+E_analog_scenarios,2011,central,rent+0.22,True,-0.3868,1.2758,1.3
+E_analog_scenarios,2011,central,rent+0.45,False,-0.4205,1.2416,1.2
+E_analog_scenarios,2011,central,rent+0.45,True,-0.3435,1.3198,1.3
+E_analog_scenarios,2011,central,rent+0.70,False,-0.3734,1.2894,1.3
+E_analog_scenarios,2011,central,rent+0.70,True,-0.2965,1.3677,1.4
+E_analog_scenarios,2011,low,rent_hist,False,-0.4947,1.1661,1.2
+E_analog_scenarios,2011,low,rent_hist,True,-0.3992,1.2632,1.3
+E_analog_scenarios,2011,low,rent+0.22,False,-0.5112,1.1494,1.1
+E_analog_scenarios,2011,low,rent+0.22,True,-0.4342,1.2276,1.2
+E_analog_scenarios,2011,low,rent+0.45,False,-0.4679,1.1934,1.2
+E_analog_scenarios,2011,low,rent+0.45,True,-0.391,1.2716,1.3
+E_analog_scenarios,2011,low,rent+0.70,False,-0.4209,1.2412,1.2
+E_analog_scenarios,2011,low,rent+0.70,True,-0.3439,1.3194,1.3
+E_analog_scenarios,2012,high,rent_hist,False,-0.2583,1.4065,1.4
+E_analog_scenarios,2012,high,rent_hist,True,-0.1585,1.5079,1.5
+E_analog_scenarios,2012,high,rent+0.22,False,-0.1757,1.4904,1.5
+E_analog_scenarios,2012,high,rent+0.22,True,-0.0953,1.5722,1.6
+E_analog_scenarios,2012,high,rent+0.45,False,-0.1324,1.5344,1.5
+E_analog_scenarios,2012,high,rent+0.45,True,-0.052,1.6162,1.6
+E_analog_scenarios,2012,high,rent+0.70,False,-0.0854,1.5823,1.6
+E_analog_scenarios,2012,high,rent+0.70,True,-0.0049,1.6641,1.7
+E_analog_scenarios,2012,central,rent_hist,False,-0.31,1.3539,1.4
+E_analog_scenarios,2012,central,rent_hist,True,-0.2102,1.4554,1.5
+E_analog_scenarios,2012,central,rent+0.22,False,-0.2274,1.4379,1.4
+E_analog_scenarios,2012,central,rent+0.22,True,-0.147,1.5196,1.5
+E_analog_scenarios,2012,central,rent+0.45,False,-0.1842,1.4819,1.5
+E_analog_scenarios,2012,central,rent+0.45,True,-0.1037,1.5636,1.6
+E_analog_scenarios,2012,central,rent+0.70,False,-0.1371,1.5297,1.5
+E_analog_scenarios,2012,central,rent+0.70,True,-0.0567,1.6115,1.6
+E_analog_scenarios,2012,low,rent_hist,False,-0.3574,1.3057,1.3
+E_analog_scenarios,2012,low,rent_hist,True,-0.2576,1.4071,1.4
+E_analog_scenarios,2012,low,rent+0.22,False,-0.2749,1.3896,1.4
+E_analog_scenarios,2012,low,rent+0.22,True,-0.1944,1.4714,1.5
+E_analog_scenarios,2012,low,rent+0.45,False,-0.2316,1.4336,1.4
+E_analog_scenarios,2012,low,rent+0.45,True,-0.1511,1.5154,1.5
+E_analog_scenarios,2012,low,rent+0.70,False,-0.1845,1.4815,1.5
+E_analog_scenarios,2012,low,rent+0.70,True,-0.1041,1.5633,1.6
+E_analog_scenarios,2013,high,rent_hist,False,-0.0578,1.6103,1.6
+E_analog_scenarios,2013,high,rent_hist,True,-0.0064,1.6626,1.7
+E_analog_scenarios,2013,high,rent+0.22,False,-0.0696,1.5984,1.6
+E_analog_scenarios,2013,high,rent+0.22,True,-0.0281,1.6405,1.6
+E_analog_scenarios,2013,high,rent+0.45,False,-0.0263,1.6424,1.6
+E_analog_scenarios,2013,high,rent+0.45,True,0.0152,1.6845,1.7
+E_analog_scenarios,2013,high,rent+0.70,False,0.0208,1.6902,1.7
+E_analog_scenarios,2013,high,rent+0.70,True,0.0622,1.7323,1.7
+E_analog_scenarios,2013,central,rent_hist,False,-0.1095,1.5577,1.6
+E_analog_scenarios,2013,central,rent_hist,True,-0.0581,1.61,1.6
+E_analog_scenarios,2013,central,rent+0.22,False,-0.1213,1.5458,1.5
+E_analog_scenarios,2013,central,rent+0.22,True,-0.0798,1.5879,1.6
+E_analog_scenarios,2013,central,rent+0.45,False,-0.078,1.5898,1.6
+E_analog_scenarios,2013,central,rent+0.45,True,-0.0366,1.6319,1.6
+E_analog_scenarios,2013,central,rent+0.70,False,-0.031,1.6376,1.6
+E_analog_scenarios,2013,central,rent+0.70,True,0.0105,1.6797,1.7
+E_analog_scenarios,2013,low,rent_hist,False,-0.1569,1.5095,1.5
+E_analog_scenarios,2013,low,rent_hist,True,-0.1055,1.5618,1.6
+E_analog_scenarios,2013,low,rent+0.22,False,-0.1687,1.4976,1.5
+E_analog_scenarios,2013,low,rent+0.22,True,-0.1273,1.5397,1.5
+E_analog_scenarios,2013,low,rent+0.45,False,-0.1254,1.5416,1.5
+E_analog_scenarios,2013,low,rent+0.45,True,-0.084,1.5837,1.6
+E_analog_scenarios,2013,low,rent+0.70,False,-0.0784,1.5894,1.6
+E_analog_scenarios,2013,low,rent+0.70,True,-0.0369,1.6315,1.6
+E_analog_scenarios,2014,high,rent_hist,False,0.0369,1.7066,1.7
+E_analog_scenarios,2014,high,rent_hist,True,0.0787,1.7491,1.7
+E_analog_scenarios,2014,high,rent+0.22,False,0.0412,1.711,1.7
+E_analog_scenarios,2014,high,rent+0.22,True,0.0749,1.7453,1.7
+E_analog_scenarios,2014,high,rent+0.45,False,0.0845,1.755,1.8
+E_analog_scenarios,2014,high,rent+0.45,True,0.1182,1.7893,1.8
+E_analog_scenarios,2014,high,rent+0.70,False,0.1316,1.8028,1.8
+E_analog_scenarios,2014,high,rent+0.70,True,0.1653,1.8371,1.8
+E_analog_scenarios,2014,central,rent_hist,False,-0.0148,1.654,1.7
+E_analog_scenarios,2014,central,rent_hist,True,0.027,1.6965,1.7
+E_analog_scenarios,2014,central,rent+0.22,False,-0.0105,1.6584,1.7
+E_analog_scenarios,2014,central,rent+0.22,True,0.0232,1.6927,1.7
+E_analog_scenarios,2014,central,rent+0.45,False,0.0328,1.7024,1.7
+E_analog_scenarios,2014,central,rent+0.45,True,0.0665,1.7367,1.7
+E_analog_scenarios,2014,central,rent+0.70,False,0.0799,1.7503,1.8
+E_analog_scenarios,2014,central,rent+0.70,True,0.1136,1.7845,1.8
+E_analog_scenarios,2014,low,rent_hist,False,-0.0623,1.6058,1.6
+E_analog_scenarios,2014,low,rent_hist,True,-0.0205,1.6483,1.6
+E_analog_scenarios,2014,low,rent+0.22,False,-0.0579,1.6102,1.6
+E_analog_scenarios,2014,low,rent+0.22,True,-0.0242,1.6445,1.6
+E_analog_scenarios,2014,low,rent+0.45,False,-0.0146,1.6542,1.7
+E_analog_scenarios,2014,low,rent+0.45,True,0.0191,1.6885,1.7
+E_analog_scenarios,2014,low,rent+0.70,False,0.0324,1.702,1.7
+E_analog_scenarios,2014,low,rent+0.70,True,0.0661,1.7363,1.7
+E_analog_scenarios,2015,high,rent_hist,False,-0.2593,1.4054,1.4
+E_analog_scenarios,2015,high,rent_hist,True,-0.1516,1.515,1.5
+E_analog_scenarios,2015,high,rent+0.22,False,-0.1379,1.5289,1.5
+E_analog_scenarios,2015,high,rent+0.22,True,-0.051,1.6172,1.6
+E_analog_scenarios,2015,high,rent+0.45,False,-0.0946,1.5729,1.6
+E_analog_scenarios,2015,high,rent+0.45,True,-0.0077,1.6612,1.7
+E_analog_scenarios,2015,high,rent+0.70,False,-0.0476,1.6207,1.6
+E_analog_scenarios,2015,high,rent+0.70,True,0.0393,1.7091,1.7
+E_analog_scenarios,2015,central,rent_hist,False,-0.3111,1.3528,1.4
+E_analog_scenarios,2015,central,rent_hist,True,-0.2033,1.4624,1.5
+E_analog_scenarios,2015,central,rent+0.22,False,-0.1896,1.4763,1.5
+E_analog_scenarios,2015,central,rent+0.22,True,-0.1027,1.5647,1.6
+E_analog_scenarios,2015,central,rent+0.45,False,-0.1463,1.5203,1.5
+E_analog_scenarios,2015,central,rent+0.45,True,-0.0594,1.6087,1.6
+E_analog_scenarios,2015,central,rent+0.70,False,-0.0993,1.5682,1.6
+E_analog_scenarios,2015,central,rent+0.70,True,-0.0124,1.6565,1.7
+E_analog_scenarios,2015,low,rent_hist,False,-0.3585,1.3046,1.3
+E_analog_scenarios,2015,low,rent_hist,True,-0.2507,1.4142,1.4
+E_analog_scenarios,2015,low,rent+0.22,False,-0.237,1.4281,1.4
+E_analog_scenarios,2015,low,rent+0.22,True,-0.1501,1.5164,1.5
+E_analog_scenarios,2015,low,rent+0.45,False,-0.1937,1.4721,1.5
+E_analog_scenarios,2015,low,rent+0.45,True,-0.1069,1.5604,1.6
+E_analog_scenarios,2015,low,rent+0.70,False,-0.1467,1.5199,1.5
+E_analog_scenarios,2015,low,rent+0.70,True,-0.0598,1.6083,1.6
+E_analog_scenarios,2016,high,rent_hist,False,-0.2132,1.4523,1.5
+E_analog_scenarios,2016,high,rent_hist,True,-0.1447,1.522,1.5
+E_analog_scenarios,2016,high,rent+0.22,False,-0.2732,1.3914,1.4
+E_analog_scenarios,2016,high,rent+0.22,True,-0.2179,1.4475,1.4
+E_analog_scenarios,2016,high,rent+0.45,False,-0.2299,1.4354,1.4
+E_analog_scenarios,2016,high,rent+0.45,True,-0.1746,1.4915,1.5
+E_analog_scenarios,2016,high,rent+0.70,False,-0.1828,1.4832,1.5
+E_analog_scenarios,2016,high,rent+0.70,True,-0.1276,1.5394,1.5
+E_analog_scenarios,2016,central,rent_hist,False,-0.2649,1.3998,1.4
+E_analog_scenarios,2016,central,rent_hist,True,-0.1964,1.4694,1.5
+E_analog_scenarios,2016,central,rent+0.22,False,-0.3249,1.3388,1.3
+E_analog_scenarios,2016,central,rent+0.22,True,-0.2696,1.3949,1.4
+E_analog_scenarios,2016,central,rent+0.45,False,-0.2816,1.3828,1.4
+E_analog_scenarios,2016,central,rent+0.45,True,-0.2264,1.439,1.4
+E_analog_scenarios,2016,central,rent+0.70,False,-0.2346,1.4306,1.4
+E_analog_scenarios,2016,central,rent+0.70,True,-0.1793,1.4868,1.5
+E_analog_scenarios,2016,low,rent_hist,False,-0.3123,1.3515,1.4
+E_analog_scenarios,2016,low,rent_hist,True,-0.2438,1.4212,1.4
+E_analog_scenarios,2016,low,rent+0.22,False,-0.3723,1.2906,1.3
+E_analog_scenarios,2016,low,rent+0.22,True,-0.3171,1.3467,1.3
+E_analog_scenarios,2016,low,rent+0.45,False,-0.329,1.3346,1.3
+E_analog_scenarios,2016,low,rent+0.45,True,-0.2738,1.3907,1.4
+E_analog_scenarios,2016,low,rent+0.70,False,-0.282,1.3824,1.4
+E_analog_scenarios,2016,low,rent+0.70,True,-0.2267,1.4386,1.4
+E_analog_scenarios,2017,high,rent_hist,False,-0.2319,1.4333,1.4
+E_analog_scenarios,2017,high,rent_hist,True,-0.2227,1.4426,1.4
+E_analog_scenarios,2017,high,rent+0.22,False,-0.1687,1.4975,1.5
+E_analog_scenarios,2017,high,rent+0.22,True,-0.1613,1.5051,1.5
+E_analog_scenarios,2017,high,rent+0.45,False,-0.1255,1.5415,1.5
+E_analog_scenarios,2017,high,rent+0.45,True,-0.1181,1.5491,1.5
+E_analog_scenarios,2017,high,rent+0.70,False,-0.0784,1.5894,1.6
+E_analog_scenarios,2017,high,rent+0.70,True,-0.071,1.5969,1.6
+E_analog_scenarios,2017,central,rent_hist,False,-0.2836,1.3807,1.4
+E_analog_scenarios,2017,central,rent_hist,True,-0.2744,1.3901,1.4
+E_analog_scenarios,2017,central,rent+0.22,False,-0.2205,1.4449,1.4
+E_analog_scenarios,2017,central,rent+0.22,True,-0.2131,1.4525,1.5
+E_analog_scenarios,2017,central,rent+0.45,False,-0.1772,1.489,1.5
+E_analog_scenarios,2017,central,rent+0.45,True,-0.1698,1.4965,1.5
+E_analog_scenarios,2017,central,rent+0.70,False,-0.1301,1.5368,1.5
+E_analog_scenarios,2017,central,rent+0.70,True,-0.1227,1.5443,1.5
+E_analog_scenarios,2017,low,rent_hist,False,-0.3311,1.3325,1.3
+E_analog_scenarios,2017,low,rent_hist,True,-0.3219,1.3418,1.3
+E_analog_scenarios,2017,low,rent+0.22,False,-0.2679,1.3967,1.4
+E_analog_scenarios,2017,low,rent+0.22,True,-0.2605,1.4043,1.4
+E_analog_scenarios,2017,low,rent+0.45,False,-0.2246,1.4407,1.4
+E_analog_scenarios,2017,low,rent+0.45,True,-0.2172,1.4483,1.4
+E_analog_scenarios,2017,low,rent+0.70,False,-0.1776,1.4886,1.5
+E_analog_scenarios,2017,low,rent+0.70,True,-0.1702,1.4961,1.5
+E_analog_scenarios,2018,high,rent_hist,False,-0.3408,1.3226,1.3
+E_analog_scenarios,2018,high,rent_hist,True,-0.3389,1.3245,1.3
+E_analog_scenarios,2018,high,rent+0.22,False,-0.309,1.3549,1.4
+E_analog_scenarios,2018,high,rent+0.22,True,-0.3075,1.3564,1.4
+E_analog_scenarios,2018,high,rent+0.45,False,-0.2657,1.3989,1.4
+E_analog_scenarios,2018,high,rent+0.45,True,-0.2642,1.4004,1.4
+E_analog_scenarios,2018,high,rent+0.70,False,-0.2187,1.4467,1.4
+E_analog_scenarios,2018,high,rent+0.70,True,-0.2172,1.4483,1.4
+E_analog_scenarios,2018,central,rent_hist,False,-0.3925,1.27,1.3
+E_analog_scenarios,2018,central,rent_hist,True,-0.3906,1.2719,1.3
+E_analog_scenarios,2018,central,rent+0.22,False,-0.3607,1.3023,1.3
+E_analog_scenarios,2018,central,rent+0.22,True,-0.3592,1.3038,1.3
+E_analog_scenarios,2018,central,rent+0.45,False,-0.3175,1.3463,1.3
+E_analog_scenarios,2018,central,rent+0.45,True,-0.316,1.3479,1.3
+E_analog_scenarios,2018,central,rent+0.70,False,-0.2704,1.3942,1.4
+E_analog_scenarios,2018,central,rent+0.70,True,-0.2689,1.3957,1.4
+E_analog_scenarios,2018,low,rent_hist,False,-0.4399,1.2218,1.2
+E_analog_scenarios,2018,low,rent_hist,True,-0.4381,1.2237,1.2
+E_analog_scenarios,2018,low,rent+0.22,False,-0.4082,1.2541,1.3
+E_analog_scenarios,2018,low,rent+0.22,True,-0.4067,1.2556,1.3
+E_analog_scenarios,2018,low,rent+0.45,False,-0.3649,1.2981,1.3
+E_analog_scenarios,2018,low,rent+0.45,True,-0.3634,1.2996,1.3
+E_analog_scenarios,2018,low,rent+0.70,False,-0.3178,1.3459,1.3
+E_analog_scenarios,2018,low,rent+0.70,True,-0.3163,1.3475,1.3
+E_analog_scenarios,2019,high,rent_hist,False,-0.2211,1.4443,1.4
+E_analog_scenarios,2019,high,rent_hist,True,-0.1747,1.4915,1.5
+E_analog_scenarios,2019,high,rent+0.22,False,-0.2819,1.3825,1.4
+E_analog_scenarios,2019,high,rent+0.22,True,-0.2445,1.4205,1.4
+E_analog_scenarios,2019,high,rent+0.45,False,-0.2386,1.4265,1.4
+E_analog_scenarios,2019,high,rent+0.45,True,-0.2012,1.4645,1.5
+E_analog_scenarios,2019,high,rent+0.70,False,-0.1916,1.4743,1.5
+E_analog_scenarios,2019,high,rent+0.70,True,-0.1542,1.5123,1.5
+E_analog_scenarios,2019,central,rent_hist,False,-0.2728,1.3918,1.4
+E_analog_scenarios,2019,central,rent_hist,True,-0.2264,1.4389,1.4
+E_analog_scenarios,2019,central,rent+0.22,False,-0.3336,1.3299,1.3
+E_analog_scenarios,2019,central,rent+0.22,True,-0.2962,1.3679,1.4
+E_analog_scenarios,2019,central,rent+0.45,False,-0.2903,1.3739,1.4
+E_analog_scenarios,2019,central,rent+0.45,True,-0.2529,1.4119,1.4
+E_analog_scenarios,2019,central,rent+0.70,False,-0.2433,1.4217,1.4
+E_analog_scenarios,2019,central,rent+0.70,True,-0.2059,1.4597,1.5
+E_analog_scenarios,2019,low,rent_hist,False,-0.3202,1.3435,1.3
+E_analog_scenarios,2019,low,rent_hist,True,-0.2738,1.3907,1.4
+E_analog_scenarios,2019,low,rent+0.22,False,-0.3811,1.2817,1.3
+E_analog_scenarios,2019,low,rent+0.22,True,-0.3437,1.3197,1.3
+E_analog_scenarios,2019,low,rent+0.45,False,-0.3378,1.3257,1.3
+E_analog_scenarios,2019,low,rent+0.45,True,-0.3004,1.3637,1.4
+E_analog_scenarios,2019,low,rent+0.70,False,-0.2907,1.3735,1.4
+E_analog_scenarios,2019,low,rent+0.70,True,-0.2533,1.4115,1.4
+E_analog_scenarios,2020,high,rent_hist,False,-0.3434,1.3199,1.3
+E_analog_scenarios,2020,high,rent_hist,True,-0.2855,1.3789,1.4
+E_analog_scenarios,2020,high,rent+0.22,False,-0.3372,1.3262,1.3
+E_analog_scenarios,2020,high,rent+0.22,True,-0.2905,1.3738,1.4
+E_analog_scenarios,2020,high,rent+0.45,False,-0.2939,1.3702,1.4
+E_analog_scenarios,2020,high,rent+0.45,True,-0.2472,1.4178,1.4
+E_analog_scenarios,2020,high,rent+0.70,False,-0.2469,1.4181,1.4
+E_analog_scenarios,2020,high,rent+0.70,True,-0.2002,1.4656,1.5
+E_analog_scenarios,2020,central,rent_hist,False,-0.3951,1.2673,1.3
+E_analog_scenarios,2020,central,rent_hist,True,-0.3372,1.3263,1.3
+E_analog_scenarios,2020,central,rent+0.22,False,-0.3889,1.2737,1.3
+E_analog_scenarios,2020,central,rent+0.22,True,-0.3422,1.3212,1.3
+E_analog_scenarios,2020,central,rent+0.45,False,-0.3457,1.3177,1.3
+E_analog_scenarios,2020,central,rent+0.45,True,-0.2989,1.3652,1.4
+E_analog_scenarios,2020,central,rent+0.70,False,-0.2986,1.3655,1.4
+E_analog_scenarios,2020,central,rent+0.70,True,-0.2519,1.413,1.4
+E_analog_scenarios,2020,low,rent_hist,False,-0.4426,1.2191,1.2
+E_analog_scenarios,2020,low,rent_hist,True,-0.3846,1.2781,1.3
+E_analog_scenarios,2020,low,rent+0.22,False,-0.4364,1.2254,1.2
+E_analog_scenarios,2020,low,rent+0.22,True,-0.3896,1.273,1.3
+E_analog_scenarios,2020,low,rent+0.45,False,-0.3931,1.2694,1.3
+E_analog_scenarios,2020,low,rent+0.45,True,-0.3463,1.317,1.3
+E_analog_scenarios,2020,low,rent+0.70,False,-0.346,1.3173,1.3
+E_analog_scenarios,2020,low,rent+0.70,True,-0.2993,1.3648,1.4
+E_analog_scenarios,2021,high,rent_hist,False,-0.1744,1.4918,1.5
+E_analog_scenarios,2021,high,rent_hist,True,-0.1638,1.5026,1.5
+E_analog_scenarios,2021,high,rent+0.22,False,-0.1748,1.4914,1.5
+E_analog_scenarios,2021,high,rent+0.22,True,-0.1662,1.5001,1.5
+E_analog_scenarios,2021,high,rent+0.45,False,-0.1315,1.5354,1.5
+E_analog_scenarios,2021,high,rent+0.45,True,-0.1229,1.5441,1.5
+E_analog_scenarios,2021,high,rent+0.70,False,-0.0844,1.5832,1.6
+E_analog_scenarios,2021,high,rent+0.70,True,-0.0758,1.592,1.6
+E_analog_scenarios,2021,central,rent_hist,False,-0.2261,1.4392,1.4
+E_analog_scenarios,2021,central,rent_hist,True,-0.2155,1.45,1.5
+E_analog_scenarios,2021,central,rent+0.22,False,-0.2265,1.4388,1.4
+E_analog_scenarios,2021,central,rent+0.22,True,-0.2179,1.4476,1.4
+E_analog_scenarios,2021,central,rent+0.45,False,-0.1832,1.4828,1.5
+E_analog_scenarios,2021,central,rent+0.45,True,-0.1746,1.4916,1.5
+E_analog_scenarios,2021,central,rent+0.70,False,-0.1361,1.5307,1.5
+E_analog_scenarios,2021,central,rent+0.70,True,-0.1276,1.5394,1.5
+E_analog_scenarios,2021,low,rent_hist,False,-0.2736,1.391,1.4
+E_analog_scenarios,2021,low,rent_hist,True,-0.2629,1.4018,1.4
+E_analog_scenarios,2021,low,rent+0.22,False,-0.2739,1.3906,1.4
+E_analog_scenarios,2021,low,rent+0.22,True,-0.2653,1.3993,1.4
+E_analog_scenarios,2021,low,rent+0.45,False,-0.2306,1.4346,1.4
+E_analog_scenarios,2021,low,rent+0.45,True,-0.222,1.4433,1.4
+E_analog_scenarios,2021,low,rent+0.70,False,-0.1836,1.4824,1.5
+E_analog_scenarios,2021,low,rent+0.70,True,-0.175,1.4912,1.5
+E_analog_scenarios,2022,high,rent_hist,False,-0.1473,1.5193,1.5
+E_analog_scenarios,2022,high,rent_hist,True,-0.2961,1.3681,1.4
+E_analog_scenarios,2022,high,rent+0.22,False,-0.1722,1.494,1.5
+E_analog_scenarios,2022,high,rent+0.22,True,-0.2921,1.3721,1.4
+E_analog_scenarios,2022,high,rent+0.45,False,-0.1289,1.538,1.5
+E_analog_scenarios,2022,high,rent+0.45,True,-0.2488,1.4161,1.4
+E_analog_scenarios,2022,high,rent+0.70,False,-0.0818,1.5859,1.6
+E_analog_scenarios,2022,high,rent+0.70,True,-0.2018,1.4639,1.5
+E_analog_scenarios,2022,central,rent_hist,False,-0.199,1.4668,1.5
+E_analog_scenarios,2022,central,rent_hist,True,-0.3478,1.3155,1.3
+E_analog_scenarios,2022,central,rent+0.22,False,-0.2239,1.4415,1.4
+E_analog_scenarios,2022,central,rent+0.22,True,-0.3438,1.3195,1.3
+E_analog_scenarios,2022,central,rent+0.45,False,-0.1806,1.4855,1.5
+E_analog_scenarios,2022,central,rent+0.45,True,-0.3006,1.3635,1.4
+E_analog_scenarios,2022,central,rent+0.70,False,-0.1336,1.5333,1.5
+E_analog_scenarios,2022,central,rent+0.70,True,-0.2535,1.4113,1.4
+E_analog_scenarios,2022,low,rent_hist,False,-0.2464,1.4185,1.4
+E_analog_scenarios,2022,low,rent_hist,True,-0.3952,1.2673,1.3
+E_analog_scenarios,2022,low,rent+0.22,False,-0.2713,1.3932,1.4
+E_analog_scenarios,2022,low,rent+0.22,True,-0.3913,1.2713,1.3
+E_analog_scenarios,2022,low,rent+0.45,False,-0.228,1.4372,1.4
+E_analog_scenarios,2022,low,rent+0.45,True,-0.348,1.3153,1.3
+E_analog_scenarios,2022,low,rent+0.70,False,-0.181,1.4851,1.5
+E_analog_scenarios,2022,low,rent+0.70,True,-0.3009,1.3631,1.4
+E_analog_scenarios,2023,high,rent_hist,False,-0.2811,1.3833,1.4
+E_analog_scenarios,2023,high,rent_hist,True,-0.3869,1.2758,1.3
+E_analog_scenarios,2023,high,rent+0.22,False,-0.4509,1.2106,1.2
+E_analog_scenarios,2023,high,rent+0.22,True,-0.5362,1.1239,1.1
+E_analog_scenarios,2023,high,rent+0.45,False,-0.4077,1.2546,1.3
+E_analog_scenarios,2023,high,rent+0.45,True,-0.4929,1.1679,1.2
+E_analog_scenarios,2023,high,rent+0.70,False,-0.3606,1.3024,1.3
+E_analog_scenarios,2023,high,rent+0.70,True,-0.4459,1.2157,1.2
+E_analog_scenarios,2023,central,rent_hist,False,-0.3328,1.3307,1.3
+E_analog_scenarios,2023,central,rent_hist,True,-0.4386,1.2232,1.2
+E_analog_scenarios,2023,central,rent+0.22,False,-0.5027,1.158,1.2
+E_analog_scenarios,2023,central,rent+0.22,True,-0.5879,1.0713,1.1
+E_analog_scenarios,2023,central,rent+0.45,False,-0.4594,1.202,1.2
+E_analog_scenarios,2023,central,rent+0.45,True,-0.5447,1.1153,1.1
+E_analog_scenarios,2023,central,rent+0.70,False,-0.4123,1.2499,1.2
+E_analog_scenarios,2023,central,rent+0.70,True,-0.4976,1.1632,1.2
+E_analog_scenarios,2023,low,rent_hist,False,-0.3802,1.2825,1.3
+E_analog_scenarios,2023,low,rent_hist,True,-0.486,1.175,1.2
+E_analog_scenarios,2023,low,rent+0.22,False,-0.5501,1.1098,1.1
+E_analog_scenarios,2023,low,rent+0.22,True,-0.6354,1.0231,1.0
+E_analog_scenarios,2023,low,rent+0.45,False,-0.5068,1.1538,1.2
+E_analog_scenarios,2023,low,rent+0.45,True,-0.5921,1.0671,1.1
+E_analog_scenarios,2023,low,rent+0.70,False,-0.4598,1.2016,1.2
+E_analog_scenarios,2023,low,rent+0.70,True,-0.545,1.1149,1.1
+E_analog_scenarios,2024,high,rent_hist,False,-0.2416,1.4234,1.4
+E_analog_scenarios,2024,high,rent_hist,True,-0.2739,1.3906,1.4
+E_analog_scenarios,2024,high,rent+0.22,False,-0.293,1.3712,1.4
+E_analog_scenarios,2024,high,rent+0.22,True,-0.3191,1.3447,1.3
+E_analog_scenarios,2024,high,rent+0.45,False,-0.2497,1.4152,1.4
+E_analog_scenarios,2024,high,rent+0.45,True,-0.2758,1.3887,1.4
+E_analog_scenarios,2024,high,rent+0.70,False,-0.2027,1.463,1.5
+E_analog_scenarios,2024,high,rent+0.70,True,-0.2288,1.4365,1.4
+E_analog_scenarios,2024,central,rent_hist,False,-0.2933,1.3709,1.4
+E_analog_scenarios,2024,central,rent_hist,True,-0.3256,1.338,1.3
+E_analog_scenarios,2024,central,rent+0.22,False,-0.3447,1.3186,1.3
+E_analog_scenarios,2024,central,rent+0.22,True,-0.3708,1.2921,1.3
+E_analog_scenarios,2024,central,rent+0.45,False,-0.3015,1.3626,1.4
+E_analog_scenarios,2024,central,rent+0.45,True,-0.3275,1.3361,1.3
+E_analog_scenarios,2024,central,rent+0.70,False,-0.2544,1.4104,1.4
+E_analog_scenarios,2024,central,rent+0.70,True,-0.2805,1.3839,1.4
+E_analog_scenarios,2024,low,rent_hist,False,-0.3408,1.3226,1.3
+E_analog_scenarios,2024,low,rent_hist,True,-0.3731,1.2898,1.3
+E_analog_scenarios,2024,low,rent+0.22,False,-0.3922,1.2704,1.3
+E_analog_scenarios,2024,low,rent+0.22,True,-0.4182,1.2439,1.2
+E_analog_scenarios,2024,low,rent+0.45,False,-0.3489,1.3144,1.3
+E_analog_scenarios,2024,low,rent+0.45,True,-0.3749,1.2879,1.3
+E_analog_scenarios,2024,low,rent+0.70,False,-0.3019,1.3622,1.4
+E_analog_scenarios,2024,low,rent+0.70,True,-0.3279,1.3357,1.3
+E_analog_scenarios,2025,high,rent_hist,False,-0.3168,1.347,1.3
+E_analog_scenarios,2025,high,rent_hist,True,-0.2799,1.3845,1.4
+E_analog_scenarios,2025,high,rent+0.22,False,-0.3176,1.3461,1.3
+E_analog_scenarios,2025,high,rent+0.22,True,-0.2879,1.3764,1.4
+E_analog_scenarios,2025,high,rent+0.45,False,-0.2744,1.3901,1.4
+E_analog_scenarios,2025,high,rent+0.45,True,-0.2446,1.4204,1.4
+E_analog_scenarios,2025,high,rent+0.70,False,-0.2273,1.438,1.4
+E_analog_scenarios,2025,high,rent+0.70,True,-0.1976,1.4682,1.5
+E_analog_scenarios,2025,central,rent_hist,False,-0.3685,1.2945,1.3
+E_analog_scenarios,2025,central,rent_hist,True,-0.3316,1.332,1.3
+E_analog_scenarios,2025,central,rent+0.22,False,-0.3694,1.2936,1.3
+E_analog_scenarios,2025,central,rent+0.22,True,-0.3396,1.3238,1.3
+E_analog_scenarios,2025,central,rent+0.45,False,-0.3261,1.3376,1.3
+E_analog_scenarios,2025,central,rent+0.45,True,-0.2963,1.3678,1.4
+E_analog_scenarios,2025,central,rent+0.70,False,-0.279,1.3854,1.4
+E_analog_scenarios,2025,central,rent+0.70,True,-0.2493,1.4156,1.4
+E_analog_scenarios,2025,low,rent_hist,False,-0.4159,1.2462,1.2
+E_analog_scenarios,2025,low,rent_hist,True,-0.379,1.2837,1.3
+E_analog_scenarios,2025,low,rent+0.22,False,-0.4168,1.2453,1.2
+E_analog_scenarios,2025,low,rent+0.22,True,-0.387,1.2756,1.3
+E_analog_scenarios,2025,low,rent+0.45,False,-0.3735,1.2893,1.3
+E_analog_scenarios,2025,low,rent+0.45,True,-0.3438,1.3196,1.3
+E_analog_scenarios,2025,low,rent+0.70,False,-0.3265,1.3372,1.3
+E_analog_scenarios,2025,low,rent+0.70,True,-0.2967,1.3674,1.4
+
+H_heizoel24_daily,2026-07-31,145.24,https://www.heizoel24.ch/news/artikel/005318-heizoelpreise-klettern-auf-2-monatshoch-31-07-2026
+H_heizoel24_daily,2026-08-03,141.59,https://www.heizoel24.ch/news/artikel/005319-moegliche-iran-gespraeche-druecken-oelpreise-03-08-2026
+H_heizoel24_daily,2026-08-04,134.06,https://www.heizoel24.ch/news/artikel/005320-oelpreise-wieder-rauf-keine-gespraeche-in-sicht-04-08-2026
+H_heizoel24_daily,2026-08-05,132.15,https://www.heizoel24.ch/news/artikel/005321-heizoelpreise-die-talfahrt-geht-weiter-05-08-2026
+H_heizoel24_daily,2026-08-06,132.33,https://www.heizoel24.ch/news/artikel/005322-oel-und-heizoelpreise-warten-auf-impulse-06-08-2026
+H_heizoel24_daily,2026-08-07,135.68,https://www.heizoel24.ch/news/artikel/005323-irans-bedingungen-befeuern-oelpreise-07-08-2026
+H_heizoel24_daily,2026-08-10,136.72,https://www.heizoel24.ch/news/artikel/005324-oel-und-heizoelpreise-fester-zum-wochenstart-10-08-2026
+H_heizoel24_daily,2026-08-11,144.98,https://www.heizoel24.ch/news/artikel/005325-angriffswellen-auf-raffinerien-treiben-gasoelpreise-11-08-2026
+H_heizoel24_daily,2026-08-12,143.27,https://www.heizoel24.ch/news/artikel/005326-heizoelpreise-klettern-auf-35-monatshoch-12-08-2026
+H_heizoel24_daily,2026-08-13,141.76,https://www.heizoel24.ch/news/artikel/005327-heizoelpreise-legen-eine-pause-ein-13-08-2026
+H_heizoel24_daily,2026-08-14,142.3,https://www.heizoel24.ch/news/artikel/005328-oelpreise-steigen-vor-ablauf-der-frist-14-08-2026
+H_heizoel24_daily,2026-08-17,142.23,https://www.heizoel24.ch/news/artikel/005329-teurer-heizoel-august-fuer-verbraucher-17-08-2026
+H_heizoel24_daily,2026-08-18,146.15,https://www.heizoel24.ch/news/artikel/005330-heizoelpreise-springen-auf-4-monatshoch-18-08-2026
+H_heizoel24_daily,2026-08-19,143.41,https://www.heizoel24.ch/news/artikel/005331-oelbullen-behalten-die-oberhand-19-08-2026
+H_heizoel24_daily,2026-08-20,140.38,https://www.heizoel24.ch/news/artikel/005332-heizoelpreise-stoppen-ihren-hoehenflug-20-08-2026
+H_heizoel24_daily,2026-08-21,141.18,https://www.heizoel24.ch/news/artikel/005333-oelpreise-warten-auf-us-sanktionsplan-21-08-2026
+H_heizoel24_daily,2026-08-24,140.29,https://www.heizoel24.ch/news/artikel/005334-oelmarkt-haelt-vor-us-sanktionsplan-still-24-08-2026
+H_heizoel24_daily,2026-08-25,138.6,https://www.heizoel24.ch/news/artikel/005335-us-strafmassnahmen-verpuffen-am-oelmarkt-25-08-2026
+H_heizoel24_daily,2026-08-26,133.57,https://www.heizoel24.ch/news/artikel/005336-heizoelpreise-fallen-auf-2-wochen-tief-26-08-2026
+H_heizoel24_daily,2026-08-27,135.91,https://www.heizoel24.ch/news/artikel/005337-heizoelpreise-schwanken-durch-den-august-27-08-2026
+H_heizoel24_daily,2026-08-28,136.9,https://www.heizoel24.ch/news/artikel/005338-oelpreise-liebaeugeln-wieder-mit-90er-marke-28-08-2026
+H_heizoel24_daily,2026-08-31,141.53,https://www.heizoel24.ch/news/artikel/005339-neue-us-angriffe-treiben-oelpreise-31-08-2026
+H_heizoel24_daily,2026-09-01,144.22,https://www.heizoel24.ch/news/artikel/005340-der-heizoel-herbst-startet-teuer-01-09-2026
+H_heizoel24_daily,2026-09-02,151.39,https://www.heizoel24.ch/news/artikel/005341-heizoelpreise-schiessen-durch-die-decke-02-09-2026
+H_heizoel24_daily,2026-09-03,151.5,https://www.heizoel24.ch/news/artikel/005342-heizoelpreise-verschnaufen-auf-5-monatshoch-03-09-2026
+H_heizoel24_daily,2026-09-04,150.4,https://www.heizoel24.ch/news/artikel/005343-oel-und-heizoelpreise-auf-wochensicht-deutlich-teurer-04-09-2026
+H_heizoel24_daily,2026-09-07,152.31,https://www.heizoel24.ch/news/artikel/005344-oelpreise-steigen-nach-tankerangriffen-07-09-2026
+H_heizoel24_daily,2026-09-08,154.37,https://www.heizoel24.ch/news/artikel/005345-heizoel-ist-das-jahreshoch-bald-geknackt-08-09-2026
+H_heizoel24_daily,2026-09-09,154.27,https://www.heizoel24.ch/news/artikel/005346-heizoelpreise-finden-keinen-deckel-09-09-2026
+H_heizoel24_daily,2026-09-10,152.41,https://www.heizoel24.ch/news/artikel/005347-teuerster-monat-fuer-heizoelkunden-10-09-2026
+H_heizoel24_daily,2026-09-11,159.83,https://www.heizoel24.ch/news/artikel/005348-heizoelpreise-schiessen-auf-neues-jahreshoch-11-09-2026
+H_heizoel24_daily,2026-09-14,162.75,https://www.heizoel24.ch/news/artikel/005349-heizoel-auf-hoechstem-stand-seit-2022-14-09-2026
+H_heizoel24_daily,2026-09-15,163.2,https://www.heizoel24.ch/news/artikel/005350-heizoel-taeglich-gruesst-das-jahreshoch-15-09-2026
+H_heizoel24_daily,2026-09-16,167.45,https://www.heizoel24.ch/news/artikel/005351-oelbullen-behalten-die-oberhand-16-09-2026
+H_heizoel24_daily,2026-09-17,164.27,https://www.heizoel24.ch/news/artikel/005352-oelpreise-treten-auf-die-bremse-17-09-2026
+H_heizoel24_daily,2026-09-18,161.38,https://www.heizoel24.ch/news/artikel/005353-heizoelpreise-zeigen-leichte-entspannung-18-09-2026
+H_heizoel24_daily,2026-09-21,159.41,https://www.heizoel24.ch/news/artikel/005354-oel-und-heizoelpreise-legen-rueckwaertsgang-ein-21-09-2026
+H_heizoel24_daily,2026-09-22,162.07,https://www.heizoel24.ch/news/artikel/005355-oelmarkt-schaut-auf-new-york-22-09-2026
+H_heizoel24_daily,2026-09-23,166.74,https://www.heizoel24.ch/news/artikel/005356-gasoelpreise-ziehen-kraeftig-an-23-09-2026
+H_heizoel24_daily,2026-09-24,165.86,https://www.heizoel24.ch/news/artikel/005357-achterbahnwoche-fuer-die-heizoelpreise-24-09-2026
+H_heizoel24_daily,2026-09-25,164.51,https://www.heizoel24.ch/news/artikel/005358-hormus-plan-drueckt-oelpreise-25-09-2026
+H_heizoel24_daily,2026-09-28,166.89,https://www.heizoel24.ch/news/artikel/005359-die-oelbullen-uebernehmen-wieder-28-09-2026
+H_heizoel24_daily,2026-09-29,163.29,https://www.heizoel24.ch/news/artikel/005360-oelpreise-im-ping-pong-modus-29-09-2026
+H_heizoel24_daily,2026-09-30,167.68,https://www.heizoel24.ch/news/artikel/005361-heizoelpreise-stabilisieren-sich-wieder-30-09-2026
+H_heizoel24_daily,2026-10-01,169.4,https://www.heizoel24.ch/news/artikel/005362-heizoelpreise-starten-teuer-in-die-heizsaison-01-10-2026
+H_heizoel24_daily,2026-10-02,162.59,https://www.heizoel24.ch/news/artikel/005363-heizoelpreise-fallen-zum-wochenschluss-02-10-2026
+H_heizoel24_daily,2026-10-05,166.13,https://www.heizoel24.ch/news/artikel/005364-heizoelpreise-oktober-zeigt-sich-gelassen-05-10-2026
+H_heizoel24_daily,2026-10-06,163.63,https://www.heizoel24.ch/news/artikel/005365-heizoelpreise-fallen-auf-3-wochen-tief-06-10-2026
+H_heizoel24_daily,2026-10-07,169.02,https://www.heizoel24.ch/news/artikel/005366-heizoelpreise-pendeln-im-engen-korridor-07-10-2026
+H_heizoel24_daily,2026-10-08,173.19,https://www.heizoel24.ch/news/artikel/005367-heizoelpreise-ziehen-auf-oktoberhoch-08-10-2026
+H_heizoel24_daily,2026-10-09,176.03,https://www.heizoel24.ch/news/artikel/005368-heizoelpreise-ziehen-zum-wochenende-weiter-an-09-10-2026
+H_heizoel24_daily,2026-10-12,171.87,https://www.heizoel24.ch/news/artikel/005369-diesel-deal-drueckt-gasoelpreise-12-10-2026
+H_heizoel24_daily,2026-10-13,172.45,https://www.heizoel24.ch/news/artikel/005370-heizoelpreise-tasten-sich-nach-unten-13-10-2026
+H_heizoel24_daily,2026-10-14,176.94,https://www.heizoel24.ch/news/artikel/005371-heizoel-im-jojo-modus-14-10-2026
+H_heizoel24_daily,2026-10-15,172.91,https://www.heizoel24.ch/news/artikel/005372-heizoelpreise-machen-rolle-rueckwaerts-15-10-2026
+H_heizoel24_daily,2026-10-16,170.82,https://www.heizoel24.ch/news/artikel/005373-heizoel-geht-guenstiger-ins-wochenende-16-10-2026
+H_heizoel24_daily,2026-10-19,171.21,https://www.heizoel24.ch/news/artikel/005374-heizoelpreise-verharren-trotz-oelpreisminus-19-10-2026
+H_heizoel24_daily,2026-10-20,174.97,https://www.heizoel24.ch/news/artikel/005375-gasoel-treibt-heizoelpreise-nach-oben-20-10-2026
+H_heizoel24_daily,2026-10-21,173.11,https://www.heizoel24.ch/news/artikel/005376-heizoelpreise-wandern-weiter-nach-oben-21-10-2026
+H_heizoel24_daily,2026-10-22,171.6,https://www.heizoel24.ch/news/artikel/005377-heizoel-holt-kurz-luft-22-10-2026
+H_heizoel24_daily,2026-10-23,174.13,https://www.heizoel24.ch/news/artikel/005378-oelpreishoch-hebt-heizoelpreise-23-10-2026
+H_heizoel24_daily,2026-10-26,174.33,https://www.heizoel24.ch/news/artikel/005379-heizoel-nach-gasoel-rekordhoch-kaum-guenstiger-26-10-2026
+H_heizoel24_daily,2026-10-27,178.46,https://www.heizoel24.ch/news/artikel/005380-heizoelpreise-ziehen-wieder-leicht-an-27-10-2026
+H_heizoel24_daily,2026-10-28,173.79,https://www.heizoel24.ch/news/artikel/005381-heizoel-wird-zur-wochenmitte-guenstiger-28-10-2026
+H_heizoel24_daily,2026-10-29,173.99,https://www.heizoel24.ch/news/artikel/005382-heizoel-folgt-gasoel-nach-unten-29-10-2026
+H_heizoel24_daily,2026-10-30,174.37,https://www.heizoel24.ch/news/artikel/005383-heizoelpreise-zum-wochenende-uneinheitlich-30-10-2026
+H_heizoel24_daily,2026-11-02,172.81,https://www.heizoel24.ch/news/artikel/005384-fallende-oelpreise-erreichen-heizoelkunden-02-11-2026
+H_heizoel24_daily,2026-11-03,172.42,https://www.heizoel24.ch/news/artikel/005385-oelpreise-drehen-nach-us-angriffen-wieder-hoch-03-11-2026
+H_heizoel24_daily,2026-11-04,173.54,https://www.heizoel24.ch/news/artikel/005386-oelpreise-nach-trumps-wahlschlappe-wenig-bewegt-04-11-2026
+H_heizoel24_daily,2026-11-05,166.64,https://www.heizoel24.ch/news/artikel/005387-heizoelpreise-fallen-auf-vier-wochen-tief-05-11-2026
+H_heizoel24_daily,2026-11-06,168.71,https://www.heizoel24.ch/news/artikel/005388-turbulente-woche-fuer-oel-und-heizoelpreise-06-11-2026
+H_heizoel24_daily,2026-11-09,168.17,https://www.heizoel24.ch/news/artikel/005389-oelbaeren-leiten-wochenauftakt-ein-09-11-2026
+H_heizoel24_daily,2026-11-10,164.34,https://www.heizoel24.ch/news/artikel/005390-trump-aussage-schickt-oelpreise-nach-unten-10-11-2026
+H_heizoel24_daily,2026-11-11,160.77,https://www.heizoel24.ch/news/artikel/005391-oelpreise-warten-auf-gespraechssignale-11-11-2026
+H_heizoel24_daily,2026-11-12,157.6,https://www.heizoel24.ch/news/artikel/005392-oelpreise-geben-vor-putin-treffen-nach-12-11-2026
+H_heizoel24_daily,2026-11-13,156.91,https://www.heizoel24.ch/news/artikel/005393-heizoelpreise-entfernen-sich-vom-oktoberhoch-13-11-2026
+H_heizoel24_daily,2026-11-16,155.51,https://www.heizoel24.ch/news/artikel/005394-oelpreise-starten-weicher-in-die-woche-16-11-2026
+H_heizoel24_daily,2026-11-17,147.86,https://www.heizoel24.ch/news/artikel/005395-heizoelpreise-rutschen-spuerbar-ab-17-11-2026
+H_heizoel24_daily,2026-11-18,144.03,https://www.heizoel24.ch/news/artikel/005396-heizoelpreise-fallen-auf-mehrwochentief-18-11-2026
+H_heizoel24_daily,2026-11-19,141.07,https://www.heizoel24.ch/news/artikel/005397-heizoelpreise-setzen-novemberrutsch-fort-19-11-2026
+H_heizoel24_daily,2026-11-20,141.5,https://www.heizoel24.ch/news/artikel/005398-heizoelpreise-mit-deutlichem-wochenminus-20-11-2026
+H_heizoel24_daily,2026-11-23,140.77,https://www.heizoel24.ch/news/artikel/005399-heizoelpreise-halten-mehrmonatstief-23-11-2026
+H_heizoel24_daily,2026-11-24,136.77,https://www.heizoel24.ch/news/artikel/005400-heizoelpreise-sinken-weiter-24-11-2026
+H_heizoel24_daily,2026-11-25,135.65,https://www.heizoel24.ch/news/artikel/005401-heizoelpreise-verschnaufpause-zur-wochenmitte-25-11-2026
+H_heizoel24_daily,2026-11-26,137.73,https://www.heizoel24.ch/news/artikel/005402-heizoelpreise-laufen-heute-auseinander-26-11-2026
+G_gas_sensitivity,gas +5% in Nov 2026 (share 0.563%),1.6255,max Nov y/y over 2016-2025 variants; 17/240 variants print >= 1.6
+G_gas_sensitivity,gas +10% in Nov 2026 (share 0.563%),1.6541,max Nov y/y over 2016-2025 variants; 26/240 variants print >= 1.6
+E_summary_2016_2025,oil=high rent_hist trend=False,1.32..1.52,0/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent_hist trend=True,1.28..1.52,0/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent+0.22 trend=False,1.21..1.50,0/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent+0.22 trend=True,1.12..1.51,0/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent+0.45 trend=False,1.25..1.54,0/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent+0.45 trend=True,1.17..1.55,0/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent+0.70 trend=False,1.30..1.59,3/10 years print >= 1.6
+E_summary_2016_2025,oil=high rent+0.70 trend=True,1.22..1.60,2/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent_hist trend=False,1.27..1.47,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent_hist trend=True,1.22..1.47,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent+0.22 trend=False,1.16..1.44,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent+0.22 trend=True,1.07..1.45,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent+0.45 trend=False,1.20..1.49,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent+0.45 trend=True,1.12..1.50,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent+0.70 trend=False,1.25..1.54,0/10 years print >= 1.6
+E_summary_2016_2025,oil=central rent+0.70 trend=True,1.16..1.54,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent_hist trend=False,1.22..1.42,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent_hist trend=True,1.17..1.42,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent+0.22 trend=False,1.11..1.40,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent+0.22 trend=True,1.02..1.40,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent+0.45 trend=False,1.15..1.44,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent+0.45 trend=True,1.07..1.45,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent+0.70 trend=False,1.20..1.49,0/10 years print >= 1.6
+E_summary_2016_2025,oil=low rent+0.70 trend=True,1.11..1.50,0/10 years print >= 1.6
+E_summary_counts,2016-2025,5/240,variants printing >= 1.6; y/y range 1.02..1.60
+E_summary_counts,2008-2015,105/192,variants printing >= 1.6; y/y range 1.15..1.84
+E_pure_analog,2008,-0.4104,>= threshold -0.117: False
+E_pure_analog,2009,0.1487,>= threshold -0.117: True
+E_pure_analog,2010,0.2094,>= threshold -0.117: True
+E_pure_analog,2011,-0.2475,>= threshold -0.117: False
+E_pure_analog,2012,-0.2719,>= threshold -0.117: False
+E_pure_analog,2013,-0.0097,>= threshold -0.117: True
+E_pure_analog,2014,0.0453,>= threshold -0.117: True
+E_pure_analog,2015,-0.1188,>= threshold -0.117: False
+E_pure_analog,2016,-0.1344,>= threshold -0.117: False
+E_pure_analog,2017,-0.0748,>= threshold -0.117: True
+E_pure_analog,2018,-0.221,>= threshold -0.117: False
+E_pure_analog,2019,-0.1517,>= threshold -0.117: False
+E_pure_analog,2020,-0.2644,>= threshold -0.117: False
+E_pure_analog,2021,0.0078,>= threshold -0.117: True
+E_pure_analog,2022,-0.0709,>= threshold -0.117: True
+E_pure_analog,2023,-0.3064,>= threshold -0.117: False
+E_pure_analog,2024,-0.1307,>= threshold -0.117: False
+E_pure_analog,2025,-0.176,>= threshold -0.117: False
+F_item_nov_history,Pauschalreisen ins Ausland 2008,0.205,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2009,0.017,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2010,0.028,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2011,-0.34,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2012,0.644,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2013,2.432,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2014,0.015,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2015,0.216,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2016,-5.858,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2017,-3.184,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2018,-8.483,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2019,-3.702,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2020,-4.699,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2021,-1.963,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2022,-3.802,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2023,-5.142,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2024,-4.09,Oct->Nov m/m %
+F_item_nov_history,Pauschalreisen ins Ausland 2025,-3.621,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2008,-0.696,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2009,-0.157,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2010,-1.409,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2011,-2.567,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2012,-1.491,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2013,-1.873,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2014,-2.428,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2015,-3.269,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2016,-4.516,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2017,-4.229,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2018,-3.931,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2019,-4.298,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2020,-6.469,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2021,-6.079,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2022,-4.414,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2023,-5.622,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2024,-3.817,Oct->Nov m/m %
+F_item_nov_history,Hotellerie 2025,-7.063,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2008,0.0,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2009,0.0,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2010,0.0,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2011,0.084,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2012,-0.484,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2013,0.108,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2014,-0.055,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2015,-0.906,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2016,-0.905,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2017,-0.606,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2018,-0.99,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2019,0.284,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2020,-0.089,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2021,1.138,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2022,-0.13,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2023,-0.017,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2024,-0.511,Oct->Nov m/m %
+F_item_nov_history,Bekleidung und Schuhe 2025,-0.431,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2008,-14.044,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2009,0.094,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2010,2.491,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2011,5.245,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2012,-4.148,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2013,-0.639,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2014,-3.249,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2015,7.687,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2016,-3.787,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2017,3.875,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2018,1.376,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2019,-2.153,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2020,-2.266,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2021,2.64,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2022,-7.847,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2023,-7.388,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2024,2.243,Oct->Nov m/m %
+F_item_nov_history,Heizöl 2025,4.472,Oct->Nov m/m %
+F_item_nov_history,Benzin 2008,-13.849,Oct->Nov m/m %
+F_item_nov_history,Benzin 2009,4.36,Oct->Nov m/m %
+F_item_nov_history,Benzin 2010,1.799,Oct->Nov m/m %
+F_item_nov_history,Benzin 2011,-0.476,Oct->Nov m/m %
+F_item_nov_history,Benzin 2012,-5.336,Oct->Nov m/m %
+F_item_nov_history,Benzin 2013,-2.43,Oct->Nov m/m %
+F_item_nov_history,Benzin 2014,-3.384,Oct->Nov m/m %
+F_item_nov_history,Benzin 2015,-1.028,Oct->Nov m/m %
+F_item_nov_history,Benzin 2016,0.069,Oct->Nov m/m %
+F_item_nov_history,Benzin 2017,1.181,Oct->Nov m/m %
+F_item_nov_history,Benzin 2018,-0.653,Oct->Nov m/m %
+F_item_nov_history,Benzin 2019,-0.877,Oct->Nov m/m %
+F_item_nov_history,Benzin 2020,-0.137,Oct->Nov m/m %
+F_item_nov_history,Benzin 2021,3.0,Oct->Nov m/m %
+F_item_nov_history,Benzin 2022,1.339,Oct->Nov m/m %
+F_item_nov_history,Benzin 2023,-3.434,Oct->Nov m/m %
+F_item_nov_history,Benzin 2024,-0.313,Oct->Nov m/m %
+F_item_nov_history,Benzin 2025,-0.048,Oct->Nov m/m %
+F_item_nov_history,Diesel 2008,-9.858,Oct->Nov m/m %
+F_item_nov_history,Diesel 2009,5.066,Oct->Nov m/m %
+F_item_nov_history,Diesel 2010,1.279,Oct->Nov m/m %
+F_item_nov_history,Diesel 2011,2.328,Oct->Nov m/m %
+F_item_nov_history,Diesel 2012,-0.733,Oct->Nov m/m %
+F_item_nov_history,Diesel 2013,-1.645,Oct->Nov m/m %
+F_item_nov_history,Diesel 2014,-2.549,Oct->Nov m/m %
+F_item_nov_history,Diesel 2015,-0.291,Oct->Nov m/m %
+F_item_nov_history,Diesel 2016,1.073,Oct->Nov m/m %
+F_item_nov_history,Diesel 2017,1.722,Oct->Nov m/m %
+F_item_nov_history,Diesel 2018,2.834,Oct->Nov m/m %
+F_item_nov_history,Diesel 2019,-0.115,Oct->Nov m/m %
+F_item_nov_history,Diesel 2020,-0.12,Oct->Nov m/m %
+F_item_nov_history,Diesel 2021,2.94,Oct->Nov m/m %
+F_item_nov_history,Diesel 2022,2.548,Oct->Nov m/m %
+F_item_nov_history,Diesel 2023,-2.785,Oct->Nov m/m %
+F_item_nov_history,Diesel 2024,-0.084,Oct->Nov m/m %
+F_item_nov_history,Diesel 2025,1.237,Oct->Nov m/m %
+F_item_nov_history,Gas 2008,1.683,Oct->Nov m/m %
+F_item_nov_history,Gas 2009,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2010,1.507,Oct->Nov m/m %
+F_item_nov_history,Gas 2011,0.194,Oct->Nov m/m %
+F_item_nov_history,Gas 2012,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2013,0.387,Oct->Nov m/m %
+F_item_nov_history,Gas 2014,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2015,-0.001,Oct->Nov m/m %
+F_item_nov_history,Gas 2016,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2017,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2018,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2019,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2020,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2021,1.732,Oct->Nov m/m %
+F_item_nov_history,Gas 2022,2.079,Oct->Nov m/m %
+F_item_nov_history,Gas 2023,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2024,0.0,Oct->Nov m/m %
+F_item_nov_history,Gas 2025,0.0,Oct->Nov m/m %
+F_rent_quarterly,Wohnungsmiete 2025-08->2025-11,0.224,%
+F_rent_quarterly,Wohnungsmiete 2025-11->2026-02,0.466,%
+F_rent_quarterly,Wohnungsmiete 2026-02->2026-05,0.461,%
+F_rent_quarterly,Wohnungsmiete 2026-05->2026-08,0.43,%
+F_exoil_nov_history,2008,-0.0009,rent 0.631%; total -0.666%
+F_exoil_nov_history,2009,0.0629,rent 0.161%; total 0.193%
+F_exoil_nov_history,2010,0.168,rent 0.645%; total 0.240%
+F_exoil_nov_history,2011,-0.2875,rent 0.301%; total -0.175%
+F_exoil_nov_history,2012,-0.1434,rent -0.225%; total -0.328%
+F_exoil_nov_history,2013,0.0767,rent 0.287%; total 0.007%
+F_exoil_nov_history,2014,0.0878,rent 0.205%; total -0.039%
+F_exoil_nov_history,2015,-0.1364,rent -0.429%; total -0.072%
+F_exoil_nov_history,2016,-0.1806,rent 0.534%; total -0.198%
+F_exoil_nov_history,2017,-0.1405,rent -0.123%; total -0.073%
+F_exoil_nov_history,2018,-0.2887,rent 0.061%; total -0.255%
+F_exoil_nov_history,2019,-0.1033,rent 0.553%; total -0.133%
+F_exoil_nov_history,2020,-0.24,rent 0.197%; total -0.248%
+F_exoil_nov_history,2021,-0.051,rent 0.219%; total 0.039%
+F_exoil_nov_history,2022,0.0446,rent 0.354%; total 0.004%
+F_exoil_nov_history,2023,-0.1286,rent 1.122%; total -0.242%
+F_exoil_nov_history,2024,-0.1459,rent 0.498%; total -0.135%
+F_exoil_nov_history,2025,-0.2424,rent 0.224%; total -0.210%

@@ -1,0 +1,80 @@
+### python -I fill.py --test
+[2026-11-28 22:24:15 UTC] market A 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9 TEST: 216th session 2024-12-20
+  state: kaikai: 10 sittings listed for session 216, 3 on/after 2024-12-19
+  state: index: 第216回国会(臨時会)は、令和6年11月28日に召集されました。会期は12月22日から3日間延長され、12月24日までの27日間となりました。(会期
+  state: kaiki: 216 row end='令和6年12月24日' total='27日' original='24日' extension='3日'
+  state: kouhou: 24 issues listed, 11 on/after 2024-12-19
+  LEAD (manual check, not auto-send) kouhou_keika: Gazette plenary record has an extension item (keika page should also have it) <https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/5EA09A_2161220.htm>
+SEND YES
+  record: keika; HTTP Last-Modified Fri, 27 Nov 2026 00:18:59 GMT; read 2026-11-28T22:24:15Z; vote sitting opened 2024-12-20T08:02:00Z; use --published 2024-12-20T08:02:00Z
+  link: https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/keika20241220.htm
+  note: C:\maven\Trading\Evidence Mining\dephi_agent\research\20261210_japan-diet-extension\fast_submit\test_note_keika.txt (1323 chars)
+  also hit: SEND index <https://www.shugiin.go.jp/internet/index.nsf/html/index.htm>
+  also hit: SEND kaiki <https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm>
+  also hit: NEAR kouhou_常任委員長会議 <https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/5EA19E_2161220.htm>
+  also hit: NEAR kouhou_議院運営委員会 <https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/5EA1A2_2161220.htm>
+  commands:
+    cd "c:/maven/Trading/Evidence Mining/dephi_agent/gensyn-delphi-skills"
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- entry-state --market 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9
+    DELPHI_AGENT_ID=chill-miner-2 python -I ../scripts/freshness_check.py --market 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9 --published 2024-12-20T08:02:00Z --live-pot <judgementPotRemainingBaseUnits/1e6 from entry-state>
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- list --market 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- limits
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- claim --market 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9 --note "222nd session extension record"
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- submit --market 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9 --note-file "C:/maven/Trading/Evidence Mining/dephi_agent/research/20261210_japan-diet-extension/fast_submit/test_note_keika.txt" --link https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/keika20241220.htm
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- result --id <id> --wait
+
+### filled note: test_note_index.txt (1323 chars)
+The House of Representatives plenary passed a resolution extending the 216th Diet session by 3 days, to 24 December 2024. The House's official record (home page session line) reads: "会期は12月22日から3日間延長され、12月24日までの27日間となりました。" (translation: the session was extended by 3 days from December 22, making a 27-day session ending December 24).
+
+Source: House of Representatives, home page session line (衆議院トップページ), https://www.shugiin.go.jp/internet/index.nsf/html/index.htm. The page does not give the vote time. (Test: line read from the page's HTML comment template.) Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 03:40:22 GMT.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. The page showed this line when read at 2026-11-28 22:24 UTC, before the window end, and (test) window opened at convocation. The new closing date, 24 December 2024, is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days, shugiin.go.jp session list). Extension: 22 December 2024 + 3 days - 1 = 24 December 2024, 3 days after the scheduled close.
+
+### filled note: test_note_kaiki.txt (1356 chars)
+The House of Representatives plenary passed a resolution extending the 216th Diet session by 3 days, to 24 December 2024. The House's official record (session list (国会会期一覧), extension column) reads: "第216回（臨時会） 令和6年11月28日 令和6年12月24日 27日 24日 延長3日" (translation: session 216, convened 2024-11-28, closing date 令和6年12月24日, total 27 days, original 24 days, extension 3 days).
+
+Source: House of Representatives, session list (国会会期一覧), extension column (国会会期一覧), https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm. The page does not give the vote time. Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 05:19:03 GMT.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. The page showed the extension when read at 2026-11-28 22:24 UTC, before the window end, and (test) window opened at convocation. The new closing date, 24 December 2024, is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days, shugiin.go.jp session list). Extension: 22 December 2024 + 3 days - 1 = 24 December 2024, 3 days after the scheduled close.
+
+### filled note: test_note_keika.txt (1436 chars)
+The House of Representatives plenary passed a resolution extending the 216th Diet session by 3 days, to 24 December 2024. The House's official record (plenary proceedings for 20 December 2024) reads: "本国会の会期を十二月二十二日から二十四日まで三日間延長するの件（議長発議）右件は、可決した。" (translation: the motion to extend this Diet session by 3 days, from December 22 to December 24 (moved by the Speaker), was passed).
+
+Source: House of Representatives, plenary proceedings for 20 December 2024 (本会議 議事経過 2024-12-20), https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/keika20241220.htm. The sitting opened 17:02 JST (08:02 UTC, 2024-12-20) and adjourned 17:03 JST. Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 00:18:59 GMT.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. The vote recorded here took place in the sitting of 20 December 2024 that opened at 2024-12-20 08:02 UTC, inside that window. The new closing date, 24 December 2024, is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days, shugiin.go.jp session list). Extension: 22 December 2024 + 3 days - 1 = 24 December 2024, 3 days after the scheduled close.
+
+### filled note: test_note_kouhou_常任委員長会議.txt (1585 chars)
+The House of Representatives meeting of standing committee chairs agreed on 20 December 2024 that the 216th Diet session should be extended by 3 days, from 22 December 2024 to 24 December 2024. The House Gazette (Gazette No.18, committee proceedings, 常任委員長会議) reads: "会期は、十二月二十二日から十二月二十四日まで三日間延長すべきものと答申することに、協議決定した。" (translation: agreed to report that the session should be extended by 3 days, from December 22 to December 24).
+
+Source: House of Representatives, Gazette No.18, committee proceedings, 常任委員長会議 (衆議院公報 委員会経過 常任委員長会議), https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/5EA19E_2161220.htm. Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 00:19:02 GMT. No plenary extension vote appeared on the House plenary proceedings (議事経過) pages at reading time.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. House of Representatives Rules arts. 20-21 have the House decide an extension after the Speaker consults the standing committee chairs; this record is that consultation step, dated 20 December 2024, and the proposed closing date 24 December 2024 is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days). Proposed: 22 December 2024 + 3 days - 1 = 24 December 2024.
+
+### filled note: test_note_kouhou_議院運営委員会.txt (1604 chars)
+The House of Representatives Committee on Rules and Administration agreed on 20 December 2024 that the 216th Diet session should be extended by 3 days, from 22 December 2024 to 24 December 2024. The House Gazette (Gazette No.18, committee proceedings, 議院運営委員会) reads: "会期は、十二月二十二日から十二月二十四日まで三日間延長すべきものと答申することに、協議決定した。" (translation: agreed to report that the session should be extended by 3 days, from December 22 to December 24).
+
+Source: House of Representatives, Gazette No.18, committee proceedings, 議院運営委員会 (衆議院公報 委員会経過 議院運営委員会), https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/5EA1A2_2161220.htm. Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 00:19:02 GMT. No plenary extension vote appeared on the House plenary proceedings (議事経過) pages at reading time.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. House of Representatives Rules arts. 20-21 have the House decide an extension after the Speaker consults the standing committee chairs; this record is the committee's agreement on that report, dated 20 December 2024, and the proposed closing date 24 December 2024 is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days). Proposed: 22 December 2024 + 3 days - 1 = 24 December 2024.
+
+### python -I fill.py (live)
+[2026-11-28 22:27:51 UTC] market A 0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9 LIVE
+  state: kaikai: 10 sittings listed for session 222, 0 on/after 2026-11-28
+  state: index: 第222回国会(臨時会)は、令和8年10月5日に召集されました。会期:12月12日までの69日間「今日の審議中継」「明日の中継予定」はこちら国会関係資
+  state: kaiki: 222 row end='' total='69日' original='69日' extension=''
+  state: kouhou: 37 issues listed, 0 on/after 2026-11-28
+  state: shugiintv: period line not found
+  state: kantei_press: 0 lines mention 会期延長
+  state: jimin_news: 0 lines mention 会期延長
+NO SIGNAL  kaikai: 10 sittings listed for session 222, 0 on/after 2026-11-28 | index: 第222回国会(臨時会)は、令和8年10月5日に召集されました。会期:12月12日までの69日間「今日の審議中継」「明日の中継予定」はこちら国会関係資 | kaiki: 222 row end='' total='69日' original='69日' extension='' | kouhou: 37 issues listed, 0 on/after 2026-11-28 | shugiintv: period line not found | kantei_press: 0 lines mention 会期延長 | jimin_news: 0 lines mention 会期延長

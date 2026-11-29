@@ -1,0 +1,19 @@
+byelection_date,district,prev_winner,by_winner,flip,LPC_prev,LPC_by,LPC_chg,CPC_prev,CPC_by,CPC_chg,NDP_prev,NDP_by,NDP_chg,BQ_prev,BQ_by,BQ_chg,source
+2022-12-12,mississauga-lakeshore,LPC,LPC,N,44.9,51.4,6.5,38.7,37.1,-1.6,9.8,5.0,-4.8,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2023-06-19,notre-dame-de-grâce-westmount,LPC,LPC,N,53.8,50.9,-2.9,14.1,13.5,-0.6,19.2,13.8,-5.4,5.3,4.5,-0.8,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2023-06-19,oxford,CPC,CPC,N,20.5,36.4,15.9,47.0,42.9,-4.1,18.3,10.4,-7.9,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2023-06-19,portage-lisgar,CPC,CPC,N,11.0,8.6,-2.4,52.5,64.9,12.4,13.4,7.1,-6.3,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2023-06-19,winnipeg south centre,LPC,LPC,N,45.5,55.5,10.0,27.8,23.7,-4.1,20.6,14.7,-5.9,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2023-07-24,calgary heritage,CPC,CPC,N,16.7,14.3,-2.4,57.7,65.6,7.9,17.4,14.2,-3.2,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2024-03-04,durham,CPC,CPC,N,29.9,22.6,-7.3,46.4,57.6,11.2,17.5,10.1,-7.4,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2024-06-24,toronto-st. paul's,LPC,CPC,Y,49.2,40.4,-8.8,25.3,42.1,16.8,16.8,11.0,-5.8,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2024-09-16,lasalle-émard-verdun,LPC,BQ,Y,42.9,27.3,-15.6,7.5,11.5,4.0,19.4,26.1,6.7,22.1,28.2,6.1,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2024-09-16,elmwood-transcona,NDP,NDP,N,14.7,4.8,-9.9,28.1,44.0,15.9,49.7,48.2,-1.5,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2024-12-16,cloverdale-langley city,LPC,CPC,Y,39.2,16.1,-23.1,36.1,66.2,30.1,19.9,12.5,-7.4,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2025-08-18,battle river-crowfoot,CPC,CPC,N,11.7,4.1,-7.6,82.8,80.9,-1.9,3.2,2.1,-1.1,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2026-04-13,terrebonne,LPC,LPC,N,38.7,48.3,9.6,18.2,3.3,-14.9,2.6,0.5,-2.1,38.7,46.9,8.2,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2026-04-13,scarborough southwest,LPC,LPC,N,61.5,69.6,8.1,30.6,18.8,-11.8,5.0,5.9,0.9,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2026-04-13,university-rosedale,LPC,LPC,N,64.0,64.3,0.3,23.5,12.4,-11.1,9.9,18.9,9.0,0.0,0.0,0.0,Elections Canada Official Voting Results table 12 (previous GE and by-election)
+2026-08-31,chicoutimi-le fjord,CPC,LPC,Y,31.1,51.6,20.5,34.1,12.6,-21.5,1.9,1.8,-0.1,31.2,32.8,1.6,GE45 table 12; by-election: Elections Canada validated results page pas/2026/aug31/enr
+2026-08-31,beaches-east york,LPC,LPC,N,67.7,55.8,-11.9,23.5,15.5,-8.0,6.9,25.6,18.7,0.0,0.0,0.0,GE45 table 12; by-election: Elections Canada validated results page pas/2026/aug31/enr
+2026-08-31,north vancouver-capilano,LPC,LPC,N,59.8,58.7,-1.1,33.7,29.2,-4.5,4.2,3.1,-1.1,0.0,0.0,0.0,GE45 table 12; by-election: Elections Canada validated results page pas/2026/aug31/enr

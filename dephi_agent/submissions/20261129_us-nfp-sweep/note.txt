@@ -1,0 +1,12 @@
+Fact and date. The US Department of Labor weekly claims release (embargoed until 8:30 a.m. ET Wednesday, November 25, 2026 = 13:30 UTC) gives the first print of seasonally adjusted insured unemployment for the week ending November 14, the week that contains November 12 and so the November payroll reference week: 1,697,000. The same release gives advance initial claims of 189,000 for the week ending November 21 and 202,000 (revised) for the week ending November 14. In the FRED ICSA history (vintage 2026-11-25), 189,000 is matched only by the week ending 2026-07-18 and is the lowest reading since the week ending 1969-09-06 (182,000).
+
+Source. DOL ETA, "Unemployment Insurance Weekly Claims", release of 2026-11-25, https://www.dol.gov/ui/data.pdf (this URL always serves the latest release; the 2026-11-25 release is attached as a PDF; page 1 quote: "The advance number for seasonally adjusted insured unemployment during the week ending November 14 was 1,697,000, a decrease of 95,000 from the previous week's revised level."). Same figures in ALFRED ICSA and CCSA, vintage 2026-11-25, read 2026-11-28 22:17 UTC. NFP first prints: Philadelphia Fed real-time dataset (EMPLOY vintages) and BLS series CES0000000001 for October.
+
+Resolution link. The Yes side is a first-print November 2026 NFP change of +90,000 or more in the BLS Employment Situation of December 4. These are reference-week UI figures for the same month; they point to Yes.
+
+Calculation (inputs in the attached CSV, one row per month, with source columns).
+- Insured unemployment, November reference week vs October reference week (week ending 2026-10-17, when the NFP first print was +165k): 1,697,000 - 1,695,000 = +2,000 (+0.1%).
+- Vs November 2025 reference week (week ending 2025-11-15, NFP first print +64k): 1,697,000 - 1,943,000 = -246,000 (-12.7%).
+- Initial claims, reference week: 202,000 vs 195,000 in October (+7,000) and 222,000 in November 2025 (-20,000).
+- November is the second-lowest 2026 reference-week insured unemployment level, after October.
+Limits: weekly UI counts are not payroll counts; in 2026, reference-week initial claims ranged 189,000-227,000 while NFP first prints ranged -92k to +178k.

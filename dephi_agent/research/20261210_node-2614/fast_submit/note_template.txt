@@ -1,0 +1,9 @@
+The Node.js release feed https://nodejs.org/dist/index.json (read {read_at}) contains an entry with version "{version}" and date "{date}"{lts_clause}. {appear_line}
+
+Source: https://nodejs.org/dist/index.json
+Fields quoted from that entry (files list omitted): {entry_quote}
+{other_line}
+
+Relevance to the criteria: the Yes condition needs an index.json entry whose version is "{threshold}" or a higher v{thr_major}.x.x (or a later major), whose date is on or before "{date_limit}", and which first appears in the feed strictly after {win_start}. This entry meets the version and date conditions{appear_rel}. It points to Yes.
+
+Calculation: {version} gives ({ver_tuple}); the threshold {threshold} gives ({thr_tuple}); compared as (major, minor, patch), ({ver_tuple}) {cmp_sign} ({thr_tuple}). The entry date {date} is {days_before} days before {date_limit}.

@@ -1,0 +1,39 @@
+section,item,period,value,unit,source
+sagyp_2026,"planted area, October 2026 estimate",2026/27,6.60,Mha,"https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (p.3, table TRIGO)"
+sagyp_2026,"planted area, 19 Nov 2026 estimate",2026/27,6.92,Mha,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (p.3)
+sagyp_2026,change in planted area vs October,2026/27,+4.8,%,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (p.3)
+sagyp_2026,first production estimate (1st P),2026/27,24.7,Mt,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (p.3)
+sagyp_2026,national average yield to date,2026/27,36.3,qq/ha,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (p.3)
+sagyp_2026,area harvested as of report,2026/27,23,%,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (p.3)
+sagyp_2026,next monthly report,,2026-12-17,date,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf (last page)
+usda_2026,"production, November 2026",2026/27,23.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt (WASDE-677 p.19)
+usda_2026,"production, October 2026",2026/27,21.50,Mt,https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt (WASDE-677 p.19)
+usda_2026,"harvested area, November 2026",2026/27,6.4,Mha,https://apps.fas.usda.gov/PSDOnline/Circulars/2026/11/production.pdf (WAP 11-26 p.1)
+usda_2026,"yield, November 2026",2026/27,3.59,t/ha,https://apps.fas.usda.gov/PSDOnline/Circulars/2026/11/production.pdf (WAP 11-26 p.1)
+usda_2026,Ministry planted area quoted by USDA,2026/27,6.6,Mha,https://apps.fas.usda.gov/PSDOnline/Circulars/2026/11/production.pdf (WAP 11-26 p.1)
+usda_2026,abandonment range quoted by USDA,,2 to 10,%,https://apps.fas.usda.gov/PSDOnline/Circulars/2026/11/production.pdf (WAP 11-26 p.1)
+computed,USDA harvested / Ministry planted ratio = 6.4 / 6.6,2026/27,0.9697,ratio,computed
+computed,harvested area on revised Ministry area = 6.92 x 0.9697,2026/27,6.71,Mha,computed
+computed,production at USDA yield = 6.71 x 3.59,2026/27,24.09,Mt,computed
+computed,production at 2% abandonment = 6.92 x 0.98 x 3.59,2026/27,24.35,Mt,computed
+computed,production at 10% abandonment = 6.92 x 0.90 x 3.59,2026/27,22.36,Mt,computed
+computed,harvested area needed for 23.0 Mt at 3.59 t/ha = 23.0 / 3.59,2026/27,6.407,Mha,computed
+computed,abandonment above which production <= 23.0 = 1 - 6.407 / 6.92,2026/27,7.4,%,computed
+precedent_2025,"SAGyP planted area, October 2025 estimate",2025/26,6.60,Mha,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/250000_2025/251100_Noviembre/251120_Informe%20mensual%20al%2020_11_2025.pdf (p.3)
+precedent_2025,"SAGyP planted area, 20 Nov 2025 estimate",2025/26,6.90,Mha,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/250000_2025/251100_Noviembre/251120_Informe%20mensual%20al%2020_11_2025.pdf (p.3)
+precedent_2025,SAGyP change in planted area vs October,2025/26,+4.5,%,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/250000_2025/251100_Noviembre/251120_Informe%20mensual%20al%2020_11_2025.pdf (p.3)
+precedent_2025,"SAGyP first production estimate, 20 Nov 2025",2025/26,24.7,Mt,https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/250000_2025/251100_Noviembre/251120_Informe%20mensual%20al%2020_11_2025.pdf (p.3)
+precedent_2025,"USDA production, November 2025",2025/26,22.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/795676/wasde1225.txt (WASDE-666 p.19)
+precedent_2025,"USDA production, December 2025",2025/26,24.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/795676/wasde1225.txt (WASDE-666 p.19)
+precedent_2025,"USDA harvested area, December 2025",2025/26,6.5,Mha,https://apps.fas.usda.gov/PSDOnline/Circulars/2025/12/production.pdf (WAP 12-25 p.1)
+precedent_2025,USDA harvested area change vs November 2025,2025/26,+3,%,https://apps.fas.usda.gov/PSDOnline/Circulars/2025/12/production.pdf (WAP 12-25 p.1)
+wasde_dec_vs_nov,November 14.40 -> December 14.40 (unchanged),2016/17,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/73666481z/bg257f488/wasde-12-09-2016.txt (WASDE-560 p.19)
+wasde_dec_vs_nov,November 17.50 -> December 17.50 (unchanged),2017/18,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/pn89d6834/1c18dg15k/wasde-12-12-2017.txt (WASDE-572 p.19)
+wasde_dec_vs_nov,November 19.50 -> December 19.50 (unchanged),2018/19,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/4q77fw19m/m039k909f/latest.txt (WASDE-584 p.19)
+wasde_dec_vs_nov,November 20.00 -> December 19.00 (cut),2019/20,-1.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/1544c4419/1831d135d/latest.txt (WASDE-595 p.19)
+wasde_dec_vs_nov,November 18.00 -> December 18.00 (unchanged),2020/21,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/ft849g262/cn69mv57z/latest.txt (WASDE-607 p.19)
+wasde_dec_vs_nov,November 20.00 -> December 20.00 (unchanged),2021/22,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/m039m632s/td96m352w/wasde1221.txt (WASDE-619 p.19)
+wasde_dec_vs_nov,November 15.50 -> December 12.50 (cut),2022/23,-3.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/d791ts13x/b8517013t/wasde1222.txt (WASDE-631 p.19)
+wasde_dec_vs_nov,November 15.00 -> December 15.00 (unchanged),2023/24,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/nv936n21f/st74f911b/wasde1223.txt (WASDE-643 p.19)
+wasde_dec_vs_nov,November 17.50 -> December 17.50 (unchanged),2024/25,+0.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/rb690665c/kw52m4691/wasde1224v2.txt (WASDE-655 p.19)
+wasde_dec_vs_nov,November 22.00 -> December 24.00 (raised),2025/26,+2.00,Mt,https://esmis.nal.usda.gov/sites/default/release-files/795676/wasde1225.txt (WASDE-666 p.19)

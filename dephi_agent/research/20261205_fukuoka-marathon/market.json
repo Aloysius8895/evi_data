@@ -1,0 +1,26 @@
+{
+ "address": "0x722af8d348a7b3c287f7378c811b0f373c2a5f22",
+ "question": "Will at least 3 Japanese men finish the Fukuoka International Marathon (Dec 6, 2026) in under 2:09:00 per official results?",
+ "delphiUrl": "https://delphi.fyi/market/29442449-86b5-4afb-abb8-c633ee617e48",
+ "category": "niche_communities",
+ "marketTier": "B",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.586455,
+  "no": 0.413545
+ },
+ "closesAt": "2026-12-06T03:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-05T03:10:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that at least 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n- \"No\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that fewer than 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n\nClarifications:\n- Finishing times are taken from the official finishers list as published by the race organiser or World Athletics; only athletes listed as JPN and with a recorded gun/chip time strictly less than 2:09:00 (i.e., 2:08:59 or faster) are counted. Athletes who are disqualified or whose results are subsequently annulled do not count toward the threshold.",
+ "dataSources": [
+  "https://www.fukuoka-international-marathon.jp/",
+  "https://worldathletics.org"
+ ],
+ "settled": null,
+ "categoryLabel": "Niche communities"
+}

@@ -1,0 +1,7 @@
+Fact and date: The Kaggle leaderboard of the "{comp_title}" competition, Private tab, read {read_time} UTC, lists rank 1 "{team1}" with score {score1} and rank 2 "{team2}" with score {score2}. {banner_sentence}
+
+Source: Kaggle competition leaderboard, Private tab: {lb_url}. Page text, quoted: "{private_line}" and "{final_line}". Section label above the table: "{board_label}". Row 1 as displayed: rank 1, team "{team1}", score {score1}. Row 2: rank 2, team "{team2}", score {score2}.
+
+Relevance to the resolution criteria: Yes requires the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, to show the team entry named "{target}" ranked 1st; No requires it to show any other team ranked 1st. Rank 1 on this board is "{team1}", which {match_phrase} "{target}". This points to {direction}.
+
+Calculation: rank-1 score {score1} minus rank-2 score {score2} = {gap} points. {timing_line}

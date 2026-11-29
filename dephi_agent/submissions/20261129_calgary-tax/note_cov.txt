@@ -1,0 +1,14 @@
+Fact and date:
+The City of Calgary's 2027 Budget page (read 2026-11-29 05:45 UTC) states: "The proposed budget requires a 15 per cent increase in municipal property tax revenue from existing properties in 2027." The City's news release on the 2026 budget adjustment (2025-12-03 17:34 America/Edmonton, 2025-12-04 00:34 UTC), the last budget this Council approved, states: "the tax revenue increase for existing properties was reduced from the proposed 3.6 per cent to 1.6 per cent for 2026", a reduction of 2.0 percentage points. Reaching 10.0% from the 2027 proposal needs a reduction of 5.0 percentage points.
+
+Source:
+- City of Calgary, "2027 Budget": https://www.calgary.ca/our-finances/2027-budget.html . The same page also states: "These estimates are based on the proposed budget and may change through Council's deliberations and final decisions."
+- City of Calgary Newsroom, "Council approves 2026 Budget focused on affordability and priorities", dated "Calgary, 03 December 2025 | 17:34 America/Edmonton" (read 2026-11-29 05:46 UTC): https://newsroom.calgary.ca/council-approves-2026-budget-focused-on-affordability-and-priorities/ . The release lists the means used: "approving the use of $50 million in investment income" and "Removed the previously approved 1 per cent tax shift from non-residential to residential properties for 2026."
+
+Relevance and direction:
+Yes needs Council to approve a 2027 municipal property tax revenue increase from existing properties of 10.0% or less by 2026-12-11 07:00 UTC, as confirmed by the City's budget release; No covers an approved figure above 10.0% or no approval in the window. As of the read time the City's page still shows the 15% proposal. The size of the needed cut, measured against this Council's previous adjustment, points to No.
+
+Working:
+- Needed change: 15.0 - 10.0 = 5.0 percentage points, or 5.0 / 15.0 = 33% of the proposed increase.
+- 2026 adjustment approved by the same Council: 3.6 - 1.6 = 2.0 percentage points (56% of a 3.6% proposal), achieved with $50 million of investment income and the cancelled 1% tax shift.
+- 5.0 / 2.0 = 2.5 times the percentage-point reduction approved in December 2025.

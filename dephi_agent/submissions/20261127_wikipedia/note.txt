@@ -1,0 +1,12 @@
+Fact: English Wikipedia's deletion log shows 2,622 Expired-LLMPROD deletions of main-namespace pages between 2026-10-20 00:35 and 2026-10-22 14:43 UTC whose summary cites Wikipedia:AI noticeboard/Carigval.97 (2,618 cite it alone; 3 also cite Pristino, 1 also ElNavegante23), all by one administrator. Across those days the article count fell from 7,255,119 (Oct 20 01:10 UTC) to 7,253,923 (Oct 23 01:01 UTC), the only decline in the Oct 1 - Nov 26 series. Since Oct 23 the count has grown 452.2/day, to 7,269,613 at 2026-11-26 17:41 UTC (siteinfo API). Reaching 7,275,500 by 2026-12-10 12:00 UTC needs 427.8/day.
+
+Source: MediaWiki API deletion log, linked as one query covering the batch window (leuser=Explicit, 2026-10-20 00:35 to 10-22 14:44 UTC; page through "continue" for the full set). Each of the 2,622 entries is listed in the attached CSV (section batch_entry) with timestamp, title, cited case and a per-page log API URL. Counts before Nov 26 come from the Main Page's {{NUMBEROFARTICLES}} in Wayback Machine captures, dated by the page's parser-cache time. Each row has its capture URL. Other days in Oct-Nov 2026 had 120-720 main-namespace deletions.
+
+Relevance: Yes condition, query.statistics.articles >= 7,275,500 at 2026-12-10T12:00Z. Over a span that includes Oct 20-22, the average is below the required pace (Oct 2 - Nov 26: 411.8/day). Without the batch, the pace is above it: 452.2/day since Oct 23, and 457.1/day over the last 28 days. The Carigval.97 case page is marked llmprod=completed. At 2026-11-26 17:41 UTC, 60 AI-noticeboard case pages carried llmprod=ongoing (insource search), and Category:AI-generated content proposed for deletion held 110 pages.
+
+Working (computed, inputs in CSV):
+required = (7,275,500 - 7,269,613) / 13.76 days = 427.8/day
+incl. batch = (7,269,613 - 7,246,663) / 55.74 days = 411.8/day
+batch added back = (7,269,613 - 7,246,663 + 2,622) / 55.74 days = 458.8/day
+since batch = (7,269,613 - 7,253,923) / 34.70 days = 452.2/day; projection 7,269,613 + 452.2 x 13.76 = 7,275,836
+14-day paces since Oct 23 ranged 425-501/day; the last 7 days ran 419.8/day.

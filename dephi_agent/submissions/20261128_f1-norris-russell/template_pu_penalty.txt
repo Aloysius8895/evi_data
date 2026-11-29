@@ -1,0 +1,10 @@
+TEMPLATE - fill if the FIA posts a new PU element / grid penalty for car 1 (Norris) or car 63 (Russell) at Qatar (Sat-Sun) or Abu Dhabi (Thu-Fri, docs before 2026-12-05 13:00 UTC).
+Watch: FIA event pages (Qatar%20Grand%20Prix and Abu%20Dhabi%20Grand%20Prix), titles like "Offence - Car 63 - PU elements", "Power Unit Elements used", "Technical Delegate's report".
+------------------------------------------------------------------
+The FIA <Technical Delegate's report / Stewards' decision> Document <n> for the 2026 <event> (published <dd.mm.26 HH:MM> CET) records that Car <1/63> (<driver>) used a new <element(s)> this event, taking him to <count> against the 2026 allowance, with a <k>-place grid penalty for the race.
+
+Source: <PDF URL>. Allowance: FIA 2026 F1 Regulations Section B, Art. B8.2.2-B8.2.3 (3 ICE, 3 TC, 3 EXH, 2 ES, 2 PU-CE, 2 MGU-K, 5 PU-ANC, each +1 for 2026) and Art. B8.2.8 (first extra element of a type: 10 places; later ones: 5 places, cumulative). Usage before Qatar from FIA Qatar GP Document 8 (27 Nov 2026 12:30): Norris ICE 4, TC 4, EXH 4, MGU-K 2, ES 3, PU-CE 4, PU-ANC 6; Russell ICE 6, TC 5, EXH 5, MGU-K 4, ES 4, PU-CE 4, PU-ANC 6.
+
+Resolution: the drivers are level on 264 points with Russell ahead on countback, so a grid drop for <driver> before one of the last two races points to <Yes/No>.
+
+Working: in 2026 the driver who started ahead finished ahead in 17 of 21 GPs (attached CSV). <driver>'s earlier PU penalties this season: <e.g. Russell Singapore 60 places -> started P19, finished P9; Brazil 5 places -> P7, finished P4>.

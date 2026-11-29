@@ -1,0 +1,7 @@
+Game 4 of the 2026 FIDE World Championship ended in a draw (finished 2026-11-28T17:35:42Z). After 4 games the score is level at 2-2, so with 4 game(s) left Sindarov must win one more game than Gukesh in them to be strictly ahead after Game 8.
+
+Source: official FIDE broadcast feed relayed by Lichess, https://lichess.org/api/broadcast/qfkdt8mn.pgn (Round, Result, WhiteElo, BlackElo for every game; results so far D,D,D,D); worldchampionship.fide.com/game4 shows "Round 4 · Gukesh D (White) v Javokhir Sindarov (Black) · ½–½" (read 2026-11-28T17:36:24Z). History: results tables of the 13 classical title matches 2000-2024 (160 games), Wikipedia permalink per row in the attached CSV.
+
+Relevance: the market resolves Yes only if Sindarov's cumulative score is "strictly greater" than Gukesh's after Game 8; a level score after Game 8 resolves No. It points toward No.
+
+Working: per-game win/draw/loss of the higher-rated player by score state, from the 160 title-match games (level +13 =65 -8; higher-rated ahead +8 =22 -9; lower-rated ahead +7 =26 -2), applied to the remaining games up to Game 8 with Sindarov as the higher-rated player (2782 v 2710) and enumerated exactly, give P(Sindarov strictly ahead after Game 8) = 0.312 (two alternative fits: 0.308-0.327). Treating games as independent with the 2013-2024 rates for gaps of 55-95 gives 0.562; that assumption expects 1.91 level finishes across the 13 matches against 6 observed. Game rows and state counts are in the attached CSV.

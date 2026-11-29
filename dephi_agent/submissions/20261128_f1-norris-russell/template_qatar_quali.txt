@@ -1,0 +1,12 @@
+TEMPLATE - only if the race-result submission is not possible first; qualifying 2026-11-28 18:00-19:00 UTC; formula1.com usually posts within ~30 min.
+URLs: https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying ; FIA "Qualifying Classification" PDF on
+https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Qatar%20Grand%20Prix
+Only submit if the grid gap is large (e.g. >=4 places, or one driver out in Q1/Q2) AND it agrees with the direction we will hold. Weaker than the race result.
+------------------------------------------------------------------
+formula1.com's 2026 Qatar Grand Prix qualifying classification (28 Nov 2026, read <HH:MM> UTC) puts Lando Norris P<qn> and George Russell P<qr> for the 29 Nov race; the two are level on 264 points in the formula1.com drivers' standings, with Russell ranked ahead on countback (race wins 3-3, second places Russell 4, Norris 2).
+
+Source: https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying ; FIA Qatar GP Qualifying Classification document (<doc no>, published <time> CET).
+
+Resolution: with Russell ahead on a points tie, the Yes outcome requires Norris to outscore Russell over Qatar and Abu Dhabi combined. Starting <k> places <ahead/behind> points to <Yes/No>.
+
+Working (from the 21 2026 grids and race results on formula1.com, attached CSV): the driver who started ahead of the other also finished ahead in 17 of 21 Grands Prix this season; <add: when the gap was >= k places, x of y>.

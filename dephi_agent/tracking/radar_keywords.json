@@ -1,0 +1,15 @@
+[
+ {"market": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3", "label": "korea-chief-justice-impeach", "query": "(\"Cho Hee-dae\" OR \"Jo Hee-de\" OR \"chief justice\") impeachment Korea"},
+ {"market": "0xfcea3adcca7457feee5c95323f1440dd1b150f18", "label": "knesset-eisenkot-govt", "query": "Eisenkot (government OR coalition OR Knesset)"},
+ {"market": "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3", "label": "brighton-bus-strike", "query": "Brighton bus strike"},
+ {"market": "0x1506b63964c03013bb2de1564fa790945193779d", "label": "estonia-2027-budget", "query": "(Riigikogu OR Estonia) \"state budget\""},
+ {"market": "0x73df280b67b973e89250c624bebfef5fd7e70498", "label": "slovenia-ziurs-yes", "query": "Slovenia referendum (ZIURS OR \"intervention law\")"},
+ {"market": "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784", "label": "slovenia-ziurs-turnout", "query": "Slovenia referendum turnout"},
+ {"market": "0xc99496a87eaaf0c38b9788be1336a5ab0f04a04b", "label": "north-cyprus-election", "query": "\"Northern Cyprus\" election"},
+ {"market": "0xb1469a81604d3ba252d641f30559745e021426df", "label": "golden-globes-fjord", "query": "\"Golden Globe\" Fjord"},
+ {"market": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108", "label": "delhi-grap-stage3", "query": "Delhi (GRAP OR CAQM)"},
+ {"market": "0xcea6f296b003584a7ad1ebf2dc09c3df8c83521a", "label": "poland-2027-budget", "query": "Sejm budget"},
+ {"market": "0xf640443d15af94932e1a7294c15312f0ad9e1136", "label": "go-1.27.5", "query": "golang release"},
+ {"market": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326", "label": "bundestag-pnog", "query": "(Pflegeneuordnungsgesetz OR Pflegereform OR \"care reform\") Bundestag"},
+ {"market": "0xbb2666746de61bb1b119398f4db48a53d64e20cd", "label": "korea-2027-budget", "query": "Korea \"National Assembly\" budget"}
+]

@@ -1,0 +1,12 @@
+year,date,jpn_sub_2_09_count,jpn_sub_2_09_athletes,first_jpn_outside,leader_30km,temp_12_14_jst_mean_c,wind_12_14_jst_mean_ms,result_source,weather_source
+2015,2015-12-06,1,"Sasaki Satoru 2:08:56","next JPN behind Koech 2:09:43 (4th)",,12.8,1.0,"WA report fukuoka-marathon-makau (sources/wa/)","JMA etrn hourly Fukuoka 47807 (sources/jma/)"
+2016,2016-12-04,0,"","Kawauchi Yuki 2:09:11",1:31:03,11.9,2.5,"WA report tsegay-wins-2016-fukuoka-marathon","JMA etrn; 2.0 mm rain 12 JST, RH 92-94%"
+2017,2017-12-03,1,"Osako Suguru 2:07:19","Uekado Daisuke 2:09:27",,13.9,2.4,"WA report fukuoka-marathon-2017-moen","JMA etrn"
+2018,2018-12-02,1,"Hattori Yuma 2:07:27","Shitara Yuta 2:10:25",1:30:54,19.3,2.4,"WA report hattori-wins-fukuoka-marathon","JMA etrn"
+2019,2019-12-01,0,"","Fujimoto Taku 2:09:36 (WA list; original winner Dazza absent from WA results)",,19.0,4.1,"WA results 7136681","JMA etrn"
+2020,2020-12-06,4,"Yoshida Yuya 2:07:05; Otsuka Shohei 2:07:38; Terada Natsuki 2:08:03; Sakuda Naoya 2:08:21","Takenouchi Yoshiki 2:09:31",,14.6,2.9,"WA results 7144908","JMA etrn"
+2021,2021-12-05,4,"Hosoya Kyohei 2:08:16; Otsuka Shohei 2:08:33; Takaku Ryu 2:08:38; Uekado Daisuke 2:08:56","Futaoka Kohei 2:09:14",,14.1,1.6,"WA report fukuoka-marathon-2021-final-edition-githae; MHI team page 20211205","JMA etrn"
+2022,2022-12-04,1,"Akiyama Kiyohito 2:08:43","Akasaki Akira 2:09:01; Oishi Minato 2:09:08",1:30:05,12.5,5.2,"official result PDF 2022 (sources/results/2022.pdf)","JMA etrn"
+2023,2023-12-03,1,"Hosoya Kyohei 2:07:23","Oishi Takumi 2:12:34",1:29:42,12.5,2.3,"official result PDF 2023","JMA etrn"
+2024,2024-12-01,3,"Yoshida Yuya 2:05:16; Nishiyama Yusuke 2:06:54; Sonoda Kenya 2:08:52","Futaoka Kohei 2:09:46",1:29:07,15.1,2.5,"official result PDF 2024","JMA etrn"
+2025,2025-12-07,3,"Nishiyama Yusuke 2:07:56; Hosoya Kyohei 2:08:09; Ohishi Takumi 2:08:51","Tanaka Asuka 2:10:02",1:30:53,16.9,2.1,"official result PDF 2025","JMA etrn; organiser condition sheet 15.6-18.1 C"

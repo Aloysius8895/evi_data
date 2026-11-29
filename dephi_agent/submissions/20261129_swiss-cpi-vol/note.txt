@@ -1,0 +1,13 @@
+Fact and date: The FSO LIK detail table su-d-05.02.66 (published 2026-11-03 with the October 2026 release, read 2026-11-26) gives the unrounded national CPI index (December 2025 = 100) at 100.2230 for October 2025, 100.0130 for November 2025 and 101.6823 for October 2026. A November 2026 print of 1.6% (unrounded 1.55% or more) requires a November index of at least 101.5632, a month-on-month change of -0.1171% or higher. In 7 of the last 10 Novembers (2016-2025) the October-to-November change in the same index was below -0.1171%.
+
+Source: FSO / BFS, Landesindex der Konsumentenpreise, detail table su-d-05.02.66, sheet INDEX_m, code 100_100 (Total), linked xlsx. The October press release 2026-0059 (2026-11-03 08:30 CET) states: "Gegenüber dem entsprechenden Vorjahresmonat betrug die Teuerung +1,5%." The attached CSV lists every index value used, with the source on each row.
+
+Relevance and direction: The market resolves Yes only if the FSO December 2, 2026 release reports November 2026 CPI YoY of 1.6% or higher. The index arithmetic and the November month-on-month record point to No (below 1.6%).
+
+Working:
+- Check: 101.6823 / 100.2230 - 1 = 1.4561%, which rounds to the published 1.5% for October 2026.
+- Threshold index: 100.0130 x 1.0155 = 101.5632. Required m/m: 101.5632 / 101.6823 - 1 = -0.1171%.
+- If November 2026 m/m equals November 2025 m/m (100.0130 / 100.2230 - 1 = -0.2095%), November YoY stays at 1.4561%, rounding to 1.5%.
+- October-to-November change computed from the same index, 2016-2025: -0.1978, -0.0727, -0.2550, -0.1331, -0.2481, +0.0386, +0.0039, -0.2418, -0.1349, -0.2095 (%). Three years (2017, 2021, 2022) reach -0.1171% or higher; median -0.1664%.
+- Over 2000-2025, 13 of 26 Novembers reach -0.1171% or higher; all 26 values are in the CSV next to the FSO's own rounded m/m figures.
+- Limit: these are headline index changes; the 2026 basket weights differ from those of earlier years.

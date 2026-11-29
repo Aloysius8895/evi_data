@@ -1,0 +1,12 @@
+Natural Resources Canada's daily retail price series for regular gasoline (Canada average, read 2026-11-26 18:15 UTC) gives a November 1-26 average of 158.8 c/L, 13.2% below October's 183.0 c/L; the refining-margin component fell from 54.5 to 39.9 c/L (35.9 c/L in the week ending 2026-11-24, against 60.3 c/L in the week ending 2026-10-13). Put through Statistics Canada's CPI weights, this computes to November all-items CPI of about 2.4% year on year (range 2.3% to 2.7%), against 3.1% in October and the Bank of Canada's October MPR projection of 3.4% for 2026Q4.
+
+Sources: NRCan, https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?productID=1&locationID=66&frequency=D (also frequency=W and frequency=M; rows copied into the attached CSV). StatCan table 18-10-0004-01 (CPI all-items, gasoline, all-items excluding gasoline; October released 2026-11-16) and table 18-10-0007-01 (gasoline basket weight 4.01%). Bank of Canada MPR, 2026-10-28: Table 3 (CPI 2026Q4 3.4%) and In focus "Refinery margins and the persistence of energy inflation": "The base-case projection assumes that refinery margins remain close to current levels until the end of 2026".
+
+Relevance: the market resolves Yes only if the 2026-12-09 press release sets the overnight rate target above 2.50%. The 2026-10-28 press release states the October increase was "to reduce the risk that continuing high energy prices spread broadly to the prices of other goods and services". November CPI is scheduled for 2026-12-14, after the decision. The fuel-price reading points toward No.
+
+Working (computed, not published by StatCan):
+1. NRCan monthly averages track the CPI gasoline index: 2026 year-on-year gaps at most 1.05 pp (October: NRCan +31.0%, CPI +30.9%).
+2. CPI gasoline November = 261.0 x 158.8 / 183.0 = 226.5.
+3. All-items = s x gasoline + (1 - s) x ex-gasoline, s = 4.01%, link month 2025-03; this reproduces published all-items for 2025-04 to 2026-10 within 0.12 index points. Scaled to October 170.4.
+4. Ex-gasoline November change set to the 2014-2025 Novembers (-0.16% to +0.27%, median +0.03%): all-items November 169.1 to 169.8 vs 165.4 in November 2025, i.e. +2.3% to +2.7% (median 2.4%).
+5. A 2026Q4 average of 3.4% (at least 3.35%) needs November and December to average 170.95, 0.3% above October.

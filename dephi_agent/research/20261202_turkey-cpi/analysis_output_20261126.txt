@@ -1,0 +1,98 @@
+Inputs: TurkStat Oct-2026 y/y 29.77%, Nov-2025 m/m 0.87%
+Break-even Nov-2026 m/m for >=30.00% (unrounded >= 29.995): 1.045% (rounding range 1.036..1.054)
+   Nov m/m 0.90% -> annual 29.81%
+   Nov m/m 1.00% -> annual 29.94%
+   Nov m/m 1.03% -> annual 29.98%
+   Nov m/m 1.04% -> annual 29.99%
+   Nov m/m 1.05% -> annual 30.00%
+   Nov m/m 1.09% -> annual 30.05%
+   Nov m/m 1.10% -> annual 30.07%
+   Nov m/m 1.20% -> annual 30.19%
+   Nov m/m 1.50% -> annual 30.58%
+
+TurkStat November m/m, 2005-2025 (and Nov minus Oct):
+   2005: Nov  1.40  Oct  1.79  Nov-Oct -0.39  ITO1995 Nov 0.97  ITO2023 Nov None
+   2006: Nov  1.29  Oct  1.27  Nov-Oct +0.02  ITO1995 Nov 1.35  ITO2023 Nov None
+   2007: Nov  1.95  Oct  1.81  Nov-Oct +0.14  ITO1995 Nov 1.94  ITO2023 Nov None
+   2008: Nov  0.83  Oct  2.60  Nov-Oct -1.77  ITO1995 Nov 0.23  ITO2023 Nov None
+   2009: Nov  1.27  Oct  2.41  Nov-Oct -1.14  ITO1995 Nov 0.86  ITO2023 Nov None
+   2010: Nov  0.03  Oct  1.83  Nov-Oct -1.80  ITO1995 Nov 0.34  ITO2023 Nov None
+   2011: Nov  1.73  Oct  3.27  Nov-Oct -1.54  ITO1995 Nov 1.75  ITO2023 Nov None
+   2012: Nov  0.38  Oct  1.96  Nov-Oct -1.58  ITO1995 Nov 0.28  ITO2023 Nov None
+   2013: Nov  0.01  Oct  1.80  Nov-Oct -1.79  ITO1995 Nov 0.34  ITO2023 Nov None
+   2014: Nov  0.18  Oct  1.90  Nov-Oct -1.72  ITO1995 Nov 1.02  ITO2023 Nov None
+   2015: Nov  0.67  Oct  1.55  Nov-Oct -0.88  ITO1995 Nov 0.83  ITO2023 Nov None
+   2016: Nov  0.52  Oct  1.44  Nov-Oct -0.92  ITO1995 Nov 0.59  ITO2023 Nov None
+   2017: Nov  1.49  Oct  2.08  Nov-Oct -0.59  ITO1995 Nov 1.19  ITO2023 Nov None
+   2018: Nov -1.44  Oct  2.67  Nov-Oct -4.11  ITO1995 Nov -0.24  ITO2023 Nov None
+   2019: Nov  0.38  Oct  2.00  Nov-Oct -1.62  ITO1995 Nov 0.45  ITO2023 Nov None
+   2020: Nov  2.30  Oct  2.13  Nov-Oct +0.17  ITO1995 Nov 1.94  ITO2023 Nov None
+   2021: Nov  3.51  Oct  2.39  Nov-Oct +1.12  ITO1995 Nov 4.71  ITO2023 Nov None
+   2022: Nov  2.88  Oct  3.54  Nov-Oct -0.66  ITO1995 Nov 3.1  ITO2023 Nov None
+   2023: Nov  3.28  Oct  3.43  Nov-Oct -0.15  ITO1995 Nov 3.79  ITO2023 Nov None
+   2024: Nov  2.24  Oct  2.88  Nov-Oct -0.64  ITO1995 Nov 3.07  ITO2023 Nov 3.07
+   2025: Nov  0.87  Oct  2.55  Nov-Oct -1.68  ITO1995 Nov 1.55  ITO2023 Nov 1.19
+   2005-2025: Nov m/m >= 1.04% in 11/21 years; median 1.27
+   2016-2025: Nov m/m >= 1.04% in 6/10 years; median 1.87
+   2021-2025: Nov m/m >= 1.04% in 4/5 years; median 2.88
+
+Models (TurkStat m/m = a + b*ITO m/m):
+ - OLS TurkStat_Nov on ITO1995_Nov, Nov 2005-2025: n=21 a=0.004 b=0.854 resid_sd=0.495 R2=0.84 -> break-even ITO = 1.22%
+ - Gap TurkStat_Nov - ITO1995_Nov, Nov 2005-2025: n=21 a=-0.204 b=1.000 resid_sd=0.517 R2=nan -> break-even ITO = 1.25%
+ - OLS TurkStat_Nov on ITO1995_Nov, Nov 2005-2025 excl. 2018, 2021 (FX-crisis Novembers): n=19 a=0.112 b=0.843 resid_sd=0.397 R2=0.84 -> break-even ITO = 1.11%
+ - Gap TurkStat_Nov - ITO1995_Nov, Nov 2005-2025 excl. 2018, 2021 (FX-crisis Novembers): n=19 a=-0.099 b=1.000 resid_sd=0.419 R2=nan -> break-even ITO = 1.14%
+ - OLS TurkStat_Nov on ITO1995_Nov, Nov 2016-2025: n=10 a=-0.212 b=0.901 resid_sd=0.575 R2=0.88 -> break-even ITO = 1.40%
+ - Gap TurkStat_Nov - ITO1995_Nov, Nov 2016-2025: n=10 a=-0.412 b=1.000 resid_sd=0.565 R2=nan -> break-even ITO = 1.46%
+ - OLS all months ITO1995 2005-01..2026-10: n=262 a=0.187 b=0.770 resid_sd=0.871 R2=0.77 -> break-even ITO = 1.11%
+ - OLS all months ITO2023 2024-01..2026-10: n=34 a=0.072 b=0.867 resid_sd=0.530 R2=0.84 -> break-even ITO = 1.12%
+ - Gap all months TurkStat - ITO2023 2024-01..2026-10: n=34 a=-0.319 b=1.000 resid_sd=0.553 R2=nan -> break-even ITO = 1.36%
+ - OLS all months ITO2023 2026-01..2026-10: n=10 a=-0.074 b=0.974 resid_sd=0.520 R2=0.84 -> break-even ITO = 1.15%
+ - Gap all months TurkStat - ITO2023 2026-01..2026-10: n=10 a=-0.143 b=1.000 resid_sd=0.491 R2=nan -> break-even ITO = 1.19%
+ - Gap Nov only TurkStat - ITO2023 (2024, 2025; n=2): n=2 a=-0.575 b=1.000 resid_sd=nan R2=nan -> break-even ITO = 1.62%
+
+November gaps TurkStat - ITO1995: 2005:+0.43, 2006:-0.06, 2007:+0.01, 2008:+0.60, 2009:+0.41, 2010:-0.31, 2011:-0.02, 2012:+0.10, 2013:-0.33, 2014:-0.84, 2015:-0.16, 2016:-0.07, 2017:+0.30, 2018:-1.20, 2019:-0.07, 2020:+0.36, 2021:-1.20, 2022:-0.22, 2023:-0.51, 2024:-0.83, 2025:-0.68
+Monthly gaps TurkStat - ITO2023 2024-2026: 2024-01:-0.87, 2024-02:+0.54, 2024-03:+0.46, 2024-04:-0.99, 2024-05:+1.15, 2024-06:-1.07, 2024-07:-0.76, 2024-08:-0.56, 2024-09:-0.28, 2024-10:-0.37, 2024-11:-0.83, 2024-12:-0.64, 2025-01:-0.71, 2025-02:-0.27, 2025-03:-0.66, 2025-04:-1.39, 2025-05:-0.04, 2025-06:-0.40, 2025-07:-0.56, 2025-08:+0.20, 2025-09:+0.04, 2025-10:-0.76, 2025-11:-0.32, 2025-12:-0.34, 2026-01:+0.28, 2026-02:-0.89, 2026-03:-1.03, 2026-04:+0.44, 2026-05:+0.18, 2026-06:-0.15, 2026-07:-0.28, 2026-08:+0.18, 2026-09:-0.27, 2026-10:+0.11
+
+P(TurkStat Nov m/m >= break-even | ITO reading), normal approx / empirical residuals:
+ - OLS TurkStat_Nov on ITO1995_Nov, Nov 2005-2025                         0.6:0.14 0.8:0.24 1.0:0.35 1.2:0.49 1.4:0.62 1.6:0.75 1.8:0.84 2.0:0.91 2.2:0.95 2.5:0.99
+ - Gap TurkStat_Nov - ITO1995_Nov, Nov 2005-2025                          0.6:0.10 0.8:0.19 1.0:0.32 1.2:0.46 1.4:0.61 1.6:0.75 1.8:0.86 2.0:0.93 2.2:0.97 2.5:0.99
+ - OLS TurkStat_Nov on ITO1995_Nov, Nov 2005-2025 excl. 2018, 2021 (FX-cr 0.6:0.14 0.8:0.26 1.0:0.41 1.2:0.58 1.4:0.73 1.6:0.85 1.8:0.93 2.0:0.97 2.2:0.99 2.5:1.00
+ - Gap TurkStat_Nov - ITO1995_Nov, Nov 2005-2025 excl. 2018, 2021 (FX-cri 0.6:0.10 0.8:0.21 1.0:0.37 1.2:0.55 1.4:0.73 1.6:0.86 1.8:0.94 2.0:0.98 2.2:0.99 2.5:1.00
+ - OLS TurkStat_Nov on ITO1995_Nov, Nov 2016-2025                         0.6:0.11 0.8:0.18 1.0:0.27 1.2:0.38 1.4:0.50 1.6:0.63 1.8:0.74 2.0:0.83 2.2:0.90 2.5:0.96
+ - Gap TurkStat_Nov - ITO1995_Nov, Nov 2016-2025                          0.6:0.06 0.8:0.12 1.0:0.21 1.2:0.32 1.4:0.46 1.6:0.60 1.8:0.73 2.0:0.83 2.2:0.91 2.5:0.97
+ - OLS all months ITO1995 2005-01..2026-10                                0.6:0.32 0.8:0.39 1.0:0.46 1.2:0.53 1.4:0.60 1.6:0.67 1.8:0.73 2.0:0.78 2.2:0.83 2.5:0.89
+ - OLS all months ITO2023 2024-01..2026-10                                0.6:0.20 0.8:0.30 1.0:0.42 1.2:0.55 1.4:0.68 1.6:0.78 1.8:0.87 2.0:0.92 2.2:0.96 2.5:0.99
+ - Gap all months TurkStat - ITO2023 2024-01..2026-10                     0.6:0.08 0.8:0.15 1.0:0.25 1.2:0.38 1.4:0.53 1.6:0.67 1.8:0.78 2.0:0.88 2.2:0.93 2.5:0.98
+ - OLS all months ITO2023 2026-01..2026-10                                0.6:0.15 0.8:0.26 1.0:0.39 1.2:0.54 1.4:0.68 1.6:0.80 1.8:0.89 2.0:0.94 2.2:0.98 2.5:0.99
+ - Gap all months TurkStat - ITO2023 2026-01..2026-10                     0.6:0.12 0.8:0.21 1.0:0.35 1.2:0.51 1.4:0.67 1.6:0.80 1.8:0.89 2.0:0.95 2.2:0.98 2.5:1.00
+
+Rolling out-of-sample test, model 2a (fit on 2024-01..t-1, predict t), t = 2025-07..2026-10, n=16:
+   OLS: RMSE 0.459, mean error (actual - predicted) +0.086
+   Gap: RMSE 0.466, mean error +0.183
+   2025-07: ito 2.62 tk 2.06 ols 2.31 gap 2.19, 2025-08: ito 1.84 tk 2.04 ols 1.63 gap 1.41, 2025-09: ito 3.19 tk 3.23 ols 2.80 gap 2.79, 2025-10: ito 3.31 tk 2.55 ols 2.92 gap 2.93, 2025-11: ito 1.19 tk 0.87 ols 1.14 gap 0.79, 2025-12: ito 1.23 tk 0.89 ols 1.14 gap 0.83, 2026-01: ito 4.56 tk 4.84 ols 3.95 gap 4.17, 2026-02: ito 3.85 tk 2.96 ols 3.40 gap 3.48, 2026-03: ito 2.97 tk 1.94 ols 2.61 gap 2.58, 2026-04: ito 3.74 tk 4.18 ols 3.26 gap 3.33, 2026-05: ito 1.53 tk 1.71 ols 1.34 gap 1.15, 2026-06: ito 1.14 tk 0.99 ols 1.03 gap 0.78, 2026-07: ito 2.06 tk 1.78 ols 1.83 gap 1.71, 2026-08: ito 1.66 tk 1.84 ols 1.48 gap 1.31, 2026-09: ito 2.11 tk 1.84 ols 1.89 gap 1.78, 2026-10: ito 2.47 tk 2.58 ols 2.20 gap 2.14
+
+Decision rule grid (empirical P(yes): 2a_ols 2a_gap 2026_ols 2026_gap -> decision):
+   ITO2023 0.4: 0.15 0.03 0.00 0.00 -> NO
+   ITO2023 0.5: 0.15 0.03 0.00 0.00 -> NO
+   ITO2023 0.6: 0.15 0.09 0.10 0.00 -> NO
+   ITO2023 0.7: 0.24 0.12 0.20 0.10 -> NO
+   ITO2023 0.8: 0.29 0.15 0.20 0.20 -> NO
+   ITO2023 0.9: 0.29 0.24 0.50 0.40 -> DO NOT SEND
+   ITO2023 1.0: 0.29 0.26 0.50 0.50 -> DO NOT SEND
+   ITO2023 1.1: 0.38 0.32 0.50 0.50 -> DO NOT SEND
+   ITO2023 1.2: 0.50 0.35 0.60 0.60 -> DO NOT SEND
+   ITO2023 1.3: 0.56 0.35 0.70 0.60 -> DO NOT SEND
+   ITO2023 1.4: 0.65 0.53 0.80 0.80 -> DO NOT SEND
+   ITO2023 1.5: 0.76 0.59 0.80 0.80 -> DO NOT SEND
+   ITO2023 1.6: 0.79 0.59 0.80 0.80 -> DO NOT SEND
+   ITO2023 1.7: 0.88 0.68 0.80 0.80 -> DO NOT SEND
+   ITO2023 1.8: 0.91 0.74 0.80 0.80 -> DO NOT SEND
+   ITO2023 1.9: 0.91 0.82 0.90 0.80 -> YES
+   ITO2023 2.0: 0.94 0.88 0.90 0.90 -> YES
+   ITO2023 2.1: 0.97 0.94 1.00 1.00 -> YES
+   ITO2023 2.2: 1.00 0.97 1.00 1.00 -> YES
+   ITO2023 2.3: 1.00 0.97 1.00 1.00 -> YES
+   ITO2023 2.4: 1.00 0.97 1.00 1.00 -> YES
+   ITO2023 2.5: 1.00 1.00 1.00 1.00 -> YES
+
+wrote nov_history.csv, monthly_pairs.csv, ito_decision_grid.csv next to sources/

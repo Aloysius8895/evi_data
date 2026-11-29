@@ -1,0 +1,20 @@
+year,vacancy,official_ticket,round,candidate,votes,valid_ballots,abs_majority,elected,ticket_member,source
+2000,Ogi (SVP),Fuhrer; Eberle,6,Samuel Schmid,121,,,yes,no,https://www.parlament.ch/de/über-das-parlament/archiv/wahlen-im-rueckblick/bundesratswahlen/ersatzwahl-ogi ; ticket names per parlament.ch Faktenblatt Bundesratswahlen (Stand 01.04.2025) p.8
+2000,Ogi (SVP),Fuhrer; Eberle,6,Rita Fuhrer,28,,,no,yes,same
+2000,Ogi (SVP),Fuhrer; Eberle,1,Rita Fuhrer,54,,,,yes,same
+2000,Ogi (SVP),Fuhrer; Eberle,1,Samuel Schmid,50,,,,no,same
+2008,S. Schmid (BDP seat; SVP reclaim),Maurer; Blocher [ticket names not on parlament.ch page - unverified],1,Hansjörg Walter,109,,,,no,https://www.parlament.ch/de/über-das-parlament/archiv/wahlen-im-rueckblick/bundesratswahlen/ersatzwahl-schmid
+2008,S. Schmid,Maurer; Blocher,1,Ueli Maurer,67,,,,yes,same
+2008,S. Schmid,Maurer; Blocher,1,Christoph Blocher,54,,,,yes,same
+2008,S. Schmid,Maurer; Blocher,3,Ueli Maurer,122,,,yes,yes,same
+2008,S. Schmid,Maurer; Blocher,3,Hansjörg Walter,121,,,no,no,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,1,Guy Parmelin,90,243,122,,yes,https://www.parlament.ch/de/über-das-parlament/archiv/wahlen-im-rueckblick/bundesratswahlen/2015-12-09
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,1,Thomas Aeschi,61,243,122,,yes,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,1,Norman Gobbi,50,243,122,,yes,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,2,Guy Parmelin,117,239,120,,yes,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,2,Thomas Aeschi,78,239,120,,yes,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,3,Guy Parmelin,138,237,119,yes,yes,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,3,Thomas Aeschi,88,237,119,no,yes,same
+2015,Widmer-Schlumpf (BDP),Aeschi; Gobbi; Parmelin,3,Norman Gobbi,11,237,119,no,yes,same
+2022,Maurer (SVP),Rösti; Vogt,1,Albert Rösti,131,243,122,yes,yes,https://www.parlament.ch/de/ratsbetrieb/wahlen/ersatzwahl-br-ueli-maurer
+2022,Maurer (SVP),Rösti; Vogt,1,Hans-Ueli Vogt,98,243,122,no,yes,same

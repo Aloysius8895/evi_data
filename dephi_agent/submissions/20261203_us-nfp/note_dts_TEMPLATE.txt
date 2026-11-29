@@ -1,0 +1,11 @@
+US Treasury's Daily Treasury Statement (Fiscal Data API, line "Taxes - Withheld Individual/FICA"; latest record {last_date}, read {read_utc} UTC) gives November 2026 withheld income and FICA tax deposits of ${cur} million over {n} deposit days ({first} to {last}), against ${base} million on the same weekdays a year earlier ({bfirst} to {blast}): {wk}% year on year. On the same measure Aug, Sep and Oct 2026 were {aug}%, {sep}% and {oct}%, so November is {acc} pp from their average (two-year version against 2024: {acc2} pp).
+
+Source: {api_url} (field transaction_today_amt, $ millions). The attached CSV has the daily rows of both windows and the 2010-2026 backtest, each row with its source.
+
+Resolution: Yes needs a first-print November 2026 total nonfarm payroll change of +90,000 or more in the BLS Employment Situation (scheduled 2026-12-04). This reading points to {side}.
+
+Calculation:
+1) {cur} / {base} - 1 = {wk}%; {wk} - mean({aug}, {sep}, {oct}) = {acc} pp.
+2) Backtest 2010-01 to 2026-10, excluding 2020-21 and windows that mix the pre- and post-2023-02-14 DTS tables (n={n_pool}): NFP first print = {c} + {b} x acceleration + {w} x mean of the three prior first prints (Aug-Oct 2026: 162k, 29k, 165k; mean 118.7k). Predicted {mu}k, leave-one-out error SD {sd}k, P(>= 90k) = {pn} normal / {pe} empirical. Fitted on 2022-04 to 2026-10 only (n={n_rec}): {mu2}k, P = {pn2}.
+3) Backtest months with acceleration >= +10 pp: {k_hi} of {n_hi} first prints beat the prior three-month mean. Within +/-10 pp the correlation with that surprise is {c_mid}.
+Limits: the Nov 2025 base holds federal back pay after the 2025-10-01 to 11-12 shutdown and the Fri Nov 28, 2025 month-end payroll (deposited Dec 1, 2025); the Mon Nov 30, 2026 payroll is deposited in December. Both lower the 2026 figure. 2026 withholding tables (P.L. 119-21) apply to every 2026 month and cancel in the acceleration.

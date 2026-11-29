@@ -1,0 +1,9 @@
+group,name,NR,SR,total,source
+V,"SVP-Fraktion (incl. MCG member Poggia)",67,7,74,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+S,SP-Fraktion,41,7,48,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+M-E,Die Mitte-Fraktion (Mitte/EVP),31,15,46,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+RL,FDP-Liberale Fraktion,27,12,39,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+G,Gruene Fraktion,23,3,26,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+GL,Gruenliberale Fraktion,11,1,12,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+FRAKTIONSLOS,fraktionslos (Jositsch),0,1,1,https://ws.parlament.ch/odata.svc/MemberCouncil?$filter=Active eq true and Language eq 'DE' (read 2026-11-26)
+ALL,Vereinigte Bundesversammlung,,,246,sum

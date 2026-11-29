@@ -1,0 +1,8 @@
+Leaderboard
+Public	Private
+The private leaderboard is calculated with approximately 50% of the test data.
+This competition has completed. This leaderboard reflects the final standings.
+Prize Winners
+#	Team	Members	Score	Entries	Last
+1	—	Tufa Labs	71.20	180	1mo
+2	▲1	Yi-Chia Chen @ Fields Model	70.90	50	1mo

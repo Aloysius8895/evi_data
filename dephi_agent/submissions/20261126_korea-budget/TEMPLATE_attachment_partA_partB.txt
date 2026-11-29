@@ -1,0 +1,73 @@
+PART A. National Assembly open API, plenary schedule, the row cited in the note (response copied unchanged)
+URL: https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&UNIT_CD=100022&MEETTING_DATE={TARGET_DATE}
+Read: {READ_UTC} UTC
+{RAW_TARGET_RESPONSE: paste the raw bytes saved from the date-filtered request above}
+
+PART B. History tables (compiled 2026-11-27; sitting times are KST, read times are UTC)
+
+Table 1b. Lag from the front-page start of the 2 December sitting to the first time stamp after the budget vote (computed from Table 1; the seven years from 2014 to 2025 with a 2 December sitting that had the budget on the order of business)
+year,start_of_2_Dec_sitting,first_stamp_after_vote,lag,latest_start_that_still_ends_by_2359
+2014,17:00,22:24 on 2 Dec,5 h 24 min,18:35
+2015,20:00,01:00 on 3 Dec,5 h 00 min,18:59
+2016,22:00,04:09 on 3 Dec,6 h 09 min,17:50
+2017,21:00,00:44 on 6 Dec,75 h 44 min,none
+2020,20:00,20:49 on 2 Dec,0 h 49 min,23:10
+2021,20:00,09:45 on 3 Dec,13 h 45 min,10:14
+2025,20:30,23:52 on 2 Dec,3 h 22 min,20:37
+In the other five years there was no such sitting: in 2018 (2 Dec was a Sunday; a sitting on 3 Dec at 17:00 had the budget as item 1), 2019, 2022 and 2023 the plenary-schedule API returns no row for 2 December; the 2024 sitting of 2 December (418-14, 14:00, minutes id 52601) did not have the budget on its order of business. The budget was voted on 8 Dec 2018, 10 Dec 2019, 24 Dec 2022, 21 Dec 2023 and 10 Dec 2024.
+"start" is the time printed on the first page of the minutes, which is the last time announced for the sitting.
+
+Table 1. Plenary sittings with the annual budget on the order of business, FY2015 to FY2026: every 2 December sitting that had it, the sitting of each vote, and the 2015, 2016, 2017, 2018 and 2021 sittings in between that are cited in the notes
+Source of every row: official plenary minutes (국회본회의 회의록), https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=<minutes_id> , read 2026-11-26 and 2026-11-27.
+"start_on_front_page" is the time printed on the first page of the minutes. "budget_called" is the time stamp printed before the budget item. "first_stamp_after_vote" is the next time stamp printed after the budget vote, so the vote lies between the two.
+fiscal_year,sitting,sitting_date,start_on_front_page,opened,budget_item_no,budget_called,first_stamp_after_vote,minutes_called_to_stamp,voted_by_2359_on_2_Dec,minutes_id,remark
+FY2015,329-13,2014-12-02,17:00,18:47,15,21:37,22:24,47,yes,38908,
+FY2016,337-13,2015-12-02,20:00,23:10,16,,,,,40074,adjourned 23:59 to change the sitting number; budget not called
+FY2016,337-14,2015-12-03,00:00,00:06,3,00:18,01:00,42,no,40075,
+FY2017,346-15,2016-12-02,22:00,22:37,19,,,,,41876,adjourned 23:33; budget not called
+FY2017,346-16,2016-12-03,03:20,03:25,1,03:26,04:09,43,no,41877,
+FY2018,354-15,2017-12-02,21:00,21:16,10,21:33,,,,42691,budget called 21:33 for the explanation by the government; suspended 21:48 and not resumed
+FY2018,354-16,2017-12-05,11:00,11:59,3,22:26,,,,42692,suspended 12:02 to 21:56; adjourned 23:56 during the budget debate
+FY2018,354-17,2017-12-06,00:02,00:02,1,00:02,00:44,42,no,42693,budget item continued from the previous sitting; budget_called = opening stamp
+FY2019,364-14,2018-12-03,17:00,17:04,1,17:06,,,,43536,2 Dec 2018 was a Sunday; explanation by the government only; adjourned 17:17
+FY2019,364-16,2018-12-08,02:00,02:54,20,03:33,04:36,63,no,43538,
+FY2020,371-12,2019-12-10,10:00,10:55,231,20:38,21:15,37,no,44258,suspended 11:48; budget_called = resumption stamp 20:38
+FY2021,382-14,2020-12-02,20:00,20:00,17,20:23,20:49,26,yes,45563,
+FY2022,391-12,2021-12-02,20:00,20:02,84,,,,,46397,suspended 22:01 and not resumed; budget not called
+FY2022,391-13,2021-12-03,09:00,09:01,1,09:01,09:45,44,no,46398,budget_called = opening stamp
+FY2023,401-3,2022-12-24,00:05,00:05,5,00:32,01:07,35,no,47095,
+FY2024,411-2,2023-12-21,15:00,15:11,16,16:07,16:44,37,no,48008,
+FY2025,418-18,2024-12-10,14:00,14:25,54,16:36,17:18,42,no,52605,
+FY2026,429-14,2025-12-02,20:30,20:39,96,23:29,23:52,23,yes,55912,adjourned 23:55
+
+Table 3. The same sittings in the plenary-schedule API, against the minutes
+Source of every row: https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&UNIT_CD=<unit>&MEETTING_DATE=<date> , read 2026-11-27 07:28 UTC to 08:30 UTC. CONTS "null" means the field is null in the response.
+MEETTING_DATE,UNIT_CD,MEETTING_TIME,TITLE,CONTS,front_page_time_in_minutes,same_time
+2014-12-02,100019,14:00,의사일정,null,17:00 (id 38908),no
+2015-12-02,100019,20:00,제337-13차(의사일정),null,20:00 (id 40074),yes
+2015-12-03,100019,no row returned,,,00:00 (id 40075),-
+2016-12-02,100020,22:00,제346-15차(의사일정),null,22:00 (id 41876),yes
+2016-12-03,100020,03:20,제346-16차(의사일정),null,03:20 (id 41877),yes
+2017-12-02,100020,21:00,제354-15차(의사일정),null,21:00 (id 42691),yes
+2017-12-05,100020,11:00,제354-16차(의사일정),null,11:00 (id 42692),yes
+2017-12-06,100020,00:02,제354-17차(의사일정),null,00:02 (id 42693),yes
+2018-12-03,100020,17:00,제364-14차(의사일정),null,17:00 (id 43536),yes
+2018-12-08,100020,02:00,제364-16차(의사일정),null,02:00 (id 43538),yes
+2019-12-10,100020,10:00,제371-12차(의사일정),null,10:00 (id 44258),yes
+2020-12-02,100021,20:00,제382-14차(의사일정),null,20:00 (id 45563),yes
+2021-12-02,100021,20:00,제391-12차(의사일정),null,20:00 (id 46397),yes
+2021-12-03,100021,09:00,제391-13차(의사일정),null,09:00 (id 46398),yes
+2022-12-24,100021,00:10,제401-3차,null,00:05 (id 47095),no
+2023-12-21,100021,14:00,제411-2차(의사일정),null,15:00 (id 48008),no
+2024-12-02,100022,14:00,제418-14차(의사일정),notice line only; no numbered items,14:00 (id 52601),yes
+2024-12-10,100022,14:00,제418-18차(의사일정),notice line only; no numbered items,14:00 (id 52605),yes
+2025-12-02,100022,20:30,제429-14차(의사일정),"108 numbered items; item 96 is ""2026년도 예산안(원안, 정부 제출)""",20:30 (id 55912),yes
+No row is returned for 2 December 2018, 2019, 2022 or 2023.
+
+PART C. Full plenary-schedule responses before and after the change (copied unchanged)
+URL: https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&pIndex=1&pSize=10&UNIT_CD=100022
+Read: {PREV_READ_UTC} UTC
+{RAW_FULL_BEFORE: paste agenda_raw_before_<stamp>.json}
+
+Read: {CHANGE_READ_UTC} UTC
+{RAW_FULL_AFTER: paste agenda_raw_<stamp>.json}

@@ -1,0 +1,25 @@
+[TEMPLATE - NOT READY. Fill in once DVK publishes the day-3 early-voting notice, expected Fri 4 Dec 2026. Use the decision rule in research/20261205_slovenia-ziurs/notes.md. Delete this line before review.]
+
+Fact and dates
+The State Election Commission (DVK) reports that {E3} voters, or {P3}% of all eligible voters, voted early on 1, 2 and 3 December 2026 for the 6 December 2026 ZIURS referendum (day 1: {E1}, day 2: {E2}, day 3: {E3d}). At the previous referendum, on 11 October 2026, early voting at the same network of 99 early-voting stations reached 75,401 voters (4.44%), and DVK's final turnout was 54.80%. At the November 2025 legislative referendum (98 early-voting stations), early voting was 35,730 (2.11%) and final turnout was 41.08%. At the May 2025 referendum it was 23,102 (1.36%) and 25.99%, and at the November 2022 referendum 66,341 (3.91%) and 41.83%.
+
+Original sources
+- DVK, early voting for ZIURS, day 3 (published {date}): {URL}
+- DVK, early voting for the 11 Oct 2026 referendums, day 3 (9 Oct 2026): https://www.dvk-rs.si/novica/podatki-o-volilni-udelezbi-na-predcasnem-glasovanju-3-dan-2/
+- DVK, final result of the 11 Oct 2026 referendums (29 Oct 2026): https://www.dvk-rs.si/novica/ugotovitev-koncnega-izida-referendumov-ki-so-bili-11-oktobra-2026/
+- DVK, early-voting history for May 2025, June 2024 and November 2022, with the 2022 final turnout (19 Nov 2025): https://www.dvk-rs.si/novica/volilna-udelezba-prvi-dan-predcasnega-glasovanja-v-torek-18-novembra-2025/
+- DVK, final turnout figures for November 2025 and May 2025 (11 Oct 2026): https://www.dvk-rs.si/novica/podatki-o-volilni-udelezbi-do-11-ure-1/
+- DVK lists of early-voting stations for October 2026 and December 2026 (99 stations each): on the DVK referendum pages
+The attached CSV lists each referendum's early-voting count, final turnout and source.
+
+Relation to the resolution criteria
+The market resolves "Yes" if DVK's election-night turnout is 50.0% or higher. Over the last four referendums, final turnout was between 10.7 and 19.5 times the three-day early-voting share. With ZIURS early voting at {P3}%, those multiples give a final turnout between {LOW}% and {HIGH}%. At the October 2026 multiple of 12.34, which is the most recent referendum and used the same station network, the figure is {MID}%. This points toward {Yes/No}.
+
+Calculation
+Multiple = final turnout / early-voting share:
+- Oct 2026: 54.80 / 4.44 = 12.34
+- Nov 2025: 41.08 / 2.11 = 19.47
+- May 2025: 25.99 / 1.36 = 19.11
+- Nov 2022: 41.83 / 3.91 = 10.70
+Turnout implied for ZIURS = {P3} x multiple: {P3} x 10.70 = {LOW}; {P3} x 12.34 = {MID}; {P3} x 19.47 = {HIGH}.
+Reaching 50.0% needs an early-voting share of 50 / 12.34 = 4.05% at the October 2026 multiple, which is about 68,800 of the 1,698,752 eligible voters. At the 2025 multiples it needs 2.57%, about 43,600 voters.

@@ -1,0 +1,7 @@
+Fact and date: The IETF Datatracker records a formal Discuss ballot position on {doc} for {balloter}, event {event_id}, timestamp {event_time} (read {read_time} UTC). Formal Discuss events on this document after {win_start}: {n_disc}.
+
+Source: IETF Datatracker ballot position events for {doc}: {api_link} (ballot page {ballot_page}). Event description, quoted: "{desc}". Position field: "{pos}". Start of the recorded Discuss text, quoted: "{discuss_excerpt}"
+
+Relevance to the resolution criteria: The Yes condition is that at least one IESG member records a DISCUSS ballot position on {doc} in the IETF Datatracker strictly after {win_start} and at or before {win_end}. {balloter} holds a position on this document's IESG ballot ({ballot_id}), and the position type recorded is Discuss. This points to Yes.
+
+Calculation: {event_time} is later than {win_start} and earlier than {win_end}. Ballot positions on the document at read time: {pos_lines}.

@@ -1,0 +1,14 @@
+Fact and date:
+Elections Canada's official voting results for the April 28, 2025 general election (read 2026-11-29 05:43 UTC) show the Liberal candidate first in 2 of the 6 ridings voting on December 7, 2026: Laurier–Sainte-Marie (27,286 of 52,401 valid votes, 52.07%) and Scarborough North (29,418 of 46,732, 62.95%). In the other 4 the Liberal finished second: Rosemont–La Petite-Patrie (NDP 40.99%, Liberal 31.57%, gap 9.43 points), Saint-Hyacinthe–Bagot–Acton (Bloc 43.88%, Liberal 33.64%, gap 10.25), Brantford–Brant South (Conservative 52.44%, Liberal 41.09%, gap 11.35) and Yorkton–Melville (Conservative 77.55%, Liberal 14.42%, gap 63.12).
+
+Source:
+Elections Canada, "Official Voting Results - General Election (April 28, 2025)", past-results page for each riding (read 2026-11-29 05:43 UTC), e.g. https://www.elections.ca/Scripts/vis/PastResults?L=e&ED=24065&EV=66&EV_TYPE=6&PROV=QC&PROVID=24&QID=-1&PAGEID=17 ; the same URL with ED=24037, 24066, 35015, 35095, 47014 gives the other five ridings.
+Elections Canada official results (table 12 / validated results pages) for the 18 federal by-elections held 2022-12-12 to 2026-08-31, read 2026-11-28 01:24 UTC, e.g. https://www.elections.ca/content.aspx?section=ele&dir=pas/2026/aug31/enr&document=index&lang=e
+
+Relevance and direction:
+The market resolves Yes only if the Liberal candidate is declared the winner in 4 or more of the 6 December 7, 2026 by-elections. Holding both 2025 Liberal ridings still leaves the Liberal 2 seats short; Yes requires the Liberal to finish first in at least 2 of the 4 ridings where it trailed in 2025 by 9.43 to 63.12 points. This points to No.
+
+Working:
+Valid-vote shares and gaps computed from each page: e.g. Rosemont (24,358 - 18,757) / 59,420 = 9.43 points; Saint-Hyacinthe (25,447 - 19,504) / 57,986 = 10.25; Brantford (34,501 - 27,032) / 65,793 = 11.35; Yorkton (28,702 - 5,338) / 37,013 = 63.12.
+Liberal seats needed beyond the 2 held in 2025: 4 - 2 = 2 gains out of 4.
+Elections Canada results 2022-12-12 to 2026-08-31: 7 of the 18 by-elections were in ridings not won by the Liberals at the previous general election (Oxford, Portage–Lisgar, Calgary Heritage, Durham, Elmwood–Transcona, Battle River–Crowfoot, Chicoutimi–Le Fjord). The Liberal candidate won 1 of those 7 (Chicoutimi–Le Fjord, 2026-08-31).

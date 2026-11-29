@@ -1,0 +1,13 @@
+Fact and date: The Riigikogu voting record no. 104469 on Bill 1037 SE (2027 State Budget Act), motion "II lugemise katkestamine" (interrupt the second reading), held 2026-11-12 00:56 Tallinn time (2026-11-11 22:56 UTC), shows 47 in favor and 50 against, with 4 members absent; the motion failed and the second reading was concluded (bill record decision II_LUGEMINE_LOPETATUD). On 2026-11-17 the Finance Committee (Rahanduskomisjon) decided to place the third reading on the plenary agenda for 2026-12-09 14:00 Tallinn time (12:00 UTC). On 2026-11-29 the bill record still shows stage KOLMAS_LUGEMINE, status SAADETUD_III_LUGEMISELE.
+
+Source: Riigikogu open-data API, voting record https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff (read 2026-11-29), and the bill record https://api.riigikogu.ee/api/volumes/drafts/776c8e2a-5c25-469a-863f-f1abcb5470b8 (third-reading committee decision "SAATA_TK_PAEVAKORDA", plenaryAgendaDateTime "2026-12-09T14:00:00"). The attached CSV gives the vote of each of the 101 members, by faction, with the source on each row.
+
+Relevance and direction: Yes wins if the Riigikogu passes Bill 1037 SE in its third reading vote after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z. The scheduled vote time, 2026-12-09 12:00 UTC, is inside that window, and the last recorded floor vote on stopping the bill went against stopping it. Points to Yes.
+
+Working (counts from the voting record):
+- Against interrupting (50): Reform 36, Eesti 200 12, non-affiliated 2 (Maria Jufereva-Skuratovski, Alar Laneman).
+- For interrupting (47): non-affiliated 15, SDE 9, EKRE 8, Isamaa 8, Centre 7.
+- Absent (4): Martin Helme (EKRE), Tõnis Mölder, Henn Põlluaas, Kersti Sarapuu (non-affiliated).
+- 50 + 47 + 4 = 101 members.
+- If the 50 members who voted against interrupting vote for the bill, a for/against count defeats it only if all 51 other members vote against: 50 for vs 51 against. With a of the 51 voting for and b not voting against, the count is (50 + a) for vs (51 - a - b) against; the bill has a majority when a >= 1 or b >= 2.
+- Earlier record: first-reading rejection motion (voting 104332, 2026-10-21) got 28 in favor, 48 against.

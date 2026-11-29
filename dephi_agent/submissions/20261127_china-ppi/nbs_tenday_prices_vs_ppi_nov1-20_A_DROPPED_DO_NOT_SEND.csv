@@ -1,0 +1,219 @@
+"# Table 1: NBS ten-day prices (yuan), October and November 2026, all products; log_change_pct = 100*ln(Nov average / Oct average)"
+product,category,Oct_11-20,Oct_21-31,Nov_1-10,Nov_11-20,Oct_avg,Nov_avg,log_change_pct
+"Pure Benzene (Petroleum Benzene, Industrial Grade)",Chemical Products,10492.4,10406.4,8717.2,7858.6,10449.40,8287.90,-23.175
+Glacial Acetic Acid (99.5% and above),Chemical Products,4637.6,4326.9,4089.3,3750.0,4482.25,3919.65,-13.412
+Sulfuric Acid (98%),Chemical Products,1647.0,1595.1,1484.6,1435.4,1621.05,1460.00,-10.464
+"Caustic Soda (Liquid Caustic Soda, 32%)",Chemical Products,652.2,617.2,584.2,580.7,634.70,582.45,-8.591
+Live Hog (Three-way Crossbred),Agricultural Products (Mainly Used for Processing),9.8,9.3,8.7,9.0,9.55,8.85,-7.612
+Polyester Filament (POY150D/48F),Chemical Products,9703.6,9382.1,9157.1,8685.7,9542.85,8921.40,-6.734
+Liquefied Petroleum Gas (LPG),Petroleum and Gas,7968.6,7906.2,7872.2,7073.5,7937.40,7472.85,-6.031
+Lithium Iron Phosphate (Standard Power Grade),Chemical Products,46005.9,44613.7,43304.2,42880.6,45309.80,43092.40,-5.018
+Soybean Meal (Crude Protein Content≥43%),Agricultural Products (Mainly Used for Processing),3346.1,3249.8,3144.1,3132.0,3297.95,3138.05,-4.970
+"Corrugated Paper (AA Grade, 120g)",Forest Products,3098.8,3027.3,2959.6,2905.2,3063.05,2932.40,-4.359
+"Ordinary Medium Plate (20mm, Q235)",Ferrous Metals,3509.9,3466.5,3387.9,3330.6,3488.20,3359.25,-3.767
+"Compound Fertilizer (Compound Fertilizer of Potassium Sulfate, 45% NPK)",Agricultural Means of Production,3552.4,3488.9,3406.0,3379.0,3520.65,3392.50,-3.708
+"Potassium Fertilizer (62% White Muriate of Potash, Port Price)",Agricultural Means of Production,2897.9,2778.6,2769.5,2727.1,2838.25,2748.30,-3.221
+Natural Rubber (Standard Rubber SCRWF),Forest Products,19617.9,19116.7,18542.9,19023.8,19367.30,18783.35,-3.062
+"Cotton (Ginned Cotton, White Cotton Grade III)",Agricultural Products (Mainly Used for Processing),16986.6,16723.6,16261.9,16491.7,16855.10,16376.80,-2.879
+Aluminum Ingot (A00),Nonferrous Metals,23570.0,23787.1,23407.1,22800.0,23678.55,23103.55,-2.458
+Soybean (Soy),Agricultural Products (Mainly Used for Processing),4988.1,4958.2,4866.5,4864.0,4973.15,4865.25,-2.194
+"Gasoline (95#, National VI Emission Standard)",Petroleum and Gas,10906.5,10922.6,11067.3,10305.0,10914.55,10686.15,-2.115
+Coking Coal (Main Coking Coal),Coal,2232.1,2260.7,2253.6,2150.0,2246.40,2201.80,-2.005
+White Sugar (National Standard Grade I),Agricultural Products (Mainly Used for Processing),5270.0,5201.4,5155.7,5114.3,5235.70,5135.00,-1.942
+Methyl Alcohol (Superior Quality),Chemical Products,3570.8,3600.8,3591.5,3446.2,3585.80,3518.85,-1.885
+Phosphate Fertilizer (55% Monoammonium Phosphate),Agricultural Means of Production,3728.8,3696.4,3630.2,3661.3,3712.60,3645.75,-1.817
+"Polyethylene (LLDPE, Melt Index 2 Film Material)",Chemical Products,9999.0,10201.4,10318.6,9525.5,10100.20,9922.05,-1.780
+"Ordinary Hot-Rolled Sheet (4.75-11.5mm, Q235)",Ferrous Metals,3268.1,3236.1,3207.3,3182.9,3252.10,3195.10,-1.768
+Electrolytic Copper (1#),Nonferrous Metals,110921.4,110175.0,109779.3,107780.7,110548.20,108780.00,-1.612
+Zinc Ingot (0#),Nonferrous Metals,25709.3,25635.0,25501.4,25034.3,25672.15,25267.85,-1.587
+Lead Ingot (1#),Nonferrous Metals,16110.7,16128.6,15942.9,15900.0,16119.65,15921.45,-1.237
+Butadiene Rubber (BR9000),Chemical Products,16197.6,16209.5,16116.7,15919.0,16203.55,16017.85,-1.153
+"Rebar (Φ20mm, HRB400E)",Ferrous Metals,3187.8,3167.3,3152.4,3141.6,3177.55,3147.00,-0.966
+Coke (Quasi Primary Metallurgical Coke),Coal,1896.4,1896.4,1896.4,1860.7,1896.40,1878.55,-0.946
+"Wire (Φ8-10mm, HPB300)",Ferrous Metals,3386.9,3378.3,3362.0,3346.8,3382.60,3354.40,-0.837
+"Pesticide (Glyphosate, 95% Technical Material)",Agricultural Means of Production,29035.7,29035.7,29000.0,28714.3,29035.70,28857.15,-0.617
+Shanxi Superior Mixed Coal (5500 kilocalories),Coal,1019.0,1029.3,1015.9,1020.0,1024.15,1017.95,-0.607
+Rice (Japonica Rice),Agricultural Products (Mainly Used for Processing),3990.3,3986.9,3978.9,3973.6,3988.60,3976.25,-0.310
+"Seamless Steel Pipe (219*6, 20#)",Ferrous Metals,4012.2,4005.6,4003.1,3998.1,4008.90,4000.60,-0.207
+Polysilicon (Dense Grade),Non-metallic Mineral Products,41.0,41.0,41.0,41.0,41.00,41.00,0.000
+Angle Steel (5#),Ferrous Metals,3388.0,3393.2,3397.0,3386.2,3390.60,3391.60,0.029
+Float Flat Glass (5/6mm),Non-metallic Mineral Products,1078.1,1069.9,1073.5,1075.2,1074.00,1074.35,0.033
+Wheat (National Standard Grade III),Agricultural Products (Mainly Used for Processing),2437.9,2448.3,2454.3,2450.8,2443.10,2452.55,0.386
+Pulp (Imported Coniferous Pulp),Forest Products,4868.7,4861.6,4887.7,4904.7,4865.15,4896.20,0.636
+Polypropylene (Wire Drawing Material),Chemical Products,10666.4,10947.4,11275.0,10503.6,10806.90,10889.30,0.760
+Peanut (For Oil Processing),Agricultural Products (Mainly Used for Processing),7425.0,7427.4,7483.3,7515.5,7426.20,7499.40,0.981
+Ethyl Alcohol (95.0%),Chemical Products,5494.4,5549.6,5579.6,5575.0,5522.00,5577.30,0.996
+"Paraffin (58#, Semi-refined)",Petroleum and Gas,7685.0,7720.7,7779.6,7785.0,7702.85,7782.30,1.026
+Corn (Yellow Corn Grade II),Agricultural Products (Mainly Used for Processing),2135.6,2131.7,2152.6,2159.9,2133.65,2156.25,1.054
+Urea (Small and Medium Granules),Agricultural Means of Production,1749.9,1749.8,1770.0,1768.6,1749.85,1769.30,1.105
+"Diesel Oil (0#, National VI Emission Standard)",Petroleum and Gas,9370.7,9395.1,9729.4,9253.8,9382.90,9491.60,1.152
+Ordinary Portland Cement (P.O 42.5 in Bulk),Non-metallic Mineral Products,267.0,270.9,273.3,273.1,268.95,273.20,1.568
+"Anthracite (Washed, Medium Pieces)",Coal,1496.7,1514.5,1517.4,1584.5,1505.60,1550.95,2.968
+Liquefied Natural Gas (LNG),Petroleum and Gas,6749.4,7481.9,7600.5,7260.5,7115.65,7430.50,4.330
+
+"# Table 2: monthly index X (all, ind, cat; full month and first-two-periods), NBS PPI, and the fitted value of the lag-all-two model"
+year,month,nbs_ppi_yoy_pct,nbs_ppi_mom_pct,X_all_full,X_all_two,X_cat_full,X_cat_two,X_ind_full,X_ind_two,fit_lag_all_two,fit_lag_cat_two,fit_lag_ind_two
+2024,8,-1.8,-0.7,-2.307,-2.050,-2.663,-2.441,-2.484,-2.240,-0.484,-0.583,-0.461
+2024,9,-2.8,-0.6,-1.421,-1.345,-1.358,-1.482,-1.432,-1.506,-0.525,-0.564,-0.491
+2024,10,-2.9,-0.1,1.733,2.107,2.929,3.224,2.790,3.189,0.211,0.417,0.339
+2024,11,-2.5,0.1,-1.596,-1.388,-0.957,-0.811,-1.626,-1.438,0.035,0.300,0.115
+2024,12,-2.3,-0.1,-1.052,-0.650,-0.530,-0.160,-0.799,-0.376,-0.302,-0.109,-0.223
+2025,1,-2.3,-0.2,-1.067,-1.067,-1.549,-1.549,-1.288,-1.288,-0.300,-0.290,-0.268
+2025,2,-2.2,-0.1,0.201,0.343,-0.127,0.044,-0.263,0.004,-0.052,-0.153,-0.127
+2025,3,-2.5,-0.4,-1.120,-0.912,-1.117,-0.986,-1.403,-1.227,-0.096,-0.139,-0.198
+2025,4,-2.7,-0.4,-2.233,-2.043,-2.454,-2.141,-2.634,-2.267,-0.482,-0.470,-0.484
+2025,5,-3.3,-0.4,-1.899,-1.578,-1.980,-1.638,-2.255,-1.908,-0.556,-0.563,-0.569
+2025,6,-3.6,-0.4,-1.262,-1.363,-1.669,-1.692,-1.484,-1.547,-0.471,-0.509,-0.471
+2025,7,-3.6,-0.2,0.820,0.194,0.704,0.057,0.835,0.081,-0.105,-0.167,-0.138
+2025,8,-2.9,0.0,1.482,1.453,1.341,1.338,1.847,1.820,0.411,0.371,0.388
+2025,9,-2.3,0.0,-0.914,-0.816,-0.584,-0.667,-0.891,-0.889,0.101,0.112,0.092
+2025,10,-2.1,0.1,-0.671,-0.671,0.222,0.222,-0.178,-0.178,-0.210,0.007,-0.110
+2025,11,-2.2,0.1,1.418,1.360,1.292,1.278,1.511,1.429,0.184,0.296,0.214
+2025,12,-1.9,0.2,-0.950,-0.468,-0.833,-0.310,-1.225,-0.618,0.154,0.167,0.095
+2026,1,-1.4,0.4,0.759,0.573,-0.807,-0.829,0.730,0.532,0.006,-0.207,-0.040
+2026,2,-0.9,0.4,0.142,0.142,-0.035,-0.035,0.327,0.327,0.169,-0.067,0.150
+2026,3,0.5,1.0,6.511,5.147,5.263,4.229,7.747,6.066,0.970,0.767,0.973
+2026,4,2.8,1.7,3.358,3.657,2.503,2.722,4.458,4.897,1.601,1.219,1.635
+2026,5,3.9,0.5,-0.558,-0.216,0.058,0.304,-0.766,-0.385,0.471,0.435,0.463
+2026,6,4.1,-0.3,-1.421,-0.818,-0.437,0.065,-1.392,-0.669,-0.186,0.066,-0.170
+2026,7,3.5,-0.7,-0.698,-0.981,-1.106,-1.360,-1.215,-1.589,-0.336,-0.245,-0.380
+2026,8,3.8,0.4,1.560,0.626,1.904,0.789,1.775,0.719,0.050,0.034,-0.011
+2026,9,5.0,1.2,5.421,5.188,5.918,5.640,6.390,6.045,1.177,1.269,1.133
+2026,10,5.7,0.7,-0.197,-0.197,-0.197,-0.197,0.014,0.014,0.764,0.806,0.742
+2026,11,,,,-2.360,,-1.655,,-2.452,,,
+
+# Table 3: source pages (NBS English ten-day releases; NBS Chinese PPI releases)
+series,year,month,period,published_beijing,url
+ten-day prices (English),2024,5,3,2024-06-04 09:30,https://www.stats.gov.cn/english/PressRelease/202406/t20240604_1954255.html
+ten-day prices (English),2024,6,1,2024-06-14 09:30,https://www.stats.gov.cn/english/PressRelease/202406/t20240619_1954764.html
+ten-day prices (English),2024,6,2,2024-06-24 09:30,https://www.stats.gov.cn/english/PressRelease/202406/t20240625_1955161.html
+ten-day prices (English),2024,6,3,2024-07-04 09:30,https://www.stats.gov.cn/english/PressRelease/202407/t20240703_1955356.html
+ten-day prices (English),2024,7,1,2024-07-14 09:30,https://www.stats.gov.cn/english/PressRelease/202407/t20240712_1955587.html
+ten-day prices (English),2024,7,2,2024-07-24 09:30,https://www.stats.gov.cn/english/PressRelease/202407/t20240730_1955895.html
+ten-day prices (English),2024,7,3,2024-08-04 09:30,https://www.stats.gov.cn/english/PressRelease/202408/t20240806_1955934.html
+ten-day prices (English),2024,8,1,2024-08-14 09:30,https://www.stats.gov.cn/english/PressRelease/202408/t20240813_1955971.html
+ten-day prices (English),2024,8,2,2024-08-24 09:30,https://www.stats.gov.cn/english/PressRelease/202408/t20240827_1956108.html
+ten-day prices (English),2024,8,3,2024-09-04 09:30,https://www.stats.gov.cn/english/PressRelease/202409/t20240903_1956186.html
+ten-day prices (English),2024,9,1,2024-09-14 09:30,https://www.stats.gov.cn/english/PressRelease/202409/t20240912_1956431.html
+ten-day prices (English),2024,9,2,2024-09-24 09:30,https://www.stats.gov.cn/english/PressRelease/202409/t20240924_1956639.html
+ten-day prices (English),2024,9,3,2024-10-09 09:30,https://www.stats.gov.cn/english/PressRelease/202410/t20241008_1956825.html
+ten-day prices (English),2024,10,1,2024-10-14 09:30,https://www.stats.gov.cn/english/PressRelease/202410/t20241014_1956901.html
+ten-day prices (English),2024,10,2,2024-10-24 09:30,https://www.stats.gov.cn/english/PressRelease/202410/t20241023_1957114.html
+ten-day prices (English),2024,10,3,2024-11-04 09:30,https://www.stats.gov.cn/english/PressRelease/202411/t20241104_1957247.html
+ten-day prices (English),2024,11,1,2024-11-14 09:30,https://www.stats.gov.cn/english/PressRelease/202411/t20241115_1957432.html
+ten-day prices (English),2024,11,2,2024-11-24 09:30,https://www.stats.gov.cn/english/PressRelease/202411/t20241125_1957570.html
+ten-day prices (English),2024,11,3,2024-12-04 09:30,https://www.stats.gov.cn/english/PressRelease/202412/t20241203_1957633.html
+ten-day prices (English),2024,12,1,2024-12-14 09:30,https://www.stats.gov.cn/english/PressRelease/202412/t20241213_1957746.html
+ten-day prices (English),2024,12,2,2024-12-24 09:30,https://www.stats.gov.cn/english/PressRelease/202412/t20241223_1957838.html
+ten-day prices (English),2024,12,3,2025-01-04 09:30,https://www.stats.gov.cn/english/PressRelease/202501/t20250103_1958141.html
+ten-day prices (English),2025,1,1,2025-01-14 09:30,https://www.stats.gov.cn/english/PressRelease/202501/t20250114_1958196.html
+ten-day prices (English),2025,1,2,2025-01-24 09:30,https://www.stats.gov.cn/english/PressRelease/202501/t20250124_1958433.html
+ten-day prices (English),2025,2,1,2025-02-14 09:30,https://www.stats.gov.cn/english/PressRelease/202502/t20250214_1958711.html
+ten-day prices (English),2025,2,2,2025-02-24 09:30,https://www.stats.gov.cn/english/PressRelease/202502/t20250224_1958784.html
+ten-day prices (English),2025,2,3,2025-03-04 09:30,https://www.stats.gov.cn/english/PressRelease/202503/t20250304_1958846.html
+ten-day prices (English),2025,3,1,2025-03-14 09:30,https://www.stats.gov.cn/english/PressRelease/202503/t20250313_1958956.html
+ten-day prices (English),2025,3,2,2025-03-24 09:30,https://www.stats.gov.cn/english/PressRelease/202503/t20250324_1959137.html
+ten-day prices (English),2025,3,3,2025-04-04 09:30,https://www.stats.gov.cn/english/PressRelease/202504/t20250402_1959192.html
+ten-day prices (English),2025,4,1,2025-04-14 09:30,https://www.stats.gov.cn/english/PressRelease/202504/t20250414_1959289.html
+ten-day prices (English),2025,4,2,2025-04-24 09:30,https://www.stats.gov.cn/english/PressRelease/202504/t20250424_1959442.html
+ten-day prices (English),2025,4,3,2025-05-07 09:30,https://www.stats.gov.cn/english/PressRelease/202505/t20250507_1959642.html
+ten-day prices (English),2025,5,1,2025-05-14 09:30,https://www.stats.gov.cn/english/PressRelease/202505/t20250526_1959949.html
+ten-day prices (English),2025,5,2,2025-05-24 09:30,https://www.stats.gov.cn/english/PressRelease/202505/t20250526_1959950.html
+ten-day prices (English),2025,5,3,2025-06-04 09:30,https://www.stats.gov.cn/english/PressRelease/202506/t20250604_1959996.html
+ten-day prices (English),2025,6,1,2025-06-14 09:30,https://www.stats.gov.cn/english/PressRelease/202506/t20250613_1960152.html
+ten-day prices (English),2025,6,2,2025-06-24 09:30,https://www.stats.gov.cn/english/PressRelease/202506/t20250624_1960249.html
+ten-day prices (English),2025,6,3,2025-07-04 09:30,https://www.stats.gov.cn/english/PressRelease/202507/t20250707_1960342.html
+ten-day prices (English),2025,7,1,2025-07-14 09:30,https://www.stats.gov.cn/english/PressRelease/202507/t20250714_1960399.html
+ten-day prices (English),2025,7,2,2025-07-24 09:30,https://www.stats.gov.cn/english/PressRelease/202507/t20250723_1960478.html
+ten-day prices (English),2025,7,3,2025-08-04 09:30,https://www.stats.gov.cn/english/PressRelease/202508/t20250804_1960587.html
+ten-day prices (English),2025,8,1,2025-08-14 09:30,https://www.stats.gov.cn/english/PressRelease/202508/t20250813_1960662.html
+ten-day prices (English),2025,8,2,2025-08-24 09:30,https://www.stats.gov.cn/english/PressRelease/202508/t20250822_1960867.html
+ten-day prices (English),2025,8,3,2025-09-04 09:30,https://www.stats.gov.cn/english/PressRelease/202509/t20250903_1961001.html
+ten-day prices (English),2025,9,1,2025-09-14 09:30,https://www.stats.gov.cn/english/PressRelease/202509/t20250915_1961186.html
+ten-day prices (English),2025,9,2,2025-09-24 09:30,https://www.stats.gov.cn/english/PressRelease/202509/t20250923_1961333.html
+ten-day prices (English),2025,9,3,2025-10-10 09:30,https://www.stats.gov.cn/english/PressRelease/202510/t20251013_1961482.html
+ten-day prices (English),2025,10,2,2025-10-24 09:30,https://www.stats.gov.cn/english/PressRelease/202510/t20251027_1961704.html
+ten-day prices (English),2025,10,3,2025-11-04 09:30,https://www.stats.gov.cn/english/PressRelease/202511/t20251104_1961792.html
+ten-day prices (English),2025,11,1,2025-11-14 09:30,https://www.stats.gov.cn/english/PressRelease/202511/t20251113_1961846.html
+ten-day prices (English),2025,11,2,2025-11-24 09:30,https://www.stats.gov.cn/english/PressRelease/202511/t20251124_1961913.html
+ten-day prices (English),2025,11,3,2025-12-04 09:30,https://www.stats.gov.cn/english/PressRelease/202512/t20251203_1961980.html
+ten-day prices (English),2025,12,1,2025-12-14 09:30,https://www.stats.gov.cn/english/PressRelease/202512/t20251224_1962138.html
+ten-day prices (English),2025,12,2,2025-12-24 09:30,https://www.stats.gov.cn/english/PressRelease/202512/t20251223_1962129.html
+ten-day prices (English),2025,12,3,2026-01-04 09:30,https://www.stats.gov.cn/english/PressRelease/202601/t20260112_1962295.html
+ten-day prices (English),2026,1,1,2026-01-14 09:30,https://www.stats.gov.cn/english/PressRelease/202601/t20260115_1962308.html
+ten-day prices (English),2026,1,2,2026-01-25 09:30,https://www.stats.gov.cn/english/PressRelease/202601/t20260126_1962372.html
+ten-day prices (English),2026,1,3,2026-02-04 09:30,https://www.stats.gov.cn/english/PressRelease/202602/t20260204_1962540.html
+ten-day prices (English),2026,2,1,2026-02-14 09:30,https://www.stats.gov.cn/english/PressRelease/202602/t20260213_1962623.html
+ten-day prices (English),2026,2,3,2026-03-04 09:30,https://www.stats.gov.cn/english/PressRelease/202603/t20260304_1962704.html
+ten-day prices (English),2026,3,1,2026-03-14 09:30,https://www.stats.gov.cn/english/PressRelease/202603/t20260312_1962757.html
+ten-day prices (English),2026,3,2,2026-03-24 09:30,https://www.stats.gov.cn/english/PressRelease/202603/t20260323_1962823.html
+ten-day prices (English),2026,3,3,2026-04-04 09:30,https://www.stats.gov.cn/english/PressRelease/202604/t20260403_1962984.html
+ten-day prices (English),2026,4,1,2026-04-14 09:30,https://www.stats.gov.cn/english/PressRelease/202604/t20260413_1963296.html
+ten-day prices (English),2026,4,2,2026-04-24 09:30,https://www.stats.gov.cn/english/PressRelease/202604/t20260424_1963389.html
+ten-day prices (English),2026,4,3,2026-05-07 09:30,https://www.stats.gov.cn/english/PressRelease/202605/t20260506_1963597.html
+ten-day prices (English),2026,5,1,2026-05-14 09:30,https://www.stats.gov.cn/english/PressRelease/202605/t20260514_1963692.html
+ten-day prices (English),2026,5,2,2026-05-24 09:30,https://www.stats.gov.cn/english/PressRelease/202605/t20260522_1963785.html
+ten-day prices (English),2026,5,3,2026-06-04 09:30,https://www.stats.gov.cn/english/PressRelease/202606/t20260603_1963873.html
+ten-day prices (English),2026,6,1,2026-06-14 09:30,https://www.stats.gov.cn/english/PressRelease/202606/t20260612_1963939.html
+ten-day prices (English),2026,6,2,2026-06-24 09:30,https://www.stats.gov.cn/english/PressRelease/202606/t20260623_1963990.html
+ten-day prices (English),2026,6,3,2026-07-04 09:30,https://www.stats.gov.cn/english/PressRelease/202607/t20260703_1964058.html
+ten-day prices (English),2026,7,1,2026-07-14 09:30,https://www.stats.gov.cn/english/PressRelease/202607/t20260713_1964101.html
+ten-day prices (English),2026,7,2,2026-07-24 09:30,https://www.stats.gov.cn/english/PressRelease/202607/t20260723_1964186.html
+ten-day prices (English),2026,7,3,2026-08-04 09:30,https://www.stats.gov.cn/english/PressRelease/202608/t20260803_1964274.html
+ten-day prices (English),2026,8,1,2026-08-14 09:30,https://www.stats.gov.cn/english/PressRelease/202608/t20260813_1965026.html
+ten-day prices (English),2026,8,2,2026-08-24 09:30,https://www.stats.gov.cn/english/PressRelease/202608/t20260821_1965094.html
+ten-day prices (English),2026,8,3,2026-09-04 09:30,https://www.stats.gov.cn/english/PressRelease/202609/t20260903_1965181.html
+ten-day prices (English),2026,9,1,2026-09-14 09:30,https://www.stats.gov.cn/english/PressRelease/202609/t20260914_1965300.html
+ten-day prices (English),2026,9,2,2026-09-24 09:30,https://www.stats.gov.cn/english/PressRelease/202609/t20260923_1965404.html
+ten-day prices (English),2026,9,3,2026-10-09 09:30,https://www.stats.gov.cn/english/PressRelease/202610/t20261008_1965467.html
+ten-day prices (English),2026,10,2,2026-10-24 09:30,https://www.stats.gov.cn/english/PressRelease/202610/t20261023_1965682.html
+ten-day prices (English),2026,10,3,2026-11-04 09:30,https://www.stats.gov.cn/english/PressRelease/202611/t20261104_1965741.html
+ten-day prices (English),2026,11,1,2026-11-14 09:30,https://www.stats.gov.cn/english/PressRelease/202611/t20261113_1965821.html
+ten-day prices (English),2026,11,2,2026-11-24 09:30,https://www.stats.gov.cn/english/PressRelease/202611/t20261123_1965936.html
+PPI release (English),2026,10,,2026-11-10 09:30,https://www.stats.gov.cn/english/PressRelease/202611/t20261111_1965806.html
+PPI release (English),2025,11,,2025-12-11 09:30,https://www.stats.gov.cn/english/PressRelease/202512/t20251211_1962018.html
+PPI release (Chinese),2023,2,,2023/03/09 09:30,https://www.stats.gov.cn/sj/zxfb/202303/t20230309_1936953.html
+PPI release (Chinese),2023,3,,2023/04/11 09:30,https://www.stats.gov.cn/sj/zxfb/202304/t20230411_1938508.html
+PPI release (Chinese),2023,4,,2023/05/11 09:30,https://www.stats.gov.cn/sj/zxfb/202305/t20230511_1939348.html
+PPI release (Chinese),2023,5,,2023/06/09 09:30,https://www.stats.gov.cn/sj/zxfb/202306/t20230609_1940480.html
+PPI release (Chinese),2023,6,,2023/07/10 09:30,https://www.stats.gov.cn/sj/zxfb/202307/t20230710_1941148.html
+PPI release (Chinese),2023,7,,2023/08/09 09:30,https://www.stats.gov.cn/sj/zxfb/202308/t20230809_1941864.html
+PPI release (Chinese),2023,8,,2023/09/09 09:30,https://www.stats.gov.cn/sj/zxfb/202309/t20230909_1942696.html
+PPI release (Chinese),2023,9,,2023/10/13 09:30,https://www.stats.gov.cn/sj/zxfb/202310/t20231013_1943549.html
+PPI release (Chinese),2023,10,,2023/11/09 09:30,https://www.stats.gov.cn/sj/zxfb/202311/t20231109_1944383.html
+PPI release (Chinese),2023,11,,2023/12/09 09:30,https://www.stats.gov.cn/sj/zxfb/202312/t20231209_1945395.html
+PPI release (Chinese),2023,12,,2024/01/12 09:30,https://www.stats.gov.cn/sj/zxfb/202401/t20240112_1946466.html
+PPI release (Chinese),2024,1,,2024/02/08 09:30,https://www.stats.gov.cn/sj/zxfb/202402/t20240208_1947624.html
+PPI release (Chinese),2024,2,,2024/03/09 09:30,https://www.stats.gov.cn/sj/zxfb/202403/t20240321_1948095.html
+PPI release (Chinese),2024,3,,2024/04/11 09:30,https://www.stats.gov.cn/sj/zxfb/202404/t20240411_1948465.html
+PPI release (Chinese),2024,4,,2024/05/11 09:30,https://www.stats.gov.cn/sj/zxfb/202405/t20240511_1950304.html
+PPI release (Chinese),2024,5,,2024-06-13 09:30,https://www.stats.gov.cn/english/PressRelease/202406/t20240625_1955164.html
+PPI release (Chinese),2024,6,,2024/07/10 09:30,https://www.stats.gov.cn/sj/zxfb/202407/t20240710_1955509.html
+PPI release (Chinese),2024,7,,2024/08/09 09:30,https://www.stats.gov.cn/sj/zxfb/202408/t20240809_1955949.html
+PPI release (Chinese),2024,8,,2024/09/09 09:30,https://www.stats.gov.cn/sj/zxfb/202409/t20240909_1956310.html
+PPI release (Chinese),2024,9,,2024/10/13 09:30,https://www.stats.gov.cn/sj/zxfb/202410/t20241013_1956898.html
+PPI release (Chinese),2024,10,,2024/11/09 09:30,https://www.stats.gov.cn/sj/zxfb/202411/t20241109_1957352.html
+PPI release (Chinese),2024,11,,2024/12/09 09:30,https://www.stats.gov.cn/sj/zxfb/202412/t20241209_1957688.html
+PPI release (Chinese),2024,12,,2025/01/09 09:30,https://www.stats.gov.cn/sj/zxfb/202501/t20250109_1958169.html
+PPI release (Chinese),2025,1,,2025/02/09 09:30,https://www.stats.gov.cn/sj/zxfb/202502/t20250209_1958645.html
+PPI release (Chinese),2025,2,,2025/03/09 09:30,https://www.stats.gov.cn/sj/zxfb/202503/t20250309_1958914.html
+PPI release (Chinese),2025,3,,2025/04/10 09:30,https://www.stats.gov.cn/sj/zxfb/202504/t20250410_1959260.html
+PPI release (Chinese),2025,4,,2025/05/10 09:30,https://www.stats.gov.cn/sj/zxfb/202505/t20250510_1959770.html
+PPI release (Chinese),2025,5,,2025/06/09 09:30,https://www.stats.gov.cn/sj/zxfb/202506/t20250609_1960093.html
+PPI release (Chinese),2025,6,,2025/07/09 09:30,https://www.stats.gov.cn/sj/zxfb/202507/t20250709_1960367.html
+PPI release (Chinese),2025,7,,2025/08/09 09:30,https://www.stats.gov.cn/sj/zxfb/202508/t20250809_1960634.html
+PPI release (Chinese),2025,8,,2025/09/10 09:30,https://www.stats.gov.cn/sj/zxfb/202509/t20250910_1961108.html
+PPI release (Chinese),2025,9,,2025/10/15 09:30,https://www.stats.gov.cn/sj/zxfb/202510/t20251015_1961520.html
+PPI release (Chinese),2025,10,,2025/11/09 09:30,https://www.stats.gov.cn/sj/zxfb/202511/t20251109_1961822.html
+PPI release (Chinese),2025,11,,2025/12/10 09:30,https://www.stats.gov.cn/sj/zxfb/202512/t20251210_1962014.html
+PPI release (Chinese),2025,12,,2026/01/09 09:30,https://www.stats.gov.cn/sj/zxfb/202601/t20260109_1962272.html
+PPI release (Chinese),2026,1,,2026/02/11 09:30,https://www.stats.gov.cn/sj/zxfb/202602/t20260211_1962587.html
+PPI release (Chinese),2026,2,,2026/03/09 09:30,https://www.stats.gov.cn/sj/zxfb/202603/t20260309_1962729.html
+PPI release (Chinese),2026,3,,2026/04/10 09:30,https://www.stats.gov.cn/sj/zxfb/202604/t20260410_1963263.html
+PPI release (Chinese),2026,4,,2026/05/11 09:30,https://www.stats.gov.cn/sj/zxfb/202605/t20260511_1963658.html
+PPI release (Chinese),2026,5,,2026/06/10 09:30,https://www.stats.gov.cn/sj/zxfb/202606/t20260610_1963922.html
+PPI release (Chinese),2026,6,,2026/07/09 09:30,https://www.stats.gov.cn/sj/zxfb/202607/t20260709_1964083.html
+PPI release (Chinese),2026,7,,2026/08/09 09:30,https://www.stats.gov.cn/sj/zxfb/202608/t20260809_1965007.html
+PPI release (Chinese),2026,8,,2026/09/09 09:30,https://www.stats.gov.cn/sj/zxfb/202609/t20260909_1965262.html
+PPI release (Chinese),2026,9,,2026/10/14 09:30,https://www.stats.gov.cn/sj/zxfb/202610/t20261014_1965476.html
+PPI release (Chinese),2026,10,,2026/11/09 09:30,https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965794.html

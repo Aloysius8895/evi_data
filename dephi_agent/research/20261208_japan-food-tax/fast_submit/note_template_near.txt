@@ -1,0 +1,7 @@
+{fact_line} The House's official record ({record_en}) reads: "{quote_ja}" (translation: {quote_en}).
+
+Source: House of Councillors, {record_en} ({record_ja}), {link}. Read {read_utc} UTC; HTTP Last-Modified {last_modified}. The House's plenary vote-result list (本会議投票結果) had no vote on the bill at reading time.
+
+Relevance: Yes requires House of Councillors approval of {bill_en} in a plenary vote after 2026-11-24 09:11 UTC and at or before 2026-12-09 14:59 UTC (23:59 JST); committee passage alone does not count. {step_line} It points to {direction}.
+
+Calculation: {calc}

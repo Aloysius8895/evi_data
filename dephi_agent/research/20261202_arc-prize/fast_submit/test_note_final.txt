@@ -1,0 +1,7 @@
+Fact and date: The Kaggle leaderboard of the "ARC Prize 2025" competition, Private tab, read 2026-11-28 22:23 UTC, lists rank 1 "NVARC" with score 24.03 and rank 2 "the ARChitects" with score 16.53. (test: no earlier banner reading for this board.)
+
+Source: Kaggle competition leaderboard, Private tab: https://www.kaggle.com/competitions/arc-prize-2025/leaderboard. Page text, quoted: "The private leaderboard is calculated with approximately 50% of the test data" and "This leaderboard reflects the final standings". Section label above the table: "Prize Winners". Row 1 as displayed: rank 1, team "NVARC", score 24.03. Row 2: rank 2, team "the ARChitects", score 16.53.
+
+Relevance to the resolution criteria: Yes requires the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, to show the team entry named "Yi-Chia Chen @ Fields Model" ranked 1st; No requires it to show any other team ranked 1st. Rank 1 on this board is "NVARC", which is not the named entry "Yi-Chia Chen @ Fields Model". This points to No.
+
+Calculation: rank-1 score 24.03 minus rank-2 score 16.53 = 7.50 points. (test: 2025 board; timing check not applicable.)

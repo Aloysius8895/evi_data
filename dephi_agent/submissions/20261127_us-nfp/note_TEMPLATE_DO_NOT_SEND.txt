@@ -1,0 +1,9 @@
+TEMPLATE - DO NOT SEND. Example output of research/20261203_us-nfp/fill_note.py for a HYPOTHETICAL ADP reading of +205,000 (the real figure is published 2026-12-02 13:15 UTC). The real note.txt is written here only when the rule says SEND.
+----
+ADP's National Employment Report for November 2026 (published 2026-12-02 08:15 ET = 13:15 UTC, read 2026-11-26 17:32 UTC) gives private-sector employment change of +205,000: "Private-sector employment increased by 205,000 jobs in November." The October total number of jobs added was revised from 86,000 to 92,000.
+
+Source: ADP Research press release, https://mediacenter.adp.com/2026-12-02-TEST
+
+Relevance: the market resolves Yes if the BLS Employment Situation for November 2026 reports a first-print total nonfarm payroll change of +90,000 or more. ADP's November figure covers the pay period including November 12, the BLS reference period. The calculation below puts the BLS first print at or above +90,000.
+
+Working (our calculation, not stated by ADP or BLS). Inputs: ADP first prints from ALFRED vintages (series NPPTTL to 2022, ADPMNUSNERSA after); BLS first prints from the Philadelphia Fed Real-Time Data Set (EMPLOY) and the BLS release of 2026-11-06. Regression of the BLS first print on the ADP first print and the mean of the three prior BLS first prints, 2012-04 to 2019-12 plus 2022-11 to 2026-10 (n=141): NFP = 61.2 + 0.211 x ADP + 0.460 x prev3, leave-one-out error SD 80k. Prior three first prints (Aug-Oct 2026): +162k, +29k, +165k, mean 118.7k. With ADP = 205k: expected NFP = 159k; P(first print >= +90k) = 0.81 with a normal error, 0.84 from the 141 historical errors. Same model on 2024-01 to 2026-10 only (n=34, SD 98k): expected 147k, P = 0.72. Rows in the attached CSV.

@@ -1,0 +1,11 @@
+US Treasury's Daily Treasury Statement (Fiscal Data API, line "Taxes - Withheld Individual/FICA"; latest record 2026-11-24, read 2026-11-27 05:37 UTC) gives November 2026 withheld income and FICA tax deposits of $251,780 million over 16 deposit days (2026-11-02 to 2026-11-24), against $231,245 million on the same weekdays a year earlier (2025-11-03 to 2025-11-25): +8.88% year on year. On the same measure Aug, Sep and Oct 2026 were +25.69%, -10.48% and +14.43%, so November is -1.00 pp from their average (two-year version against 2024: +9.18 pp).
+
+Source: https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=transaction_catg:eq:Taxes%20-%20Withheld%20Individual/FICA,record_date:gte:2024-10-01&fields=record_date,transaction_catg,transaction_today_amt,transaction_mtd_amt&sort=record_date&page%5Bsize%5D=1000 (field transaction_today_amt, $ millions). The attached CSV has the daily rows of both windows and the 2010-2026 backtest, each row with its source.
+
+Resolution: Yes needs a first-print November 2026 total nonfarm payroll change of +90,000 or more in the BLS Employment Situation (scheduled 2026-12-04). This reading points to No (weakly).
+
+Calculation:
+1) 251,780 / 231,245 - 1 = +8.88%; +8.88 - mean(+25.69, -10.48, +14.43) = -1.00 pp.
+2) Backtest 2010-01 to 2026-10, excluding 2020-21 and windows that mix the pre- and post-2023-02-14 DTS tables (n=159): NFP first print = 69.3 + 2.13 x acceleration + 0.585 x mean of the three prior first prints (Aug-Oct 2026: 162k, 29k, 165k; mean 118.7k). Predicted 137k, leave-one-out error SD 94k, P(>= 90k) = 0.69 normal / 0.76 empirical. Fitted on 2022-04 to 2026-10 only (n=39): 115k, P = 0.60.
+3) Backtest months with acceleration >= +10 pp: 17 of 22 first prints beat the prior three-month mean. Within +/-10 pp the correlation with that surprise is -0.05.
+Limits: the Nov 2025 base holds federal back pay after the 2025-10-01 to 11-12 shutdown and the Fri Nov 28, 2025 month-end payroll (deposited Dec 1, 2025); the Mon Nov 30, 2026 payroll is deposited in December. Both lower the 2026 figure. 2026 withholding tables (P.L. 119-21) apply to every 2026 month and cancel in the acceleration.

@@ -1,0 +1,13 @@
+The Go Release History page (go.dev/doc/devel/release, read 2026-11-29 05:28 UTC) dates the first minor release of each month from February 2024 to November 2026, January excluded, on day 1 to 8 of the month in 30 of 32 months. The three most recent December minor releases are dated 2023-12-05 (go1.21.5), 2024-12-03 (go1.23.4) and 2025-12-02 (go1.25.5). The page has no go1.27.5 entry; the newest is "go1.27.4 (released 2026-11-10)".
+
+Source: https://go.dev/doc/devel/release, entries of the form "go1.25.5 (released 2025-12-02)". The attached CSV lists every minor release dated 2023-12-05 to 2026-11-10 (39 rows) with its weekday, day of month and anchor link on that page.
+
+Relevance: Yes needs a Go 1.27.5 entry with a release date on that page as of 2026-12-08 23:59 UTC, which is day 8 of December. The day-of-month record points to Yes.
+
+Working (computed from the CSV):
+- Months counted: February to December 2024 (11), February to December 2025 (11), February to November 2026 (10) = 32. January is excluded because its first minor release fell on day 9, 16 and 15 in 2024, 2025 and 2026.
+- First minor release on day <= 8: 2024 11 of 11, 2025 11 of 11, 2026 8 of 10. Total 30 / 32 = 93.75%.
+- The two months past day 8 are August 2026 (go1.26.6, 2026-08-13) and November 2026 (go1.27.4, 2026-11-10).
+- In 2026 the first minor release fell on day 8 or later in 2 of the last 3 months: 2026-10-08 (go1.27.2) and 2026-11-10 (go1.27.4).
+- All 32 counted releases fell on a Tuesday (20), Wednesday (6) or Thursday (6) (CSV weekday column). December 2026 has four such days up to day 8: 1, 2, 3 and 8.
+Limits: the page gives release dates only, not the day each release was planned or the reason for a later date.

@@ -1,0 +1,9 @@
+Fact and date: The nodejs/node GitHub release "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95" (tag v27.0.0-alpha.0.2.0) was created 2026-11-26 08:40:42 UTC and published 2026-11-26 08:45:39 UTC, with draft false and prerelease false (GitHub releases API, read 2026-11-29 05:46 UTC).
+
+Source: https://api.github.com/repos/nodejs/node/releases/tags/v27.0.0-alpha.0.2.0 and https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0 (read 2026-11-29 05:46 UTC). Resolution source named in the market: https://nodejs.org/dist/index.json .
+
+Relevance and direction: Yes requires an index.json entry whose version is v26.14.0 or higher, where "any Node.js major version > 26, also qualifies", with a date on or before 2026-12-11 and first appearing after 2026-11-24T09:13:13.143Z. Version 27.0.0-alpha.0.2.0 has major version 27 and was released on 2026-11-26, after the window start and before 2026-12-11. This points to Yes.
+
+Working:
+- Major version: 27.0.0-alpha.0.2.0 -> major 27; 27 > 26.
+- Release time: 2026-11-26 08:45:39 UTC is after 2026-11-24 09:13:13 UTC (window start) and before 2026-12-11.

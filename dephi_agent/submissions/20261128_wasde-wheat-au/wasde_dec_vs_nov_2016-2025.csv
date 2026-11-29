@@ -1,0 +1,12 @@
+country,marketing_year,december_report,report_month,october_value,november_value,december_value,nov_minus_oct,dec_minus_nov,december_action,unit,source_december_wasde_txt
+Australia,2016/17,WASDE-560,December 2016,28.30,28.30,33.00,+0.00,+4.70,raised,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/73666481z/bg257f488/wasde-12-09-2016.txt
+Australia,2017/18,WASDE-572,December 2017,21.50,21.50,21.50,+0.00,+0.00,unchanged,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/pn89d6834/1c18dg15k/wasde-12-12-2017.txt
+Australia,2018/19,WASDE-584,December 2018,18.50,17.50,17.00,-1.00,-0.50,cut,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/4q77fw19m/m039k909f/latest.txt
+Australia,2019/20,WASDE-595,December 2019,18.00,17.20,16.10,-0.80,-1.10,cut,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/1544c4419/1831d135d/latest.txt
+Australia,2020/21,WASDE-607,December 2020,28.50,28.50,30.00,+0.00,+1.50,raised,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/ft849g262/cn69mv57z/latest.txt
+Australia,2021/22,WASDE-619,December 2021,31.50,31.50,34.00,+0.00,+2.50,raised,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/m039m632s/td96m352w/wasde1221.txt
+Australia,2022/23,WASDE-631,December 2022,33.00,34.50,36.60,+1.50,+2.10,raised,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/d791ts13x/b8517013t/wasde1222.txt
+Australia,2023/24,WASDE-643,December 2023,24.50,24.50,25.50,+0.00,+1.00,raised,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/nv936n21f/st74f911b/wasde1223.txt
+Australia,2024/25,WASDE-655,December 2024,32.00,32.00,32.00,+0.00,+0.00,unchanged,Mt,https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/rb690665c/kw52m4691/wasde1224v2.txt
+Australia,2025/26,WASDE-666,December 2025,34.50,36.00,37.00,+1.50,+1.00,raised,Mt,https://esmis.nal.usda.gov/sites/default/release-files/795676/wasde1225.txt
+Australia,2026/27,WASDE-677,November 2026,31.00,32.50,"pending (WASDE-678, 2026-12-10)",+1.50,,,Mt,https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt

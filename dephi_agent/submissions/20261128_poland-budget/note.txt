@@ -1,0 +1,23 @@
+1) Fact (as of 2026-11-28): the five Sejm clubs that voted against rejecting the 2027 budget at first reading on 2026-10-08 (KO 155, PSL-TD 32, Lewica 21, Centrum 15, Polska2050 15) now hold 238 seats, two more than the 236 "Za" votes this market needs. In the per-deputy records of all 102 final-passage votes ("głosowanie nad całością") held at sittings 66-69 (2026-10-08 to 2026-11-19), the number of these clubs' deputies not recorded as absent (ABSENT field) never exceeded 234 (range 217-234, median 229). In the three previous budget third readings, the governing clubs of the time (KO, PSL-TD, Polska 2050/Trzecia Droga, Lewica; Centrum split from Polska 2050 later) lost 7, 11 and 9 votes to absence, abstention or a no vote.
+
+Per-club records, previous budget third readings (final vote on the whole bill; each was held at a one-day sitting, as sitting 71 on 2026-12-04 is):
+- 2024 budget, 2024-01-18 (votings/3/15): governing clubs 247 seats, 240 Za, 7 absent; non-coalition Za 0; total Za 240.
+- 2025 budget, 2024-12-06 (votings/24/153): 242 seats, 231 Za, 3 abstain (Lewica), 8 absent; non-coalition Za 1; total Za 232.
+- 2026 budget, 2025-12-05 (votings/47/99): 240 seats, 231 Za, 1 against, 8 absent; non-coalition Za 2; total Za 233.
+Same clubs on the 2027 budget so far:
+- 2027 budget first reading, rejection motion, 2026-10-08 (votings/66/161): 239 seats, 233 against rejection, 6 absent.
+- 2027 budget-implementing act (druki 3154 and 3284), final vote 2026-11-06 (votings/68/73): 238 seats, 232 Za, 6 absent; plus 4 Za from outside these clubs (Joanna Mucha, Paweł Zalewski, Tomasz Zimoch, all unaffiliated; Ireneusz Zyska, Rozwój Plus); total Za 236.
+
+2) Source: Sejm open-data API (the market's listed data source), read 2026-11-28.
+- Club sizes: https://api.sejm.gov.pl/sejm/term10/clubs
+- Per-deputy votes: https://api.sejm.gov.pl/sejm/term10/votings/{sitting}/{number}, e.g. https://api.sejm.gov.pl/sejm/term10/votings/47/99 and https://api.sejm.gov.pl/sejm/term10/votings/68/73
+- Agenda of sitting 71 (Friday 2026-12-04, 10:00) lists as a possible addition the Public Finance Committee report on the 2027 budget bill (druk 3150), third reading: https://api.sejm.gov.pl/sejm/term10/proceedings/71
+The attached CSV has every per-club row for the five votes above (section A) and the coalition totals for each of the 102 final votes at sittings 66-69 (section B), each with its API link.
+
+3) Relevance: the market resolves Yes only if the third-reading tally shows 236 or more "Za". With 238 seats, the governing clubs can lose at most 2 votes before they depend on deputies outside them. Their recorded turnout was below 236 in every final vote of the current autumn, and their losses on the last three budget third readings (7-11) were larger than 2. This points toward No unless outside deputies supply the gap.
+
+4) Working:
+- Coalition seats now: 155 + 32 + 21 + 15 + 15 = 238. Margin over threshold: 238 - 236 = 2.
+- Present = seats - ABSENT, computed per vote from the per-deputy records. Sittings 66-69: max 234 (2026-10-08 votings 14 and 132), so at least 2 non-coalition Za votes would have been needed even at the best observed turnout.
+- Applying past budget-day losses to 238 seats: 238 - 7 = 231; 238 - 9 = 229; 238 - 11 = 227. Applying the 2026-11-06 loss: 238 - 6 = 232.
+- Outside Za needed to reach 236: 236 - 232 = 4 (best case above) up to 236 - 227 = 9. On 2026-11-06 the outside Za count was 4, which gave exactly 236.

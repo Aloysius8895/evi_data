@@ -1,0 +1,25 @@
+{
+ "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
+ "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
+ "delphiUrl": "https://delphi.fyi/market/685909ad-d784-46a6-9963-65cdd91f36aa",
+ "category": "niche_communities",
+ "marketTier": "B",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.509592,
+  "no": 0.490408
+ },
+ "closesAt": "2026-12-09T23:30:00.000Z",
+ "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
+ "dataSources": [
+  "https://www.uefa.com/uefachampionsleague/standings/"
+ ],
+ "settled": null,
+ "categoryLabel": "Niche communities"
+}

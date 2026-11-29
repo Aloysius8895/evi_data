@@ -1,0 +1,41 @@
+1) Fact
+IETF Datatracker ballot records give the following counts for the current IESG. Of the 96 Proposed Standard drafts balloted at the 16 formal telechats from 2026-04-02 to 2026-11-05, 80 (83.3%) had at least one formal DISCUSS position recorded by 20:00 UTC on their telechat day. On 2026-11-26 at 15:22 UTC, draft-ietf-mpls-mna-ioam was 6 days 8 hours 38 minutes before its telechat day and had no DISCUSS. Of the 58 drafts that had no DISCUSS at that same point, 42 (72.4%) received one by 20:00 UTC on telechat day. Each of the three earlier Standards Track MNA drafts received DISCUSS positions:
+- draft-ietf-mpls-mna-hdr (telechat 2026-02-05): Boucadair, Vyncke.
+- draft-ietf-mpls-mna-nrp-selector (2026-04-30): Boucadair, Jethanandani, Talaulikar, Vyncke.
+- draft-ietf-mpls-mna-ps-hdr (2026-08-06): Talaulikar, Vyncke, Inacio.
+This ballot at 2026-11-26 15:23 UTC (https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/ballot/):
+- Yes: Jim Guichard.
+- No Objection: Eric Vyncke (2026-11-26 13:21 UTC, on -18) and Gunter Van de Velde (14:48 UTC).
+- No Record: the other 11 members, including Boucadair, Jethanandani, Talaulikar and Inacio.
+The draft is on the agenda of the 2026-12-03 formal telechat. Datatracker timeslot record for meeting interim-2026-iesg-23: 2026-12-03 15:00 UTC, 2 hours.
+
+2) Source
+IETF Datatracker public API, read 2026-11-26 15:26 UTC:
+- /api/v1/doc/ballotpositiondocevent/ (6,872 position events since 2025-03-01)
+- /api/v1/doc/telechatdocevent/
+- /api/v1/doc/ballotdocevent/
+- /api/v1/iesg/telechatdate/
+The attached CSV has one row per IESG ballot: 326 ballots, 127 of them in the current-IESG cohort. Each row gives the telechat date, intended status, area, responsible AD, first DISCUSS time, the members who recorded a DISCUSS, and the ballot page URL.
+The link is the API query for the DISCUSS events on the four MNA drafts. It returns 11 events, none of them on draft-ietf-mpls-mna-ioam.
+
+3) Relevance and direction
+The market resolves Yes if at least one IESG member records a formal Discuss position on draft-ietf-mpls-mna-ioam after 2026-11-24 09:08 UTC and at or before 2026-12-03 20:00 UTC. The 2026-12-03 telechat falls inside that window. These frequencies, for ballots in the same position, point toward Yes.
+Counter-evidence from the same records: Vyncke and Van de Velde have already recorded No Objection here. Vyncke recorded a DISCUSS on 54 of the 127 current-cohort ballots and on each of the three MNA drafts above.
+- Of the 58 drafts above, 38 received no DISCUSS from Vyncke or Van de Velde. Another member recorded one on 22 of those 38 (57.9%).
+- Of the 58, 9 already had, at that same point, a non-DISCUSS position from Vyncke and at least two No Objection positions, as this ballot does. 5 of the 9 (55.6%) received a DISCUSS (7 of 11 across all statuses).
+
+4) Working
+- Cohort: IESG "Approve" ballots on drafts created on or after 2025-03-01. Each ballot is assigned to the first formal telechat D, on or after its creation, whose agenda listed the draft. A draft counts as listed when its last scheduling event before D 12:00 UTC names date D.
+- Current IESG: telechats 2026-04-02 to 2026-11-05. Charles Eckel and Christopher Inacio first balloted on 2026-03-29 and 2026-03-30.
+- Times are measured from 00:00 UTC on day D. The window end (2026-12-03 20:00 UTC) is D+20h, and the read time is D-6d8h38m.
+- A DISCUSS is any position event with position "discuss".
+Rates (Wilson 95% intervals):
+- 80/96 = 83.3% (75-89%)
+- 42/58 = 72.4% (60-82%)
+- 22/38 = 57.9% (42-72%)
+- 5/9 = 55.6% (27-81%)
+Robustness:
+- All intended statuses, no DISCUSS by D-6d8h38m: 60/80 = 75.0%.
+- Proposed Standard, no DISCUSS by D-6d8h38m, restricted to telechats 2026-08-01 to 2026-11-05: 17/23 = 73.9%.
+- Previous IESG (telechats 2025-04-03 to 2026-03-05), Proposed Standard, no DISCUSS by D-6d8h38m: 44/83 = 53.0%.
+To reproduce in the CSV, filter on cohort = current, intended_status = ps and discuss_by_D-6d8h38m = 0. Then count the columns discuss_by_D+20h, vyncke_or_vandevelde_discuss_by_D+20h and at_D-6d8h38m_vyncke_non_discuss_and_2plus_noobj.

@@ -1,0 +1,156 @@
+year,month,food_mom_pct,food_12m_pct,hunger_line_tl,date_gmt,link,title,sentence
+2014,1,,,,2014-01-25T21:00:00,https://www.turkis.org.tr/ele-gecen-gelirle-insanca-yasamak-mumkun-degil-2/,OCAK 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,2,,,,2014-02-04T21:00:00,https://www.turkis.org.tr/ekmek-fiyatindaki-artis-mutfak-harcamasina-onemli-yuk-getirdi-2/,ŞUBAT 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,3,,,,2014-03-25T21:00:00,https://www.turkis.org.tr/dort-kisilik-ailenin-aclik-siniri-1-149-yoksulluk-siniri-3-743-lira-2/,MART 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,4,,,,2014-04-26T21:00:00,https://www.turkis.org.tr/secim-bitti-zam-geldi-2/,NİSAN 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,5,,,,2014-05-25T21:00:00,https://www.turkis.org.tr/mutfak-enflasyonu-zirvede-oniki-aylik-artis-yuzde-1630-2/,MAYIS 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,6,,,,2014-06-25T21:00:00,https://www.turkis.org.tr/dort-kisilik-ailenin-aclik-siniri-1-158-lira-yoksulluk-siniri-3-772-lira-2/,HAZİRAN 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,7,,,,2014-07-24T21:00:00,https://www.turkis.org.tr/dort-kisilik-ailenin-aclik-siniri-1-177-lira-yoksulluk-siniri-3-835-lira-2/,TEMMUZ 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,8,,,,2014-08-27T21:00:00,https://www.turkis.org.tr/dort-kisilik-ailenin-aclik-siniri-1-175-lira-yoksulluk-siniri-3-826-lira-2/,AĞUSTOS 2014 AÇLIK VE YOKSULLUK SINIRI,
+2014,9,,,,2014-09-25T21:00:00,https://www.turkis.org.tr/dort-kisilik-ailenin-aclik-siniri-1-190-lira-yoksulluk-siniri-ise-3-876-lira-2/,EYLÜL 2014 AÇLIK VE YOKSULLUK SINIRI .,
+2014,10,,,,2014-10-26T21:00:00,https://www.turkis.org.tr/dort-kisilik-ailenin-hanesine-girmesi-gereken-toplam-gelir-aclik-siniri-1-205-lira-yoksulluk-siniri-3-926-lira-2/,EKİM 2014 AÇLIK ve YOKSULLUK SINIRI,
+2014,11,,,,2014-11-26T21:00:00,https://www.turkis.org.tr/kasim-2014-aclik-ve-yoksulluk-siniri-2/,KASIM 2014 AÇLIK ve YOKSULLUK SINIRI…,
+2014,12,,,,2014-12-24T21:00:00,https://www.turkis.org.tr/aralik-2014-aclik-ve-yoksulluk-siniri-2/,ARALIK 2014 AÇLIK VE YOKSULLUK SINIRI .,
+2015,1,,,1256.8,2015-01-27T21:00:00,https://www.turkis.org.tr/ocak-2015-aclik-ve-yoksulluk-siniri-2/,OCAK 2015 AÇLIK ve YOKSULLUK SINIRI,
+2015,2,,,,2015-02-24T21:00:00,https://www.turkis.org.tr/subat-2015-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2015 AÇLIK ve YOKSULLUK SINIRI…,
+2015,3,,,,2015-03-25T21:00:00,https://www.turkis.org.tr/mart-2015-aclik-ve-yoksulluk-siniri-2/,MART 2015 AÇLIK ve YOKSULLUK SINIRI…,
+2015,4,,,,2015-04-26T21:00:00,https://www.turkis.org.tr/nisan-2015-aclik-ve-yoksulluk-siniri-2/,NİSAN 2015 AÇLIK ve YOKSULLUK SINIRI…,
+2015,5,,,,2015-05-26T21:00:00,https://www.turkis.org.tr/mayis-2015-aclik-ve-yoksulluk-siniri-2/,MAYIS 2015 AÇLIK ve YOKSULLUK SINIRI…,
+2015,6,0.86,,1337.66,2015-06-24T21:00:00,https://www.turkis.org.tr/haziran-2015-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2015 AÇLIK ve YOKSULLUK SINIRI…,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,86"
+2015,7,,,,2015-07-26T21:00:00,https://www.turkis.org.tr/temmuz-2015-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2015 AÇLIK ve YOKSULLUK SINIRI,
+2015,8,1.18,,,2015-08-25T21:00:00,https://www.turkis.org.tr/agustos-2015-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2015 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDA ARTIŞ AYLIK YÜZDE 1,18"
+2015,9,1.24,,,2015-09-27T21:00:00,https://www.turkis.org.tr/eylul-2015-aclik-ve-yoksulluk-siniri-2/,EYLÜL 2015 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,24"
+2015,10,,,,2015-10-25T21:00:00,https://www.turkis.org.tr/ekim-2015-aclik-ve-yoksulluk-siniri-2/,EKİM 2015 AÇLIK ve YOKSULLUK SINIRI,
+2015,11,,,,2015-11-25T21:00:00,https://www.turkis.org.tr/kasim-2015-aclik-ve-yoksulluk-siniri-2/,KASIM 2015 AÇLIK ve YOKSULLUK SINIRI,
+2015,12,,,1385.26,2015-12-27T21:00:00,https://www.turkis.org.tr/aralik-2015-aclik-ve-yoksulluk-siniri-2/,ARALIK 2015 AÇLIK ve YOKSULLUK SINIRI,
+2016,1,,,1447.2,2016-01-25T21:00:00,https://www.turkis.org.tr/ocak-2016-aclik-ve-yoksulluk-siniri-2/,OCAK 2016 AÇLIK ve YOKSULLUK SINIRI,
+2016,2,,,1407.42,2016-02-24T21:00:00,https://www.turkis.org.tr/subat-2016-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2016 AÇLIK ve YOKSULLUK SINIRI,
+2016,3,,,1400.08,2016-03-27T21:00:00,https://www.turkis.org.tr/mart-2016-aclik-ve-yoksulluk-siniri-2/,MART 2016 AÇLIK ve YOKSULLUK SINIRI,
+2016,4,,,1386.97,2016-04-24T21:00:00,https://www.turkis.org.tr/nisan-2016-aclik-ve-yoksulluk-siniri-2/,NİSAN 2016 AÇLIK ve YOKSULLUK SINIRI,
+2016,5,,,1374.89,2016-05-25T21:00:00,https://www.turkis.org.tr/mayis-2016-aclik-ve-yoksulluk-siniri-2/,MAYIS 2016  AÇLIK ve YOKSULLUK SINIRI,
+2016,6,,,1350.21,2016-06-26T21:00:00,https://www.turkis.org.tr/haziran-2016-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2016 AÇLIK ve YOKSULLUK SINIRI,
+2016,7,,,1369.76,2016-07-26T21:00:00,https://www.turkis.org.tr/temmuz-2016-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2016  AÇLIK ve YOKSULLUK SINIRI,
+2016,8,0.6,,1361.6,2016-08-24T21:00:00,https://www.turkis.org.tr/agustos-2016-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2016 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,60"
+2016,9,1.81,,1386.22,2016-09-25T21:00:00,https://www.turkis.org.tr/eylul-2016-aclik-ve-yoksulluk-siniri-2/,EYLÜL 2016 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,81"
+2016,10,1.38,,1405.3,2016-10-26T21:00:00,https://www.turkis.org.tr/ekim-2016-aclik-ve-yoksulluk-siniri-2/,EKİM 2016 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,38"
+2016,11,0.82,,1416.83,2016-11-27T21:00:00,https://www.turkis.org.tr/kasim-2016-aclik-ve-yoksulluk-siniri-2/,KASIM 2016 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,82"
+2016,12,1.08,,1432.17,2016-12-25T21:00:00,https://www.turkis.org.tr/aralik-2016-aclik-ve-yoksulluk-siniri-2/,ARALIK 2016 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,08"
+2017,1,3.28,,1479.18,2017-01-26T21:00:00,https://www.turkis.org.tr/ocak-2017-aclik-ve-yoksulluk-siniri-2/,OCAK 2017 AÇLIK VE YOKSULLUK SINIRI,"-İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim Ocak 2016 ayında şöyle gerçekleşmiştir: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 3,28 oranında artış göstermiştir"
+2017,2,1.57,,1502.38,2017-02-23T21:00:00,https://www.turkis.org.tr/subat-2017-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2017 AÇLIK VE YOKSULLUK SINIRI,"ÜRK-İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim Şubat 2017 ayında şöyle gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 1,57 oranında artış göstermiştir"
+2017,3,-1.44,,1480.76,2017-03-28T21:00:00,https://www.turkis.org.tr/mart-2017-aclik-ve-yoksulluk-siniri-2/,MART 2017 AÇLIK ve YOKSULLUK SINIRI,"TÜRK-İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim Mart 2017 ayında şöyle gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 1,44 oranında geriledi"
+2017,4,2.51,,1518.0,2017-04-24T21:00:00,https://www.turkis.org.tr/nisan-2017-aclik-ve-yoksulluk-siniri-2/,NİSAN 2017 AÇLIK ve YOKSULLUK SINIRI,"ÜRK-İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim Nisan 2017 ayında şöyle gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 2,51 oranında artış gösterdi"
+2017,5,0.7,,1528.67,2017-05-24T21:00:00,https://www.turkis.org.tr/mayis-2017-aclik-ve-yoksulluk-siniri-2/,MAYIS 2017  AÇLIK ve YOKSULLUK SINIRI,"ÜRK-İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim Mayıs 2017 ayında şöyle gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 0,70 oranında arttı"
+2017,6,-1.33,,1508.35,2017-06-27T21:00:00,https://www.turkis.org.tr/haziran-2017-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2017 AÇLIK ve YOKSULLUK SINIRI,"K-İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim Haziran 2017 ayında şöyle gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 1,33 oranında geriledi"
+2017,7,0.71,,1479.66,2017-07-24T21:00:00,https://www.turkis.org.tr/temmuz-2017-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2017 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,71"
+2017,8,0.47,,1504.74,2017-08-24T21:00:00,https://www.turkis.org.tr/agustos-2017-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2017 AÇLIK ve YOKSULLUK SINIRI,"in verileri temel alındığında “mutfak enflasyonu”ndaki değişim 2017 Ağustos ayında şu şekilde gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 0,47 oranında arttı"
+2017,9,1.19,,1522.58,2017-09-26T21:00:00,https://www.turkis.org.tr/eylul-2017-aclik-ve-yoksulluk-siniri-2/,EYLÜL 2017 AÇLIK ve YOKSULLUK SINIRI,"Ş’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim 2017 Eylül ayında şu şekilde gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 1,19 oranında arttı"
+2017,10,1.43,,1544.31,2017-10-26T21:00:00,https://www.turkis.org.tr/ekim-2017-aclik-ve-yoksulluk-siniri-2/,EKİM 2017 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,43"
+2017,11,1.5,,1567.45,2017-11-26T21:00:00,https://www.turkis.org.tr/kasim-2017-aclik-ve-yoksulluk-siniri-2/,KASIM 2017 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,50"
+2017,12,2.6,,1608.13,2017-12-25T21:00:00,https://www.turkis.org.tr/aralik-2017-aclik-ve-yoksulluk-siniri-2/,ARALIK 2017 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 2,60"
+2018,1,0.46,,1615.49,2018-01-24T21:00:00,https://www.turkis.org.tr/ocak-2018-aclik-ve-yoksulluk-siniri-2/,OCAK 2018 AÇLIK ve YOKSULLUK SINIRI,"İŞ’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim 2018 Ocak ayında şu şekilde gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 0,46 oranında arttı"
+2018,2,1.31,,1636.59,2018-02-25T21:00:00,https://www.turkis.org.tr/subat-2018-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2018 AÇLIK ve YOKSULLUK SINIRI,"Ş’in verileri temel alındığında “mutfak enflasyonu”ndaki değişim 2018 Şubat ayında şu şekilde gerçekleşti: Ankara’da yaşayan dört kişilik bir ailenin “gıda için” yapması gereken asgari harcama tutarı bir önceki aya göre yüzde 1,31 oranında arttı"
+2018,3,,,1662.7,2018-03-26T21:00:00,https://www.turkis.org.tr/mart-2018-aclik-ve-yoksulluk-siniri-2/,MART 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,4,,,1680.33,2018-04-26T21:00:00,https://www.turkis.org.tr/nisan-2018-aclik-ve-yoksulluk-siniri-2/,NİSAN 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,5,,,1686.12,2018-05-24T21:00:00,https://www.turkis.org.tr/mayis-2018-aclik-ve-yoksulluk-siniri-2/,MAYIS 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,6,,,1714.35,2018-06-25T21:00:00,https://www.turkis.org.tr/haziran-2018-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,7,,,1738.37,2018-07-25T21:00:00,https://www.turkis.org.tr/temmuz-2018-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,8,,,1812.47,2018-08-26T21:00:00,https://www.turkis.org.tr/agustos-2018-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,9,,,1893.21,2018-09-26T21:00:00,https://www.turkis.org.tr/eylul-2018-aclik-ve-yoksulluk-siniri-2/,EYLÜL 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,10,,,1919.34,2018-10-24T21:00:00,https://www.turkis.org.tr/ekim-2018-aclik-ve-yoksulluk-siniri-2/,EKİM 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,11,1.22,,1942.71,2018-11-26T21:00:00,https://www.turkis.org.tr/kasim-2018-aclik-ve-yoksulluk-siniri-2/,KASIM 2018 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU ARTIŞI AYLIK YÜZDE 1,22"
+2018,12,,,1941.16,2018-12-27T21:00:00,https://www.turkis.org.tr/aralik-2018-aclik-ve-yoksulluk-siniri/,ARALIK 2018 AÇLIK ve YOKSULLUK SINIRI,
+2018,12,,,1941.16,2018-12-27T21:00:00,https://www.turkis.org.tr/aralik-2018-aclik-ve-yoksulluk-siniri-2/,ARALIK 2018 AÇLIK ve YOKSULLUK SINIRI,
+2019,1,3.48,,2008.66,2019-01-27T21:00:00,https://www.turkis.org.tr/ocak-2019-aclik-ve-yoksulluk-siniri-2/,OCAK 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 3,48"
+2019,2,1.0,,2028.84,2019-02-25T21:00:00,https://www.turkis.org.tr/subat-2019-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,00"
+2019,3,0.73,,2014.1,2019-03-26T21:00:00,https://www.turkis.org.tr/mart-2019-aclik-ve-yoksulluk-siniri-2/,MART 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,73"
+2019,4,4.61,,2106.89,2019-04-25T21:00:00,https://www.turkis.org.tr/nisan-2019-aclik-ve-yoksulluk-siniri-2/,NİSAN 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 4,61"
+2019,5,0.81,,2123.93,2019-05-26T21:00:00,https://www.turkis.org.tr/mayis-2019-aclik-ve-yoksulluk-siniri-2/,MAYIS 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,81"
+2019,6,2.67,,2067.17,2019-06-25T21:00:00,https://www.turkis.org.tr/haziran-2019-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 2,67"
+2019,7,0.39,,2075.24,2019-07-25T21:00:00,https://www.turkis.org.tr/temmuz-2019-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,39"
+2019,8,,,2058.72,2019-08-25T21:00:00,https://www.turkis.org.tr/agustos-2019-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2019 AÇLIK ve YOKSULLUK SINIRI,
+2019,9,0.28,,2064.52,2019-09-25T21:00:00,https://www.turkis.org.tr/eylul-2019-aclik-ve-yoksulluk-siniri-2/,EYLÜL 2019 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,28"
+2019,10,,,2058.46,2019-10-27T21:00:00,https://www.turkis.org.tr/ekim-2019-aclik-ve-yoksulluk-siniri-2/,EKİM 2019 AÇLIK VE YOKSULLUK SINIRI,
+2019,11,,,2102.83,2019-11-25T21:00:00,https://www.turkis.org.tr/kasim-2019-aclik-ve-yoksulluk-siniri-2/,KASIM 2019 AÇLIK VE YOKSULLUK SINIRI,
+2019,12,,,2162.7,2019-12-26T21:00:00,https://www.turkis.org.tr/aralik-2019-aclik-ve-yoksulluk-siniri-2/,ARALIK 2019 AÇLIK VE YOKSULLUK SINIRI,
+2020,1,,,2219.45,2020-01-27T21:00:00,https://www.turkis.org.tr/ocak-2020-aclik-ve-yoksulluk-siniri-2/,OCAK 2020 AÇLIK VE YOKSULLUK SINIRI,
+2020,2,,,2257.38,2020-02-24T21:00:00,https://www.turkis.org.tr/subat-2020-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2020 AÇLIK VE YOKSULLUK SINIRI,
+2020,3,3.89,,2345.24,2020-03-26T21:00:00,https://www.turkis.org.tr/mart-2020-aclik-ve-yoksulluk-siniri-2/,MART 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDA ARTIŞ ORANI AYLIK YÜZDE 3,89"
+2020,4,1.23,,2374.0,2020-04-26T21:00:00,https://www.turkis.org.tr/nisan-2020-aclik-ve-yoksulluk-siniri-2/,NİSAN 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDA ARTIŞ ORANI AYLIK YÜZDE 1,23"
+2020,5,2.71,,2438.24,2020-05-26T21:00:00,https://www.turkis.org.tr/mayis-2020-aclik-ve-yoksulluk-siniri-2/,MAYIS 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDA ARTIŞ ORANI AYLIK YÜZDE 2,71"
+2020,6,,,2431.08,2020-06-25T21:00:00,https://www.turkis.org.tr/haziran-2020-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2020 AÇLIK VE YOKSULLUK SINIRI,
+2020,7,1.01,,2406.46,2020-07-26T21:00:00,https://www.turkis.org.tr/temmuz-2020-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,01"
+2020,8,0.94,,2383.76,2020-08-26T21:00:00,https://www.turkis.org.tr/agustos-2020-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,94"
+2020,9,2.68,,2447.72,2020-09-24T21:00:00,https://www.turkis.org.tr/eylul-2020-aclik-ve-yoksulluk-siniri-2/,EYLÜL 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 2,68"
+2020,10,1.41,,2482.28,2020-10-25T21:00:00,https://www.turkis.org.tr/ekim-2020-aclik-ve-yoksulluk-siniri-2/,EKİM 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU BİR AYLIK YÜZDE 1,41"
+2020,11,1.39,,2516.67,2020-11-25T21:00:00,https://www.turkis.org.tr/kasim-2020-aclik-ve-yoksulluk-siniri-2/,KASIM 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU BİR AYLIK YÜZDE 1,39"
+2020,12,2.91,,2589.94,2020-12-28T21:00:00,https://www.turkis.org.tr/aralik-2020-aclik-ve-yoksulluk-siniri-2/,ARALIK 2020 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU BİR AYLIK YÜZDE 2,91"
+2021,1,2.39,,2651.87,2021-01-27T21:00:00,https://www.turkis.org.tr/ocak-2021-aclik-ve-yoksulluk-siniri-2/,OCAK 2021 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDA ARTIŞ AYLIK YÜZDE 2,39"
+2021,2,2.53,,2718.89,2021-02-25T21:00:00,https://www.turkis.org.tr/subat-2021-aclik-ve-yoksulluk-siniri-2/,ŞUBAT 2021 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 2,53"
+2021,3,0.63,,2735.97,2021-03-25T21:00:00,https://www.turkis.org.tr/mart-2021-aclik-ve-yoksulluk-siniri-2/,MART 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,63"
+2021,4,1.14,,2767.15,2021-04-27T21:00:00,https://www.turkis.org.tr/nisan-2021-aclik-ve-yoksulluk-siniri-2/,NİSAN 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,14"
+2021,5,2.28,,2830.17,2021-05-26T21:00:00,https://www.turkis.org.tr/mayis-2021-aclik-ve-yoksulluk-siniri-2/,MAYIS 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 2,28"
+2021,6,1.22,,2864.82,2021-06-27T21:00:00,https://www.turkis.org.tr/haziran-2021-aclik-ve-yoksulluk-siniri-2/,HAZİRAN 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,22"
+2021,7,1.35,,2903.41,2021-07-27T21:00:00,https://www.turkis.org.tr/temmuz-2021-aclik-ve-yoksulluk-siniri-2/,TEMMUZ 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,35"
+2021,8,0.8,,2926.72,2021-08-26T21:00:00,https://www.turkis.org.tr/agustos-2021-aclik-ve-yoksulluk-siniri-2/,AĞUSTOS 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 0,80"
+2021,9,4.18,,,2021-09-26T21:00:00,https://www.turkis.org.tr/eylul-2021-aclik-ve-yoksulluk-siniri-3/,EYLÜL 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 4,18"
+2021,10,1.45,,3093.2,2021-10-26T21:00:00,https://www.turkis.org.tr/ekim-2021-aclik-ve-yoksulluk-siniri-2/,EKİM 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 1,45"
+2021,11,3.18,,3191.55,2021-11-26T19:36:00,https://www.turkis.org.tr/kasim-2021-aclik-ve-yoksulluk-siniri/,KASIM 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 3,18"
+2021,12,25.75,,4013.26,2021-12-27T07:31:25,https://www.turkis.org.tr/aralik-2021-aclik-ve-yoksulluk-siniri/,ARALIK 2021 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK YÜZDE 25,75"
+2022,1,3.71,,4249.95,2022-01-31T08:44:33,https://www.turkis.org.tr/ocak-2022-aclik-ve-yoksulluk-siniri/,OCAK 2022 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDAKİ ARTIŞ AYLIK %3,71"
+2022,2,7.12,,4552.56,2022-02-25T07:32:32,https://www.turkis.org.tr/subat-aclik-yoksulluk-siniri/,ŞUBAT AÇLIK YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDAKİ ARTIŞ AYLIK %7,12"
+2022,3,8.24,,4928.08,2022-03-28T07:41:04,https://www.turkis.org.tr/mart-aclik-yoksulluk-siniri/,MART AÇLIK YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDAKİ ARTIŞ AYLIK %8,24"
+2022,4,8.02,,5323.64,2022-04-27T10:44:12,https://www.turkis.org.tr/nisan-aclik-yoksulluk-siniri/,NİSAN AÇLIK YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDAKİ ARTIŞ AYLIK %8,02"
+2022,5,13.0,,6017.85,2022-05-27T07:44:51,https://www.turkis.org.tr/mayis-aclik-yoksulluk-siniri/,MAYIS AÇLIK YOKSULLUK SINIRI,MUTFAK ENFLASYONUNDAKİ ARTIŞ AYLIK %13
+2022,6,6.2,,6391.17,2022-06-28T08:17:27,https://www.turkis.org.tr/haziran-aclik-yoksulluk-siniri/,HAZİRAN AÇLIK YOKSULLUK SINIRI,"MUTFAK ENFLASYONUNDAKİ ARTIŞ AYLIK %6,2"
+2022,7,7.0,,6839.64,2022-07-30T08:45:19,https://www.turkis.org.tr/temmuz-aclik-yoksulluk-siniri/,TEMMUZ 2022 AÇLIK VE YOKSULLUK SINIRI,MUTFAK ENFLASYONU AYLIK %7
+2022,8,0.73,,6889.76,2022-08-29T11:05:17,https://www.turkis.org.tr/agustos-aclik-yoksulluk-siniri/,AĞUSTOS 2022 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %0,73"
+2022,9,5.15,,7245.18,2022-09-28T07:25:25,https://www.turkis.org.tr/eylul-2022-aclik-ve-yoksulluk-siniri/,EYLÜL 2022 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %5,15"
+2022,10,2.48,,7425.23,2022-10-27T08:06:18,https://www.turkis.org.tr/ekim-2022-aclik-ve-yoksulluk-siniri/,EKİM 2022 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,48"
+2022,11,4.87,,7786.85,2022-11-30T12:38:52,https://www.turkis.org.tr/kasim-2022-aclik-ve-yoksulluk-siniri/,KASIM 2022 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,87"
+2022,12,4.41,,8130.56,2022-12-30T07:28:39,https://www.turkis.org.tr/aralik-2022-aclik-ve-yoksulluk-siniri/,ARALIK 2022 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,41"
+2023,1,9.02,,8864.48,2023-01-30T07:56:25,https://www.turkis.org.tr/ocak-2023-aclik-ve-yoksulluk-siniri/,OCAK 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %9,02"
+2023,2,,,9425.15,2023-02-28T12:58:24,https://www.turkis.org.tr/subat-2023-aclik-ve-yoksulluk-siniri/,ŞUBAT 2023 AÇLIK VE YOKSULLUK SINIRI,
+2023,3,,,9591.13,2023-03-29T10:38:20,https://www.turkis.org.tr/mart-2023-aclik-ve-yoksulluk-siniri/,MART 2023 AÇLIK VE YOKSULLUK SINIRI,
+2023,4,,,10135.5,2023-04-29T06:40:09,https://www.turkis.org.tr/turk-is-nisan-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ NİSAN 2023 AÇLIK VE YOKSULLUK SINIRI,
+2023,5,2.23,,10362.01,2023-05-30T11:02:32,https://www.turkis.org.tr/turk-is-mayis-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MAYIS 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,23"
+2023,6,0.1,,10373.28,2023-06-27T09:00:00,https://www.turkis.org.tr/turk-is-haziran-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ HAZİRAN 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %0,10"
+2023,7,12.38,,11658.1,2023-08-01T12:40:18,https://www.turkis.org.tr/turk-is-temmuz-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ TEMMUZ 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %12,38"
+2023,8,4.63,,12198.04,2023-08-29T11:19:26,https://www.turkis.org.tr/turk-is-agustos-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ AĞUSTOS 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,63"
+2023,9,9.31,,13334.13,2023-09-29T07:58:28,https://www.turkis.org.tr/turk-is-eylul-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EYLÜL 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %9,31"
+2023,10,2.62,,,2023-10-30T14:06:54,https://www.turkis.org.tr/turk-is-ekim-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EKİM 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,62"
+2023,11,2.49,,,2023-11-29T06:10:47,https://www.turkis.org.tr/turk-is-kasim-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ KASIM 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,49"
+2023,12,2.89,,,2023-12-30T07:57:16,https://www.turkis.org.tr/turk-is-aralik-2023-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ ARALIK 2023 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,89"
+2024,1,4.27,,15048.89,2024-01-30T07:06:03,https://www.turkis.org.tr/turk-is-ocak-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ OCAK 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,27"
+2024,2,8.03,,16257.18,2024-02-29T07:56:54,https://www.turkis.org.tr/turk-is-subat-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ ŞUBAT 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %8,03"
+2024,3,,,16792.99,2024-03-31T13:43:29,https://www.turkis.org.tr/turk-is-mart-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MART 2024 AÇLIK VE YOKSULLUK SINIRI,
+2024,4,5.55,,17725.19,2024-04-30T11:00:15,https://www.turkis.org.tr/turk-is-nisan-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ NİSAN 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %5,55"
+2024,5,7.02,,18969.22,2024-05-30T08:04:24,https://www.turkis.org.tr/turk-is-mayis-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MAYIS 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %7,02"
+2024,6,0.05,,18978.77,2024-07-01T07:24:55,https://www.turkis.org.tr/turk-is-haziran-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ HAZİRAN 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %0,05"
+2024,7,1.35,,19234.43,2024-07-30T06:35:27,https://www.turkis.org.tr/turk-is-temmuz-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ TEMMUZ 2024 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,35"
+2024,8,0.19,,19271.15,2024-08-29T07:00:07,https://www.turkis.org.tr/turk-is-agustos-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ AĞUSTOS 2024 AÇLIK ve YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %0,19"
+2024,9,2.9,,19830.73,2024-09-30T12:08:48,https://www.turkis.org.tr/turk-is-eylul-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EYLÜL 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,90"
+2024,10,3.03,,20431.83,2024-10-31T07:14:43,https://www.turkis.org.tr/turk-is-ekim-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EKİM 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %3,03"
+2024,11,0.64,,20561.65,2024-11-29T09:22:28,https://www.turkis.org.tr/turk-is-kasim-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ KASIM 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %0,64"
+2024,12,2.54,46.09,21083.28,2024-12-30T12:25:09,https://www.turkis.org.tr/turk-is-aralik-2024-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ ARALIK 2024 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,54"
+2025,1,4.97,47.06,22131.06,2025-01-31T07:15:19,https://www.turkis.org.tr/turk-is-ocak-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ OCAK 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,97"
+2025,2,5.39,43.47,23323.86,2025-02-28T10:45:18,https://www.turkis.org.tr/turk-is-subat-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ ŞUBAT 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %5,39"
+2025,3,1.25,40.62,23615.12,2025-03-28T10:32:36,https://www.turkis.org.tr/turk-is-mart-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MART 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,25"
+2025,4,1.78,35.6,24035.59,2025-04-30T07:26:25,https://www.turkis.org.tr/turk-is-nisan-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ NİSAN 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,78"
+2025,5,4.4,32.28,25092.26,2025-05-30T11:50:00,https://www.turkis.org.tr/turk-is-mayis-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MAYIS 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,40"
+2025,6,4.08,37.6,26115.18,2025-06-30T10:25:56,https://www.turkis.org.tr/turk-is-haziran-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ HAZİRAN 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,08"
+2025,7,1.14,37.32,26413.17,2025-07-30T08:53:32,https://www.turkis.org.tr/turk-is-temmuz-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ TEMMUZ 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,14"
+2025,8,2.64,,27111.17,2025-08-29T10:54:19,https://www.turkis.org.tr/turk-is-agustos-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ AĞUSTOS 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %2,64"
+2025,9,3.17,41.05,27970.5,2025-09-30T07:45:23,https://www.turkis.org.tr/turk-is-eylul-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EYLÜL 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %3,17"
+2025,10,1.58,39.06,28411.95,2025-10-31T08:01:22,https://www.turkis.org.tr/turk-is-ekim-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EKİM 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,58"
+2025,11,4.98,45.07,29827.78,2025-11-28T09:10:29,https://www.turkis.org.tr/turk-is-kasim-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ KASIM 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %4,98"
+2025,12,1.06,42.97,30143.75,2025-12-30T12:30:50,https://www.turkis.org.tr/turk-is-aralik-2025-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ ARALIK 2025 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,06"
+2026,1,3.58,41.08,31223.88,2026-01-30T08:23:34,https://www.turkis.org.tr/turk-is-ocak-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ OCAK 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %3,58"
+2026,2,3.65,38.76,32365.44,2026-02-27T06:23:54,https://www.turkis.org.tr/turk-is-subat-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ ŞUBAT 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %3,65"
+2026,3,1.32,38.86,32792.74,2026-03-31T10:46:00,https://www.turkis.org.tr/turk-is-mart-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MART 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,32"
+2026,4,5.47,43.9,34586.86,2026-04-30T08:14:45,https://www.turkis.org.tr/turk-is-nisan-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ NİSAN 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %5,47"
+2026,5,1.7,40.18,35174.85,2026-06-01T08:06:25,https://www.turkis.org.tr/turk-is-mayis-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ MAYIS 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,70"
+2026,6,1.66,36.93,35758.88,2026-06-30T10:03:40,https://www.turkis.org.tr/turk-is-haziran-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ HAZİRAN 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,66"
+2026,7,3.3,39.85,36939.87,2026-07-30T07:01:00,https://www.turkis.org.tr/turk-is-temmuz-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ TEMMUZ 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %3,30"
+2026,8,1.21,37.9,37388.3,2026-08-31T07:00:48,https://www.turkis.org.tr/turk-is-agustos-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ AĞUSTOS 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,21"
+2026,9,1.1,35.14,37800.92,2026-09-30T06:59:04,https://www.turkis.org.tr/turk-is-eylul-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EYLÜL 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %1,10"
+2026,10,0.59,33.83,38024.03,2026-10-30T06:58:22,https://www.turkis.org.tr/turk-is-ekim-2026-aclik-ve-yoksulluk-siniri/,TÜRK-İŞ EKİM 2026 AÇLIK VE YOKSULLUK SINIRI,"MUTFAK ENFLASYONU AYLIK %0,59"

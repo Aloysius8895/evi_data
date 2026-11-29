@@ -1,0 +1,30 @@
+1) Fact and dates
+The Golden Globes' own nominee database (goldenglobes.com film and nomination pages, read 2026-11-28) shows that every Cannes Palme d'Or winner judged since the 81st Globes (the first ceremony voted by the expanded body of about 300 voters from 76 countries) was nominated for a Best Motion Picture award: Anatomy of a Fall (Palme 2023) for Best Motion Picture - Drama at the 81st (2024); Anora (Palme 2024) for Musical or Comedy at the 82nd (2025); It Was Just an Accident (Palme 2025) for Drama at the 83rd (2026). Counting the Cannes Grand Prix as well, 5 of the 6 top-prize winners from 2023-2025 got a Best Motion Picture nomination, and 4 of the 5 dramas among them got a Drama nomination (The Zone of Interest, Grand Prix 2023, and Sentimental Value, Grand Prix 2025, both Drama; All We Imagine as Light, Grand Prix 2024, got Non-English Language and Director only). "Fjord" won the 2026 Palme d'Or and is a drama. Neon released it in North America on 2026-10-09, inside the 84th qualifying year (Jan 1 - Dec 31, 2026). Its dialogue mixes English with other languages; whichever way the Globes' Eligibility Committee rules on the language split, the 84th rules allow a Drama entry.
+
+2) Sources
+- goldenglobes.com film pages (read 2026-11-28): https://goldenglobes.com/film/anatomy-of-a-fall/ , /film/anora/ , /film/it-was-just-an-accident/ , /film/the-zone-of-interest/ , /film/sentimental-value/ , /film/all-we-imagine-as-light/ , /film/triangle-of-sadness/ , /film/hero-a/ , /film/compartment-no-6/ , /film/close/
+- goldenglobes.com nomination sitemaps (https://goldenglobes.com/nomination-sitemap.xml to nomination-sitemap9.xml, 8,838 nomination URLs) and film sitemaps (2,745 film URLs), read 2026-11-28.
+- 84th Golden Globes Eligibility and Consideration Rules, revised 2026-08-03: https://goldenglobes.com/wp-content/uploads/2026/08/FINAL_84th-ANNUAL-GOLDEN-GLOBES-ELIGIBILITY-AND-CONSIDERATION-RULES_8_3_2026.pdf . Section on Non-English Language, item iv: films that qualify for Non-English Language "may also be submitted in other motion picture categories (including Best Motion Picture - Drama, Musical or Comedy, and Animated)". Voting section: voters pick "up to (i) six nominees" per motion picture category.
+- Voting body for the 81st: TheWrap, 2023-10-02, "expanded to 300 voters for its 81st annual celebration ... across 76 countries": https://www.thewrap.com/golden-globes-2023-voting-body-81st-ceremony/
+- Release date: TheWrap, 2026-06-24, "will be released in theaters on Oct. 9, Neon announced Wednesday": https://thewrap.com/creative-content/movies/fjord-release-date-neon-cannes-palme-dor
+- Language: Awards Radar, 2026-07-01, reports the film is eligible for the Oscars' international feature award and has a significant amount of English: https://awardsradar.com/2026/07/01/fjord-will-be-eligible-for-best-international-feature-consideration-at-the-oscars/
+- Full table with one source URL per row: attached CSV.
+
+3) Direction against the resolution criteria
+The market resolves Yes if "Fjord" appears among the Best Motion Picture - Drama nominees published on goldenglobes.com on 2026-12-07. Under the current voting body, non-English Cannes top-prize dramas have been nominated in that category at a high rate, and the rules let Fjord compete in Drama even if it is also entered in Non-English Language. The base rate points toward Yes.
+
+The change in voting body matters. At the 79th (2022) and 80th (2023) Globes, when non-English films were already eligible for Best Picture, none of the 10 Non-English Language nominees also received a Best Motion Picture nomination. Titane (Palme 2021) received no nominations, and the 2021 and 2022 Grand Prix winners received Non-English Language nominations only. At the 81st to 83rd, 8 of 18 Non-English Language nominees also received a Best Motion Picture nomination.
+
+4) Working
+Non-English Language nominees that also got a Best Motion Picture (Drama or Musical/Comedy) nomination, from the goldenglobes.com nominee lists:
+- 79th (2022): 0 of 5 (Compartment No. 6, Drive My Car, The Hand of God, A Hero, Parallel Mothers; none in the Drama or Musical/Comedy lists)
+- 80th (2023): 0 of 5 (All Quiet on the Western Front, Argentina 1985, Close, Decision to Leave, RRR)
+- 81st (2024): 3 of 6 (Anatomy of a Fall, The Zone of Interest, Past Lives, all Drama)
+- 82nd (2025): 1 of 6 (Emilia Perez, Musical or Comedy)
+- 83rd (2026): 4 of 6 (It Was Just an Accident, Sentimental Value, The Secret Agent in Drama; No Other Choice in Musical or Comedy)
+79th-80th: 0/10. 81st-83rd: 8/18 = 44%.
+
+Cannes Palme d'Or and Grand Prix dramas, 81st-83rd: Drama nominations 4 of 5 (Anatomy of a Fall, The Zone of Interest, It Was Just an Accident, Sentimental Value; not All We Imagine as Light). Rate 4/5 = 80%; with a uniform prior (Laplace), (4+1)/(5+2) = 71%.
+Palme d'Or winners, 81st-83rd: Best Motion Picture nominations 3 of 3 (2 Drama, 1 Musical or Comedy).
+
+Limitations: the samples are small (3 to 5 films), and the 2026 Drama field and the Globes' language ruling on Fjord are not public. The 79th-80th rows are listed to show the break in rates, not as part of the 71% figure.

@@ -1,0 +1,1 @@
+https://data.rcc-acis.org/GridData?params=%7B%22state%22%3A%22OK%22%2C%22sdate%22%3A%222026-11-18%22%2C%22edate%22%3A%222026-12-01%22%2C%22grid%22%3A%2221%22%2C%22elems%22%3A%5B%7B%22name%22%3A%22pcpn%22%2C%22interval%22%3A%22dly%22%2C%22duration%22%3A%22dly%22%2C%22area_reduce%22%3A%22state_mean%22%7D%5D%7D

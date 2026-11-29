@@ -1,0 +1,26 @@
+{
+ "address": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
+ "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38°F or higher per the NWS Climatological Report (Daily) for NYC?",
+ "delphiUrl": "https://delphi.fyi/market/fdb05654-b531-4012-942d-b2111f443d7c",
+ "category": "weather_energy_crops",
+ "marketTier": "A",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.473518,
+  "no": 0.526482
+ },
+ "closesAt": "2026-12-11T09:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS Climatological Report (Daily) CLI report for Central Park, NY covering December 10, 2026 — issued strictly after 2026-11-27T16:37:44Z and at or before 2026-12-11T17:00:00Z — records a minimum temperature of 38°F or higher for that date.\n- \"No\": Wins if the same report records a minimum temperature below 38°F for December 10, 2026.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) as listed in the NWS Daily Climate Report (product code CLI, station NYC / Central Park NY) for December 10, 2026. The final overnight edition (issued around 1:30 AM EST on December 11, 2026, covering the full 24-hour period) is used rather than any preliminary edition.",
+ "dataSources": [
+  "https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=NYC",
+  "https://www.weather.gov/okx/centralparkhistorical"
+ ],
+ "settled": null,
+ "categoryLabel": "Weather, energy and crops"
+}

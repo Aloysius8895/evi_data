@@ -1,0 +1,14 @@
+Link item (original record, SAGyP monthly report 2026-11-19, PDF with text layer, opens without JavaScript or login):
+https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261100_Noviembre/261119_%20Informe%20Mensual%20al%2019_11_2026.pdf
+
+File item: argentina_wheat_area_inputs.csv (same folder)
+
+Other source URLs (inside the CSV, not separate items):
+https://apps.fas.usda.gov/PSDOnline/Circulars/2026/11/production.pdf  (USDA FAS WAP 11-26)
+https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt  (WASDE-677)
+https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/250000_2025/251100_Noviembre/251120_Informe%20mensual%20al%2020_11_2025.pdf  (SAGyP 2025-11-20)
+https://apps.fas.usda.gov/PSDOnline/Circulars/2025/12/production.pdf  (USDA FAS WAP 12-25)
+https://esmis.nal.usda.gov/sites/default/release-files/795676/wasde1225.txt  (WASDE-666)
+
+Local copy of the SAGyP PDF, if a file is preferred over the link:
+research/20261209_wasde-wheat-au-ar/sources/sagyp_mensual_2026-11-19.pdf

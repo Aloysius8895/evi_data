@@ -1,0 +1,55 @@
+item,value,source
+norris_points_after_qatar,282,formula1.com standings 264 + Qatar race points
+russell_points_after_qatar,266,formula1.com standings 264 + Qatar race points
+norris_countback_P1_P5,3 3 2 3 4,formula1.com 2026 race results
+russell_countback_P1_P5,3 4 1 3 1,formula1.com 2026 race results
+russell_AD_1_norris_needs_at_worst,5,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_2_norris_needs_at_worst,8,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_3_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_4_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_5_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_6_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_7_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_8_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_9_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_10_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_11_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_12_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_13_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_14_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_15_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_16_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_17_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_18_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_19_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_20_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_21_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_22_norris_needs_at_worst,NC,"computed, FIA Section A A2.1.4.c + A2.2"
+russell_AD_NC_norris_needs_at_worst,22,"computed, FIA Section A A2.1.4.c + A2.2"
+p_yes_joint_all22,0.864,computed resample of formula1.com 2026 GP results
+p_yes_joint_last8,0.875,computed resample of formula1.com 2026 GP results
+p_yes_independent_all22,0.907,computed resample of formula1.com 2026 GP results
+
+round_order,grand_prix,norris_grid,norris_finish,norris_pts,russell_grid,russell_finish,russell_pts,source
+1,australia,6,5,10,1,1,25,https://www.formula1.com/en/results/2026/races/1279/australia/race-result
+2,china,6,NC,0,2,2,18,https://www.formula1.com/en/results/2026/races/1280/china/race-result
+3,japan,5,5,10,2,4,12,https://www.formula1.com/en/results/2026/races/1281/japan/race-result
+4,miami,4,2,18,5,4,12,https://www.formula1.com/en/results/2026/races/1284/miami/race-result
+5,canada,3,NC,0,1,NC,0,https://www.formula1.com/en/results/2026/races/1285/canada/race-result
+6,monaco,8,NC,0,6,12,0,https://www.formula1.com/en/results/2026/races/1286/monaco/race-result
+7,barcelona-catalunya,4,3,15,1,2,18,https://www.formula1.com/en/results/2026/races/1287/barcelona-catalunya/race-result
+8,austria,6,7,6,1,1,25,https://www.formula1.com/en/results/2026/races/1288/austria/race-result
+9,great-britain,6,4,12,4,2,18,https://www.formula1.com/en/results/2026/races/1289/great-britain/race-result
+10,belgium,13,7,6,3,NC,0,https://www.formula1.com/en/results/2026/races/1290/belgium/race-result
+11,hungary,1,1,25,6,7,6,https://www.formula1.com/en/results/2026/races/1291/hungary/race-result
+12,netherlands,1,1,25,2,3,15,https://www.formula1.com/en/results/2026/races/1292/netherlands/race-result
+13,italy,8,4,12,2,2,18,https://www.formula1.com/en/results/2026/races/1293/italy/race-result
+14,spain,1,3,15,6,5,10,https://www.formula1.com/en/results/2026/races/1294/spain/race-result
+15,azerbaijan,5,NC,0,1,1,25,https://www.formula1.com/en/results/2026/races/1295/azerbaijan/race-result
+16,bahrain,5,9,2,7,20,0,https://www.formula1.com/en/results/2026/races/1308/bahrain/race-result
+17,singapore,5,4,12,19,9,2,https://www.formula1.com/en/results/2026/races/1296/singapore/race-result
+18,united-states,8,5,10,6,8,4,https://www.formula1.com/en/results/2026/races/1297/united-states/race-result
+19,mexico,6,5,10,2,6,8,https://www.formula1.com/en/results/2026/races/1298/mexico/race-result
+20,brazil,1,1,25,7,4,12,https://www.formula1.com/en/results/2026/races/1299/brazil/race-result
+21,las-vegas,3,2,18,2,9,2,https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result
+22,qatar,3,2,18,1,9,2,https://www.formula1.com/en/results/2026/races/1301/qatar/race-result

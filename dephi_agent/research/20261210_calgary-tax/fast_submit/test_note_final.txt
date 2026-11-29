@@ -1,0 +1,14 @@
+1) Fact and date
+On 2025-12-03 17:34 Calgary time (2025-12-04 00:34 UTC) Calgary City Council approved the 2026 Budget. The City of Calgary release "Council approves 2026 Budget focused on affordability and priorities", published 2025-12-04 00:34 UTC, gives the approved 2026 tax revenue increase for existing properties as 1.6 per cent. The figure proposed when deliberations began was 3.6 per cent.
+
+2) Source
+City of Calgary newsroom, "Council approves 2026 Budget focused on affordability and priorities" (2025-12-04 00:34 UTC): https://newsroom.calgary.ca/council-approves-2026-budget-focused-on-affordability-and-priorities/
+Quoted text: "As a result, the tax revenue increase for existing properties was reduced from the proposed 3.6 per cent to 1.6 per cent for 2026."
+
+3) Relevance to the resolution criteria
+The market resolves Yes if Council approves a 2026 municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after 2025-11-24T00:00:00.000Z and at or before 2025-12-31T23:59:59.000Z; it resolves No if the approved increase is greater than 10.0%. The quoted figure is the existing-properties revenue figure named in the criteria; the release separately gives 1.6 per cent for the typical residential property, which is not the criteria figure. The approval at 2025-12-04 00:34 UTC is inside that window.
+
+4) Calculation
+Approved increase from existing properties: 1.6%. Threshold: 10.0%.
+1.6 <= 10.0, which meets the Yes condition.
+Change from the proposal: 1.6 - 3.6 = -2.0 percentage points.

@@ -1,0 +1,11 @@
+Türk-İş's November 2026 hunger-line survey (posted {POST_UTC} UTC, read {READ_UTC} UTC) puts the monthly change in the minimum food spend of a four-person family in Ankara at {TK}%. Added to ITO's November Istanbul CPI ({ITO}% m/m), a fit on 2024-01..2026-10 gives a TurkStat November m/m of {J1}%; 30.00% annual needs at least 1.045%.
+
+Source: Türk-İş, "TÜRK-İŞ KASIM 2026 AÇLIK VE YOKSULLUK SINIRI", {POST_URL}. Quoted line: "{TK_SENTENCE_TR}" ("{TK_SENTENCE_EN}"). Earlier months: same site, category "Açlık & Yoksulluk". TurkStat m/m: CBRT Consumer Prices page (a listed source). ITO 2023=100 m/m: ististatistik.ito.org.tr.
+
+Relevance: Yes wins if TurkStat's November 2026 annual CPI is 30.00% or higher. With October at 29.77% and November 2025 m/m at 0.87%, November m/m must be at least 1.045% (1.2977 x (1+m) / 1.0087 >= 1.29995). The Türk-İş reading moves the ITO-only estimate by {SHIFT} pt, toward {DIRECTION}.
+
+Working (rows in the attached CSV, 33 months; March 2024 has no stated monthly rate and is left out):
+- TurkStat m/m = -0.230 + 0.815 x ITO + 0.150 x Türk-İş (residual SD 0.44). ITO alone: 0.041 + 0.870 x ITO (SD 0.52).
+- With ITO {ITO} and Türk-İş {TK}: {J1}% (ITO alone {I1}%). Share of the 33 past residuals that would lift it to 1.045% or more: {PJ1}.
+- Same two-variable fit on 2026-01..2026-10 only (n=10): {J2}%, share {PJ2}.
+- Limits: in rolling out-of-sample tests from 2025-01 (n=22) the Türk-İş term did not lower the error with the 2023=100 ITO index (RMSE 0.455 vs 0.444). November 2025: Türk-İş 4.98%, TurkStat 0.87%.

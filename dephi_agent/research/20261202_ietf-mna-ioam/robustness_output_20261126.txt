@@ -1,0 +1,102 @@
+R1 headline rates with Wilson 95% intervals
+  current IESG, all drafts: DISCUSS by D+20h 107/127 = 0.843 (95% CI 0.77-0.90)
+  current IESG, all drafts: none by D-6d8h38m -> DISCUSS by D+20h 60/80 = 0.750 (95% CI 0.65-0.83)
+  current IESG, all drafts: none by D-12h -> DISCUSS by D+20h 5/25 = 0.200 (95% CI 0.09-0.39)
+  current IESG, Proposed Standard: DISCUSS by D+20h 80/96 = 0.833 (95% CI 0.75-0.89)
+  current IESG, Proposed Standard: none by D-6d8h38m -> DISCUSS by D+20h 42/58 = 0.724 (95% CI 0.60-0.82)
+  current IESG, Proposed Standard: none by D-12h -> DISCUSS by D+20h 0/16 = 0.000 (95% CI 0.00-0.19)
+
+R2 conditional on this draft's state at D-6d8h38m
+  all drafts, no DISCUSS yet and Vyncke already non-DISCUSS: 11/15 = 0.733 (95% CI 0.48-0.89)
+  all drafts, no DISCUSS yet and >=2 No Objection already: 21/33 = 0.636 (95% CI 0.47-0.78)
+  all drafts, both conditions: 7/11 = 0.636 (95% CI 0.35-0.85)
+  Proposed Standard, no DISCUSS yet and Vyncke already non-DISCUSS: 9/13 = 0.692 (95% CI 0.42-0.87)
+  Proposed Standard, no DISCUSS yet and >=2 No Objection already: 19/30 = 0.633 (95% CI 0.46-0.78)
+  Proposed Standard, both conditions: 5/9 = 0.556 (95% CI 0.27-0.81)
+
+R3 at least one of the 11 pending ADs records a DISCUSS by D+20h (responsible AD not among them)
+  all drafts: 31/35 = 0.886 (95% CI 0.74-0.95)
+  all drafts, none of them by D-6d8h38m: 17/21 = 0.810 (95% CI 0.60-0.92)
+  all drafts, none of them by D-12h: 3/7 = 0.429 (95% CI 0.16-0.75)
+  Proposed Standard: 21/24 = 0.875 (95% CI 0.69-0.96)
+  Proposed Standard, none of them by D-6d8h38m: 11/14 = 0.786 (95% CI 0.52-0.92)
+  Proposed Standard, none of them by D-12h: 0/3 = 0.000 (95% CI 0.00-0.56)
+  responsible AD Jim Guichard, Gunter Van de Velde or Eric Vyncke: 30/33 = 0.909 (95% CI 0.76-0.97)
+
+R4 No Objection first, DISCUSS later by the same AD on the same ballot (current IESG, all drafts)
+  (ballot, AD) pairs that started with No Objection: 1110; later DISCUSS: 2 (0.002)
+  Vyncke: started No Objection on 51 ballots, later DISCUSS on 0
+  Van de Velde: started No Objection on 75 ballots, later DISCUSS on 0
+
+R5 cohort start sensitivity (Proposed Standard)
+  telechats 2026-06-01..2026-11-05: DISCUSS by D+20h 61/75 = 0.813 (95% CI 0.71-0.89); none by D-6d8h38m -> 27/41 = 0.659 (95% CI 0.51-0.78)
+  telechats 2026-08-01..2026-11-05: DISCUSS by D+20h 37/43 = 0.860 (95% CI 0.73-0.93); none by D-6d8h38m -> 17/23 = 0.739 (95% CI 0.54-0.87)
+
+R6 ballots whose first DISCUSS came after D-12h (current IESG)
+  2026-10-22 draft-ietf-savnet-inter-domain-problem-statement (inf) first DISCUSS 2026-10-21 17:32 UTC by Ketan Talaulikar
+  2026-09-03 draft-ietf-bmwg-sr-bench-meth (inf) first DISCUSS 2026-09-02 15:49 UTC by Éric Vyncke
+  2026-07-02 draft-ietf-tls-mldsa (inf) first DISCUSS 2026-07-02 05:10 UTC by Tommy Jensen
+  2026-06-04 draft-hardaker-dns-wgs-at-ietf (inf) first DISCUSS 2026-06-04 13:46 UTC by Roman Danyliw
+  2026-04-02 draft-ietf-cats-framework (inf) first DISCUSS 2026-04-02 10:18 UTC by Ketan Talaulikar
+
+R7 ballots on which neither Vyncke nor Van de Velde recorded a DISCUSS by D+20h: does anyone else?
+  all drafts: >=1 of the 11 pending ADs DISCUSS 45/66 = 0.682 (95% CI 0.56-0.78)
+  all drafts, and no DISCUSS by D-6d8h38m: 33/54 = 0.611 (95% CI 0.48-0.73)
+  all drafts, responsible AD not among the 11: 12/16 = 0.750 (95% CI 0.51-0.90)
+  Proposed Standard: >=1 of the 11 pending ADs DISCUSS 30/46 = 0.652 (95% CI 0.51-0.77)
+  Proposed Standard, and no DISCUSS by D-6d8h38m: 22/38 = 0.579 (95% CI 0.42-0.72)
+  Proposed Standard, responsible AD not among the 11: 8/11 = 0.727 (95% CI 0.43-0.90)
+
+R8 by number of non-responsible ADs with a recorded non-DISCUSS position at D-6d8h38m (ballots with no DISCUSS by then)
+  all drafts, 0 early positions: 17/19 = 0.895 (95% CI 0.69-0.97)
+  all drafts, 1 early positions: 18/22 = 0.818 (95% CI 0.61-0.93)
+  all drafts, 2 early positions: 14/20 = 0.700 (95% CI 0.48-0.85)
+  all drafts, 3+ early positions: 11/19 = 0.579 (95% CI 0.36-0.77)
+  all drafts, 2 or more early positions: 25/39 = 0.641 (95% CI 0.48-0.77)
+  Proposed Standard, 0 early positions: 9/9 = 1.000 (95% CI 0.70-1.00)
+  Proposed Standard, 1 early positions: 12/15 = 0.800 (95% CI 0.55-0.93)
+  Proposed Standard, 2 early positions: 11/17 = 0.647 (95% CI 0.41-0.83)
+  Proposed Standard, 3+ early positions: 10/17 = 0.588 (95% CI 0.36-0.78)
+  Proposed Standard, 2 or more early positions: 21/34 = 0.618 (95% CI 0.45-0.76)
+
+R9 ballots matching both R2 conditions (Vyncke non-DISCUSS and >=2 No Objection at D-6d8h38m)
+  2026-10-08 draft-ietf-hpke-hpke (ps): DISCUSS by D+20h: ['Ketan Talaulikar', 'Mike Bishop', 'Mohamed Boucadair', 'Roman Danyliw']
+  2026-09-17 draft-ietf-lamps-cms-composite-kem (ps): DISCUSS by D+20h: none
+  2026-09-03 draft-ietf-quic-reliable-stream-reset (ps): DISCUSS by D+20h: none
+  2026-08-20 draft-ietf-httpbis-no-vary-search (ps): DISCUSS by D+20h: none
+  2026-08-20 draft-ietf-ipsecme-ikev2-pqc-auth (ps): DISCUSS by D+20h: ['Mahesh Jethanandani']
+  2026-08-06 draft-ietf-stir-certificates-shortlived (ps): DISCUSS by D+20h: ['Andy Newton', 'Charles Eckel', 'Mahesh Jethanandani']
+  2026-06-04 draft-ietf-regext-ext-registry-epp (bcp): DISCUSS by D+20h: ['Deb Cooley', 'Ketan Talaulikar', 'Mahesh Jethanandani', 'Roman Danyliw']
+  2026-06-04 draft-ietf-6man-snac-router-ra-flag (ps): DISCUSS by D+20h: none
+  2026-04-16 draft-ietf-httpapi-privacy (bcp): DISCUSS by D+20h: ['Mahesh Jethanandani']
+  2026-04-02 draft-ietf-intarea-proxy-config (ps): DISCUSS by D+20h: ['Charles Eckel', 'Christopher Inacio', 'Mahesh Jethanandani', 'Mohamed Boucadair', 'Tommy Jensen']
+  2026-04-02 draft-ietf-lamps-pq-composite-sigs (ps): DISCUSS by D+20h: ['Mohamed Boucadair']
+
+R10 Routing-area drafts, current IESG (n=35): per pending AD DISCUSS rate (AD not responsible)
+  Andy Newton            1/31
+  Charles Eckel          0/14
+  Christopher Inacio     6/34
+  Deb Cooley             1/32
+  Gorry Fairhurst        3/25
+  Jen Linkova            0/0
+  Ketan Talaulikar       16/25
+  Mahesh Jethanandani    17/26
+  Mike Bishop            5/25
+  Mohamed Boucadair      20/33
+  Roman Danyliw          10/34
+  Routing drafts with no DISCUSS from Vyncke or Van de Velde: >=1 of the 11 pending ADs DISCUSS 6/9 = 0.667 (95% CI 0.35-0.88)
+  same, and no DISCUSS by D-6d8h38m: 4/7 = 0.571 (95% CI 0.25-0.84)
+    2026-05-21 draft-ietf-bess-bgp-sdwan-usage (inf): ['Ketan Talaulikar', 'Mohamed Boucadair']
+    2026-06-04 draft-ietf-idr-nhc (ps): none
+    2026-06-18 draft-ietf-rtgwg-vrrp-rfc8347bis (ps): none
+    2026-06-18 draft-ietf-pim-pfm-forwarding-enhancements (exp): ['Ketan Talaulikar', 'Mahesh Jethanandani', 'Mohamed Boucadair', 'Roman Danyliw']
+    2026-07-02 draft-ietf-lsr-ospf-flex-algo-yang (ps): ['Ketan Talaulikar', 'Mahesh Jethanandani', 'Mohamed Boucadair']
+    2026-07-02 draft-ietf-lsr-isis-flex-algo-yang (ps): ['Ketan Talaulikar', 'Mohamed Boucadair']
+    2026-08-20 draft-ietf-lsr-dynamic-flooding-algorithm (exp): none
+    2026-10-22 draft-ietf-lsr-l2-bundle-member-remote-id (ps): ['Christopher Inacio', 'Mohamed Boucadair']
+    2026-10-22 draft-ietf-savnet-inter-domain-problem-statement (inf): ['Ketan Talaulikar']
+
+R11 'as scheduled at D-6d8h38m' cohort (deferred drafts kept under the original date)
+  all drafts with docmeta: items 135, moved off the date before D 12:00 UTC: 6; no DISCUSS by D-6d8h38m -> DISCUSS by D+20h 61/84 = 0.726 (95% CI 0.62-0.81)
+  Proposed Standard: items 99, moved off the date before D 12:00 UTC: 2; no DISCUSS by D-6d8h38m -> DISCUSS by D+20h 43/60 = 0.717 (95% CI 0.59-0.81)
+  (1 items without docmeta are counted only in the first line's totals)

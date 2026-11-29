@@ -1,0 +1,20 @@
+1) Fact
+The National Assembly's plenary-schedule open API (service nekcaiymatialqlxr), read {READ_UTC} UTC, lists a new plenary sitting {NEW_TITLE_KO} on {NEW_DATE} at {NEW_TIME} KST with "{BUDGET_LINE_KO}" as item {ITEM_NO} of {N_ITEMS} on its order of business. The sitting was not in the list at {PREV_READ_UTC} UTC. {NEW_DATE} {NEW_TIME} KST is {HOURS_AFTER} after 23:59 KST on 2 December. {DEC2_SENTENCE}
+
+2) Source
+- National Assembly Secretariat, open API "본회의 일정": https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&UNIT_CD=100022&MEETTING_DATE={NEW_DATE} (the server returns HTTP 400 to curl's default User-Agent and the JSON to a browser User-Agent; the response read at {READ_UTC} UTC is copied unchanged in the attached file, Part A). Row: MEETTING_DATE "{NEW_DATE}", MEETTING_TIME "{NEW_TIME}", TITLE "{NEW_TITLE_KO}", CONTS "... {BUDGET_LINE_KO} ...". The full schedule responses read at {PREV_READ_UTC} UTC (without this sitting) and at {CHANGE_READ_UTC} UTC (with it) are copied unchanged in Part C.
+- Past sittings: official plenary minutes (국회본회의 회의록), record.assembly.go.kr, read 2026-11-26 and 2026-11-27. Ids, front-page start times and time stamps are in the attached file, Part B.
+
+3) Relevance and direction
+No wins if no plenary vote approving the 2027 budget occurs at or before 2026-12-02T14:59Z (23:59 KST on 2 Dec). The clock time of the vote decides, not the date of the sitting. The record places the budget on the order of business of a sitting that starts {HOURS_AFTER} after that limit. This points to No.
+
+4) Working
+Precedents from the minutes (front-page start time; budget item number; outcome). The front-page time is the last time announced for the sitting.
+2015: sitting 337-13 (id 40074), 2 Dec 20:00, budget item 16, adjourned 23:59 without calling it; sitting 337-14 (id 40075), 3 Dec 00:00, budget item 3, called 00:18, voted before the 01:00 stamp.
+2016: sitting 346-15 (id 41876), 2 Dec 22:00, budget item 19, adjourned 23:33 without calling it; sitting 346-16 (id 41877), 3 Dec 03:20, budget item 1, called 03:26, voted before the 04:09 stamp.
+2017: sitting 354-15 (id 42691), 2 Dec 21:00, budget item 10, called 21:33 for the government's explanation, suspended 21:48, not resumed; sitting 354-16 (id 42692), 5 Dec 11:00, budget item 3 "(계속)", called 22:26, adjourned 23:56 during the debate; sitting 354-17 (id 42693), 6 Dec 00:02, budget item 1 "(계속)", voted before the 00:44 stamp.
+2018: no sitting on 2 Dec (a Sunday); sitting 364-14 (id 43536), 3 Dec 17:00, budget item 1, government's explanation only, adjourned 17:17; voted at sitting 364-16 (id 43538) on 8 Dec before the 04:36 stamp.
+2021: sitting 391-12 (id 46397), 2 Dec 20:00, budget item 84, suspended 22:01, not resumed; sitting 391-13 (id 46398), 3 Dec 09:00, budget item 1, called 09:01, voted before the 09:45 stamp.
+In each of these five years a sitting dated after 2 December had the budget on its order of business, and the vote came after 2 December (3 Dec 2015, 3 Dec 2016, 6 Dec 2017, 8 Dec 2018, 3 Dec 2021).
+23:59 KST on 2 Dec -> {NEW_DATE} {NEW_TIME} KST = {HOURS_AFTER}.
+Limit: the API time and agenda of a future sitting can still change.

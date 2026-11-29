@@ -1,0 +1,13 @@
+The House of Representatives' own records show 31 Diet-session extension votes from 1989 to July 2026, each held 0 to 2 days before the then-scheduled closing date. In the 7 cases since 2000 where the scheduled close fell on a Saturday or Sunday, the vote was held on the preceding Friday every time, at plenary sittings opened between 13:02 and 17:02 JST. The 222nd session is scheduled to close on Saturday 2026-12-12; the preceding Friday, 2026-12-11, lies inside this market's window, which ends 2026-12-11 14:59 UTC (23:59 JST).
+
+Sources:
+- House of Representatives, session list (会期一覧), "延長" column for sessions 114-221 and the 222nd session "会期：12月12日までの69日間", read 2026-11-28 00:26 UTC: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm
+- National Diet Library Diet Record API, House of Representatives plenary minutes containing "会期延長の件", read 2026-11-28 00:28 UTC. Each vote's minutes URL is in the attached CSV (column source), e.g. 2024-12-20: the motion to extend the 216th session, scheduled to close Saturday 2024-12-21, passed at a sitting opened 17:02 JST.
+
+Relevance: Yes requires a House of Representatives plenary vote extending the 222nd session beyond 12 December, held after 2026-11-27 16:54 UTC and no later than 2026-12-11 14:59 UTC. Where the session is extended, this record bears on the timing condition: on every post-2000 precedent with a weekend close, the vote fell on the Friday, here 12-11, inside the window. It points to Yes, conditional on an extension being decided.
+
+Calculation (attached CSV, one row per vote, with motion text and minutes link):
+1. Scheduled close at the time of each vote = convocation date + initial term - 1 (or the previous extended close). Sum of extension days per session matches the 延長 column for all 29 extended sessions; the resulting final closes match the 会期終了日 column.
+2. Lead days (scheduled close minus vote date), 1989-2026, n=31: 0 days 18, 1 day 8, 2 days 5, 3+ days 0.
+3. Weekend closes, n=10: vote on the Friday 8, Thursday 1, the weekend day itself 1 (114th session, 1989-05-28 Sunday, sitting opened 00:10 JST after a Saturday-night run). Since 2000: 7 of 7 on the Friday (2005-06-17, 2007-06-22, 2007-11-09, 2007-12-14, 2008-06-13, 2008-11-28, 2024-12-20).
+4. Limits: 4 of 31 votes were at sittings opened at or after 20:00 JST or after midnight (1989-05-28 00:10, 1991-12-10 22:42, 1993-12-15 23:03, 2016-12-14 22:02). The House sat on a Saturday on 2022-12-10 (last day of the 210th session, which was not extended), so a 12-12 sitting has a precedent.

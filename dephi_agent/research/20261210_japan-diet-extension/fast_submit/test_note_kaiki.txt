@@ -1,0 +1,7 @@
+The House of Representatives plenary passed a resolution extending the 216th Diet session by 3 days, to 24 December 2024. The House's official record (session list (国会会期一覧), extension column) reads: "第216回（臨時会） 令和6年11月28日 令和6年12月24日 27日 24日 延長3日" (translation: session 216, convened 2024-11-28, closing date 令和6年12月24日, total 27 days, original 24 days, extension 3 days).
+
+Source: House of Representatives, session list (国会会期一覧), extension column (国会会期一覧), https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm. The page does not give the vote time. Read 2026-11-28 22:24 UTC; HTTP Last-Modified Fri, 27 Nov 2026 05:19:03 GMT.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the 216th session beyond 21 December 2024, voted after 2024-11-28 00:00 UTC and at or before 2024-12-20 14:59 UTC. The page showed the extension when read at 2026-11-28 22:24 UTC, before the window end, and (test) window opened at convocation. The new closing date, 24 December 2024, is after 21 December 2024. It points to Yes.
+
+Calculation: scheduled close 2024-12-21 (convened 2024-11-28, 24 days, shugiin.go.jp session list). Extension: 22 December 2024 + 3 days - 1 = 24 December 2024, 3 days after the scheduled close.

@@ -1,0 +1,12 @@
+wrote C:\maven\Trading\Evidence Mining\dephi_agent\submissions\20261126_canada-unemployment\canada_lfs_unrounded_rate_1976_2026.csv 610 rows
+1976-2019 gap>=0.075: 40/137 = 0.29
+1976-2019 0.025<gap<0.075: 83/262 = 0.32
+1976-2019 gap<=0.025: 61/128 = 0.48
+1976-2019 all: 184/527 = 0.35
+2022-2026 gap>=0.075: 8/23 = 0.35
+2022-2026 0.025<gap<0.075: 12/21 = 0.57
+2022-2026 gap<=0.025: 5/11 = 0.45
+2022-2026 all: 25/55 = 0.45
+first-release 2022-04..2026-10 changes >= 0.081: 21/55
+first-release 2022-04..2026-10, prev-month gap >= 0.075: published rate up >= 0.1 in 4/13; all months 21/55
+releases where previous month equals its first release: 58/63; differs in: ['2022-01', '2023-01', '2024-01', '2025-01', '2026-01'] (release dates ['2022-02-04', '2023-02-10', '2024-02-09', '2025-02-07', '2026-02-06'])

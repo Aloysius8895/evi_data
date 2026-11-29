@@ -1,0 +1,28 @@
+1) Fact
+In the final legal polling week before Spain's 29 November 2026 general election, all 10 pollsters that published a Vox seat projection both on 14-16 November and again on 22-23 November 2026 lowered it. The changes ranged from -2 to -10 seats (median -6.5, mean -6.3, using the midpoint of each published seat range). 23 November 2026 was the last day polls could be published in Spain (LOREG art. 69.7 bans publishing polls during the five days before the vote). The median of the last projection of each of 22 polling firms published 14-23 November is 61.0 seats; 15 of the 22 are at 60 or more. The last fieldwork in this set ended on 23 November, six days before the vote.
+
+2) Source
+Poll rows: Wikipedia, "Opinion polling for the 2026 Spanish general election", revision 1387903135 (saved 2026-11-25 23:12 UTC), read 2026-11-26: https://en.wikipedia.org/w/index.php?oldid=1387903135
+Each row cites the pollster's own publication. All 22 URLs are in the attached CSV, for example Sigma Dos/El Mundo (23 Nov), 40dB/El País (23 Nov), Sondaxe/La Voz de Galicia (23 Nov), Electomanía tracking of 23 Nov and SW Demoscopia's PDF barometer of 23 Nov.
+Past results (official count, Junta Electoral Central resolutions in the BOE, read 2026-11-26):
+- 28 Apr 2019: BOE-A-2019-8070, published 30 May 2019, "Total estatal" row: Vox 2,688,092 votes, 24 seats. https://www.boe.es/boe/dias/2019/05/30/pdfs/BOE-A-2019-8070.pdf
+- 10 Nov 2019: BOE-A-2019-17344, published 2 Dec 2019: Vox 3,656,979 votes, 52 seats. https://www.boe.es/boe/dias/2019/12/02/pdfs/BOE-A-2019-17344.pdf
+- 23 Jul 2023: BOE-A-2023-18907, published 1 Sep 2023: Vox 3,057,000 votes, 33 seats. https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf
+Past poll rows: Wikipedia polling pages for April 2019 (oldid=1386310074), November 2019 (oldid=1385331535) and 2023 (oldid=1387431081).
+
+3) Relevance
+The market resolves Yes if the Interior Ministry's provisional count credits Vox with 60 or more of the 350 Congress seats. The median final legal projection is 61.0, one seat above the threshold, and every pollster that can be tracked across the final week was still moving Vox down when publication stopped. This points toward No (<60 seats).
+
+4) Working
+Inputs, 2026 (first release published 14-16 Nov -> last release published 22-23 Nov; seats, with change in range midpoint):
+Data10/Okdiario 71 -> 62 (-9); Sigma Dos/El Mundo 62/67 -> 58/63 (-4); EM-Analytics/Electomanía 62 -> 55 (-7); SW Demoscopia 55/62 -> 45/52 (-10); SocioMétrica/El Español 67 -> 61 (-6); Sondaxe/La Voz de Galicia 65 -> 55 (-10); Target Point/El Debate 64/68 -> 59/63 (-5); 40dB/Prisa 61/67 -> 51/61 (-8); NC Report/La Razón 66/68 -> 64/66 (-2); IMOP/El Confidencial 66 -> 64 (-2).
+Result: 10 of 10 falling; median change -6.5 seats; mean -6.3 seats. Vox vote share fell in 9 of the 10 (NC Report unchanged at 19.0%).
+Final legal projections, 2026: last release per firm published 14-23 Nov (party-commissioned polls and third-party re-estimates of the CIS excluded). n = 22, median 61.0, mean 61.2, range 48.5 (SW Demoscopia) to 80 (Hamalgama Métrica).
+
+The same two measures at the three previous general elections. The windows are the same: first release published 9-7 days before the last legal day vs. last release published on the last legal day or the day before it.
+- November 2019: 8 of 8 firms rising (mean +6.3). Median final legal projection 42.8; official result 52 (+9.2, same direction as the trend).
+- July 2023: 12 of 12 firms falling (mean -4.5). Median 34.0; official result 33 (-1.0, same direction as the trend).
+- April 2019: 6 of 7 firms rising (two of them by only 0.5 seat), 1 falling (mean +2.9). Median 28.5; official result 24 (-4.5, opposite direction).
+In 2 of the 3 previous elections, the official Vox seat total differed from the median final legal projection in the same direction as the final-week trend. 2023 is the only previous case in which every tracked pollster was falling, and its official result came in below the median final legal projection.
+
+All rows, windows and results are in the attached CSV (vox_final_week_poll_trend.csv).

@@ -1,0 +1,13 @@
+TEMPLATE - fill after formula1.com posts the Qatar GP race result (race 2026-11-29 16:00-18:00 UTC).
+Steps: (1) curl https://www.formula1.com/en/results/2026/races/1301/qatar/race-result and .../results/2026/drivers ;
+(2) python -I research/20261205_f1-norris-russell/after_session.py <NOR pos|NC> <RUS pos|NC> ; check totals equal the standings page;
+(3) check FIA Qatar docs for post-race penalties/DSQ to car 1 or 63 ; (4) fill below, delete this header, attach season_h2h.csv + after_qatar_<n>_<r>.csv.
+Direction = whichever way the numbers point. Submit within minutes of the result posting.
+------------------------------------------------------------------
+formula1.com's 2026 Qatar Grand Prix race result (Lusail, 29 Nov 2026, read <HH:MM> UTC) classifies Lando Norris P<n> (<pn> pts) and George Russell P<r> (<pr> pts). The formula1.com 2026 drivers' standings read at <HH:MM> UTC now show Norris <TN> and Russell <TR>, a gap of <G> points with only the Abu Dhabi Grand Prix (6 Dec, standard format, no Sprint) left.
+
+Source: https://www.formula1.com/en/results/2026/races/1301/qatar/race-result and https://www.formula1.com/en/results/2026/drivers (the market's named source). Points scale and tie rule: FIA 2026 F1 Regulations Section A, Art. A2.2 (25-18-15-12-10-8-6-4-2-1) and Art. A2.1.4.c (equal points -> most race wins, then most second places, and so on).
+
+Resolution: the Yes outcome needs Norris strictly ahead of Russell in the final formula1.com standings; equal points go to whoever wins the countback. After Qatar the race countback reads Norris <wN> wins / <sN> second places, Russell <wR> wins / <sR> second places, so a points tie <goes to X / is decided by the Abu Dhabi positions>. This points to <Yes/No>.
+
+Working (computed from the formula1.com race results, rows in the attached CSVs): <TN> - <TR> = <G>. With 25 points available, Norris finishes ahead if <condition, e.g. "Russell finishes P4 and Norris P6 or better"; full table in after_qatar CSV>. Resampling the 22 2026 Grand Prix results of the two drivers as Abu Dhabi outcomes gives Norris ahead in <x>/22 joint cases (<y>/8 over the last eight rounds).

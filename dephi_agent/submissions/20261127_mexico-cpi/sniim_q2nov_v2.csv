@@ -1,0 +1,428 @@
+section,year,item,value,unit,n_series,source
+
+2026_product,2026,Jitomate (SNIIM Tomate Saladette),-2.85,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.008816 pp per 1% = INEGI 701/26 Cuadro 2 0.199/28.95 x (1+28.95/100)/(1+0.54/100) | incidence -0.0251 pp",50,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=839&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Tomate verde (SNIIM Tomate Verde),10.08,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.002291 pp per 1% = INEGI 701/26 Cuadro 2 0.065/39.31 x (1+39.31/100)/(1+0.54/100) | incidence 0.0231 pp",39,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=842&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Chile serrano (SNIIM Chile Serrano),14.41,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.001084 pp per 1% = INEGI 701/26 Cuadro 2 0.016/17.2 x (1+17.2/100)/(1+0.54/100) | incidence 0.0156 pp",37,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=246&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Chile poblano (SNIIM Chile Poblano),0.64,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.000515 pp per 1% = INEGI 701/26 Cuadro 2 0.011/26.97 x (1+26.97/100)/(1+0.54/100) | incidence 0.0003 pp",36,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=242&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Cebolla (SNIIM Cebolla Bola),-3.29,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.003037 pp per 1% = INEGI 701/26 Cuadro 2 -0.062/-16.88 x (1+-16.88/100)/(1+0.54/100) | incidence -0.0100 pp",25,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=183&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Calabacita (SNIIM Calabacita Italiana),2.21,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.001188 pp per 1% = INEGI 701/26 Cuadro 2 -0.016/-11.81 x (1+-11.81/100)/(1+0.54/100) | incidence 0.0026 pp",33,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=170&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Papa y otros tuberculos (SNIIM Papa Alpha),7.69,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.003256 pp per 1% = INEGI 684/26 Cuadro 2 -0.022/-6.29 x (1+-6.29/100)/(1+0.65/100) | incidence 0.0250 pp",40,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=740&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Limon (SNIIM Limon s/semilla),13.40,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.000953 pp per 1% = INEGI 684/26 Cuadro 2 -0.019/-16.53 x (1+-16.53/100)/(1+0.65/100) | incidence 0.0128 pp",21,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=426&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Naranja (SNIIM Naranja Valencia mediana),-9.04,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.001220 pp per 1% = INEGI 684/26 Cuadro 2 -0.012/-8.9 x (1+-8.9/100)/(1+0.65/100) | incidence -0.0110 pp",23,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=551&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Platanos (SNIIM Platano Tabasco),-3.38,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.001958 pp per 1% = INEGI 684/26 Cuadro 2 -0.01/-4.83 x (1+-4.83/100)/(1+0.65/100) | incidence -0.0066 pp",21,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=732&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_product,2026,Aguacate (SNIIM Aguacate Hass),1.21,"% Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, state-weighted markets | weight 0.001153 pp per 1% = INEGI 684/26 Cuadro 2 -0.009/-7.2 x (1+-7.2/100)/(1+0.65/100) | incidence 0.0014 pp",39,https://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01/11/2026&fechaFinal=25/11/2026&ProductoId=133&OrigenId=-1&Origen=Todos&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=5000
+
+2026_summary,2026,"composite (11 generics, state-weighted markets)",0.028,pp,,computed
+
+threshold,2026,Yes needs 2nd-half Nov INPC change >=,-0.070,%,,"142.645 x 1.03795 = 148.058; 2 x 148.058 - 148.110 = 148.007 (INEGI 718/25, 701/26)"
+
+ols,2018-2025,headline_q2nov = a + b x composite,a=-0.016 b=1.111 r=0.94 resid_se=0.086,,8,computed
+
+2026_fit,2026,fitted 2nd-half Nov INPC change,0.015,%,,computed
+
+2026_fit,2026,implied Nov 2026 monthly INPC / annual rate,148.121 / 3.84%,,,(148.110 + 2nd half)/2 vs 142.645
+
+variant,2026,market weights equal per series (round-1 spec),composite=0.080 fit=0.094 annual=3.88%,a=-0.008 b=1.273 r=0.96 se=0.069,,history composites 2018:0.270 2019:0.052 2020:-0.074 2021:0.329 2022:-0.055 2023:-0.028 2024:-0.137 2025:0.273
+
+variant,2026,Mexico City Central de Abasto only,composite=-0.125 fit=-0.108 annual=3.78%,a=-0.018 b=0.724 r=0.94 se=0.087,,history composites 2018:0.441 2019:0.230 2020:-0.067 2021:0.614 2022:-0.025 2023:-0.008 2024:-0.342 2025:0.376
+
+variant,2026,bulletin weights not moved to Q2 start,composite=0.026 fit=0.032 annual=3.85%,a=-0.002 b=1.316 r=0.93 se=0.096,,history composites 2018:0.238 2019:0.138 2020:-0.080 2021:0.272 2022:-0.067 2023:-0.015 2024:-0.159 2025:0.249
+
+variant,2026,history also Nov 16-25 only,composite=0.028 fit=0.030 annual=3.85%,a=-0.004 b=1.218 r=0.92 se=0.101,,history composites 2018:0.227 2019:0.108 2020:-0.033 2021:0.302 2022:-0.055 2023:-0.036 2024:-0.184 2025:0.306
+
+2026_daily,2026-11-03,Jitomate (SNIIM Tomate Saladette),27.87,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Jitomate (SNIIM Tomate Saladette),29.43,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Jitomate (SNIIM Tomate Saladette),30.39,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Jitomate (SNIIM Tomate Saladette),29.98,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Jitomate (SNIIM Tomate Saladette),30.50,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Jitomate (SNIIM Tomate Saladette),30.62,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Jitomate (SNIIM Tomate Saladette),32.10,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Jitomate (SNIIM Tomate Saladette),32.19,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Jitomate (SNIIM Tomate Saladette),31.97,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Jitomate (SNIIM Tomate Saladette),31.33,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Jitomate (SNIIM Tomate Saladette),30.11,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Jitomate (SNIIM Tomate Saladette),30.24,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Jitomate (SNIIM Tomate Saladette),30.05,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Jitomate (SNIIM Tomate Saladette),29.78,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Jitomate (SNIIM Tomate Saladette),30.33,MXN/kg geometric mean of all series that day,48,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Jitomate (SNIIM Tomate Saladette),31.28,MXN/kg geometric mean of all series that day,46,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Tomate verde (SNIIM Tomate Verde),23.33,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Tomate verde (SNIIM Tomate Verde),24.25,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Tomate verde (SNIIM Tomate Verde),25.51,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Tomate verde (SNIIM Tomate Verde),26.15,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Tomate verde (SNIIM Tomate Verde),26.93,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Tomate verde (SNIIM Tomate Verde),27.88,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Tomate verde (SNIIM Tomate Verde),29.14,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Tomate verde (SNIIM Tomate Verde),29.31,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Tomate verde (SNIIM Tomate Verde),29.29,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Tomate verde (SNIIM Tomate Verde),29.74,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Tomate verde (SNIIM Tomate Verde),30.29,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Tomate verde (SNIIM Tomate Verde),30.49,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Tomate verde (SNIIM Tomate Verde),30.29,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Tomate verde (SNIIM Tomate Verde),30.33,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Tomate verde (SNIIM Tomate Verde),30.39,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Tomate verde (SNIIM Tomate Verde),30.47,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Chile serrano (SNIIM Chile Serrano),27.33,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Chile serrano (SNIIM Chile Serrano),29.54,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Chile serrano (SNIIM Chile Serrano),30.41,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Chile serrano (SNIIM Chile Serrano),30.90,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Chile serrano (SNIIM Chile Serrano),32.91,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Chile serrano (SNIIM Chile Serrano),33.36,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Chile serrano (SNIIM Chile Serrano),33.89,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Chile serrano (SNIIM Chile Serrano),34.35,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Chile serrano (SNIIM Chile Serrano),34.65,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Chile serrano (SNIIM Chile Serrano),35.38,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Chile serrano (SNIIM Chile Serrano),35.97,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Chile serrano (SNIIM Chile Serrano),36.50,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Chile serrano (SNIIM Chile Serrano),36.61,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Chile serrano (SNIIM Chile Serrano),37.16,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Chile serrano (SNIIM Chile Serrano),37.75,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Chile serrano (SNIIM Chile Serrano),37.28,MXN/kg geometric mean of all series that day,34,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Chile poblano (SNIIM Chile Poblano),38.36,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Chile poblano (SNIIM Chile Poblano),39.85,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Chile poblano (SNIIM Chile Poblano),41.30,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Chile poblano (SNIIM Chile Poblano),42.04,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Chile poblano (SNIIM Chile Poblano),42.31,MXN/kg geometric mean of all series that day,36,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Chile poblano (SNIIM Chile Poblano),41.69,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Chile poblano (SNIIM Chile Poblano),43.20,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Chile poblano (SNIIM Chile Poblano),43.08,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Chile poblano (SNIIM Chile Poblano),43.14,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Chile poblano (SNIIM Chile Poblano),42.86,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Chile poblano (SNIIM Chile Poblano),42.73,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Chile poblano (SNIIM Chile Poblano),43.14,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Chile poblano (SNIIM Chile Poblano),42.19,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Chile poblano (SNIIM Chile Poblano),42.21,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Chile poblano (SNIIM Chile Poblano),42.41,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Chile poblano (SNIIM Chile Poblano),42.92,MXN/kg geometric mean of all series that day,35,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Cebolla (SNIIM Cebolla Bola),27.07,MXN/kg geometric mean of all series that day,25,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Cebolla (SNIIM Cebolla Bola),27.11,MXN/kg geometric mean of all series that day,24,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Cebolla (SNIIM Cebolla Bola),26.82,MXN/kg geometric mean of all series that day,24,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Cebolla (SNIIM Cebolla Bola),26.75,MXN/kg geometric mean of all series that day,25,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Cebolla (SNIIM Cebolla Bola),26.57,MXN/kg geometric mean of all series that day,25,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Cebolla (SNIIM Cebolla Bola),26.12,MXN/kg geometric mean of all series that day,25,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Cebolla (SNIIM Cebolla Bola),26.12,MXN/kg geometric mean of all series that day,24,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Cebolla (SNIIM Cebolla Bola),25.38,MXN/kg geometric mean of all series that day,24,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Cebolla (SNIIM Cebolla Bola),26.13,MXN/kg geometric mean of all series that day,25,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Cebolla (SNIIM Cebolla Bola),25.64,MXN/kg geometric mean of all series that day,24,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Cebolla (SNIIM Cebolla Bola),25.18,MXN/kg geometric mean of all series that day,23,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Cebolla (SNIIM Cebolla Bola),25.11,MXN/kg geometric mean of all series that day,23,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Cebolla (SNIIM Cebolla Bola),25.50,MXN/kg geometric mean of all series that day,24,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Cebolla (SNIIM Cebolla Bola),25.25,MXN/kg geometric mean of all series that day,23,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Cebolla (SNIIM Cebolla Bola),25.31,MXN/kg geometric mean of all series that day,23,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Cebolla (SNIIM Cebolla Bola),24.72,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Calabacita (SNIIM Calabacita Italiana),17.30,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Calabacita (SNIIM Calabacita Italiana),16.12,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Calabacita (SNIIM Calabacita Italiana),15.15,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Calabacita (SNIIM Calabacita Italiana),15.02,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Calabacita (SNIIM Calabacita Italiana),14.73,MXN/kg geometric mean of all series that day,31,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Calabacita (SNIIM Calabacita Italiana),15.76,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Calabacita (SNIIM Calabacita Italiana),15.44,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Calabacita (SNIIM Calabacita Italiana),15.27,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Calabacita (SNIIM Calabacita Italiana),15.69,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Calabacita (SNIIM Calabacita Italiana),15.65,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Calabacita (SNIIM Calabacita Italiana),15.20,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Calabacita (SNIIM Calabacita Italiana),15.29,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Calabacita (SNIIM Calabacita Italiana),16.08,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Calabacita (SNIIM Calabacita Italiana),15.92,MXN/kg geometric mean of all series that day,31,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Calabacita (SNIIM Calabacita Italiana),15.81,MXN/kg geometric mean of all series that day,32,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Calabacita (SNIIM Calabacita Italiana),15.41,MXN/kg geometric mean of all series that day,30,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Papa y otros tuberculos (SNIIM Papa Alpha),24.84,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Papa y otros tuberculos (SNIIM Papa Alpha),24.99,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Papa y otros tuberculos (SNIIM Papa Alpha),24.99,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Papa y otros tuberculos (SNIIM Papa Alpha),24.76,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Papa y otros tuberculos (SNIIM Papa Alpha),24.43,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Papa y otros tuberculos (SNIIM Papa Alpha),24.48,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Papa y otros tuberculos (SNIIM Papa Alpha),24.96,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Papa y otros tuberculos (SNIIM Papa Alpha),25.20,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Papa y otros tuberculos (SNIIM Papa Alpha),25.30,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Papa y otros tuberculos (SNIIM Papa Alpha),25.61,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Papa y otros tuberculos (SNIIM Papa Alpha),25.78,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Papa y otros tuberculos (SNIIM Papa Alpha),25.89,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Papa y otros tuberculos (SNIIM Papa Alpha),25.68,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Papa y otros tuberculos (SNIIM Papa Alpha),26.06,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Papa y otros tuberculos (SNIIM Papa Alpha),26.42,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Papa y otros tuberculos (SNIIM Papa Alpha),27.30,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Limon (SNIIM Limon s/semilla),11.34,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Limon (SNIIM Limon s/semilla),11.22,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Limon (SNIIM Limon s/semilla),11.41,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Limon (SNIIM Limon s/semilla),11.24,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Limon (SNIIM Limon s/semilla),12.05,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Limon (SNIIM Limon s/semilla),12.12,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Limon (SNIIM Limon s/semilla),12.20,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Limon (SNIIM Limon s/semilla),12.17,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Limon (SNIIM Limon s/semilla),12.27,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Limon (SNIIM Limon s/semilla),12.59,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Limon (SNIIM Limon s/semilla),13.33,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Limon (SNIIM Limon s/semilla),13.37,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Limon (SNIIM Limon s/semilla),13.34,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Limon (SNIIM Limon s/semilla),13.90,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Limon (SNIIM Limon s/semilla),13.41,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Limon (SNIIM Limon s/semilla),13.68,MXN/kg geometric mean of all series that day,19,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Naranja (SNIIM Naranja Valencia mediana),16.98,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Naranja (SNIIM Naranja Valencia mediana),16.62,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Naranja (SNIIM Naranja Valencia mediana),16.59,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Naranja (SNIIM Naranja Valencia mediana),16.75,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Naranja (SNIIM Naranja Valencia mediana),16.37,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Naranja (SNIIM Naranja Valencia mediana),16.38,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Naranja (SNIIM Naranja Valencia mediana),16.16,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Naranja (SNIIM Naranja Valencia mediana),15.96,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Naranja (SNIIM Naranja Valencia mediana),16.16,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Naranja (SNIIM Naranja Valencia mediana),16.36,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Naranja (SNIIM Naranja Valencia mediana),15.83,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Naranja (SNIIM Naranja Valencia mediana),15.51,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Naranja (SNIIM Naranja Valencia mediana),15.52,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Naranja (SNIIM Naranja Valencia mediana),15.67,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Naranja (SNIIM Naranja Valencia mediana),15.63,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Naranja (SNIIM Naranja Valencia mediana),15.36,MXN/kg geometric mean of all series that day,20,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Platanos (SNIIM Platano Tabasco),14.10,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Platanos (SNIIM Platano Tabasco),13.85,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Platanos (SNIIM Platano Tabasco),14.35,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Platanos (SNIIM Platano Tabasco),14.31,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Platanos (SNIIM Platano Tabasco),14.39,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Platanos (SNIIM Platano Tabasco),14.60,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Platanos (SNIIM Platano Tabasco),14.46,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Platanos (SNIIM Platano Tabasco),14.21,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Platanos (SNIIM Platano Tabasco),14.18,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Platanos (SNIIM Platano Tabasco),14.33,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Platanos (SNIIM Platano Tabasco),14.35,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Platanos (SNIIM Platano Tabasco),14.41,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Platanos (SNIIM Platano Tabasco),14.38,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Platanos (SNIIM Platano Tabasco),14.48,MXN/kg geometric mean of all series that day,22,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Platanos (SNIIM Platano Tabasco),14.53,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Platanos (SNIIM Platano Tabasco),14.56,MXN/kg geometric mean of all series that day,21,"SNIIM, all markets"
+
+2026_daily,2026-11-03,Aguacate (SNIIM Aguacate Hass),41.77,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-04,Aguacate (SNIIM Aguacate Hass),41.49,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-05,Aguacate (SNIIM Aguacate Hass),41.49,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-06,Aguacate (SNIIM Aguacate Hass),41.74,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-09,Aguacate (SNIIM Aguacate Hass),41.30,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-10,Aguacate (SNIIM Aguacate Hass),41.68,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-11,Aguacate (SNIIM Aguacate Hass),41.81,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-12,Aguacate (SNIIM Aguacate Hass),41.86,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-13,Aguacate (SNIIM Aguacate Hass),41.75,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-17,Aguacate (SNIIM Aguacate Hass),42.20,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-18,Aguacate (SNIIM Aguacate Hass),42.27,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-19,Aguacate (SNIIM Aguacate Hass),41.96,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+2026_daily,2026-11-20,Aguacate (SNIIM Aguacate Hass),41.85,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-23,Aguacate (SNIIM Aguacate Hass),41.98,MXN/kg geometric mean of all series that day,38,"SNIIM, all markets"
+
+2026_daily,2026-11-24,Aguacate (SNIIM Aguacate Hass),42.62,MXN/kg geometric mean of all series that day,39,"SNIIM, all markets"
+
+2026_daily,2026-11-25,Aguacate (SNIIM Aguacate Hass),42.89,MXN/kg geometric mean of all series that day,37,"SNIIM, all markets"
+
+history,2018,composite (state-weighted),0.298,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2018,INEGI INPC 2nd half Nov vs 1st half,0.33,%,,INEGI monthly INPC bulletin for November 2018
+
+history,2019,composite (state-weighted),0.127,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2019,INEGI INPC 2nd half Nov vs 1st half,0.09,%,,INEGI monthly INPC bulletin for November 2019
+
+history,2020,composite (state-weighted),-0.065,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2020,INEGI INPC 2nd half Nov vs 1st half,-0.1,%,,INEGI monthly INPC bulletin for November 2020
+
+history,2021,composite (state-weighted),0.353,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2021,INEGI INPC 2nd half Nov vs 1st half,0.51,%,,INEGI monthly INPC bulletin for November 2021
+
+history,2022,composite (state-weighted),-0.057,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2022,INEGI INPC 2nd half Nov vs 1st half,-0.11,%,,INEGI monthly INPC bulletin for November 2022
+
+history,2023,composite (state-weighted),-0.019,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2023,INEGI INPC 2nd half Nov vs 1st half,-0.1,%,,INEGI monthly INPC bulletin for November 2023
+
+history,2024,composite (state-weighted),-0.181,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2024,INEGI INPC 2nd half Nov vs 1st half,-0.12,%,,INEGI monthly INPC bulletin for November 2024
+
+history,2025,composite (state-weighted),0.323,pp,,SNIIM Nov 16-30 vs 1-15
+
+history,2025,INEGI INPC 2nd half Nov vs 1st half,0.24,%,,INEGI monthly INPC bulletin for November 2025
+
+weights_source,,market weights,,,,INEGI ponderadores_inpc_2024_entidad.xlsx (Alimentos y bebidas no alcoholicas by state)
+

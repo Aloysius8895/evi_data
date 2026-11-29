@@ -1,0 +1,26 @@
+{
+ "address": "0x1d93301a27f43e038363fba7b37cf24ba026450a",
+ "question": "Will Central Park's minimum temperature on Dec 4, 2026 be 46°F or higher per the NWS Daily Climatological Report for NYC?",
+ "delphiUrl": "https://delphi.fyi/market/3ebcba96-8a6e-49c2-b0bf-dff1035cc417",
+ "category": "weather_energy_crops",
+ "marketTier": "A",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.41538,
+  "no": 0.58462
+ },
+ "closesAt": "2026-12-05T09:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-03T05:00:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes, 46°F or higher\": Wins if the NWS Daily Climatological Report (CLI) for Central Park, NY covering December 4, 2026 — issued strictly after 2026-11-27T16:07:35.400Z and at or before 2026-12-05T17:00:00Z — reports a minimum temperature of 46°F or higher for that date.\n- \"No, below 46°F\": Wins if the NWS Daily Climatological Report (CLI) for Central Park, NY covering December 4, 2026 — issued strictly after 2026-11-27T16:07:35.400Z and at or before 2026-12-05T17:00:00Z — reports a minimum temperature below 46°F for that date.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) for December 4, 2026 as recorded in the final (approximately 1:30 AM EST) CLI issuance covering that full calendar day, not the preliminary afternoon issuance.",
+ "dataSources": [
+  "https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=NYC",
+  "https://www.weather.gov/okx/centralparkhistorical"
+ ],
+ "settled": null,
+ "categoryLabel": "Weather, energy and crops"
+}

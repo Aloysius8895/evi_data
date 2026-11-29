@@ -1,0 +1,16 @@
+1) Fact
+{PUBLISHER_EN} published on {PUB_DATE} at {PUB_TIME} KST the text of an agreement signed by the floor leaders of the Democratic Party ({DP_LEADER}) and the People Power Party ({PPP_LEADER}). It states: "{CLAUSE_KO}" ("{CLAUSE_EN}"). The plenary sitting it names, {VOTE_DATE} at {VOTE_TIME} KST, starts {MARGIN} before 23:59 KST on 2 December. The agreement was announced {LEAD} before that limit. The 2025 agreement was announced on the morning of 2 December 2025, and the minutes show that budget called at 23:29 that night.
+
+2) Source
+- Agreement text: {AGREEMENT_URL} ({PUBLISHER_KO}, published {PUB_DATE} {PUB_TIME} KST, read {READ_UTC} UTC). The page text is copied in the attached file, Part A.
+- 2025 agreement: Herald Economy, https://www.heraldk.com/article/2025120118314449726 : "2일 오전 국회에서 만나 내년도 예산안 처리 합의문을 발표했다" ("met at the Assembly on the morning of the 2nd and announced the agreement on handling next year's budget"); "국회 본회의는 이날 오후 4시에 열릴 예정이다" ("the plenary is to open at 4 p.m. today").
+- 2025 floor times: plenary minutes of 2 Dec 2025, https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=55912 : called for 20:30, opened 20:39, budget (item 96) called 23:29, next stamp 23:52.
+
+3) Relevance and direction
+Yes needs the plenary vote on the 2027 budget at or before 2026-12-02T14:59Z (23:59 KST on 2 Dec). The signed text sets the vote at a sitting that starts {MARGIN} before that limit. This points to Yes.
+
+4) Working
+{PUB_DATE} {PUB_TIME} KST to 2 Dec 23:59 KST = {LEAD}.
+2025: agreement announced on the morning of 2 Dec, between 12 and 24 hours before 23:59. Sitting planned for 16:00, opened 20:39 = 4 h 39 min later. Budget called 23:29 = 2 h 50 min after opening. Next stamp 23:52 = 23 min later.
+{VOTE_TIME} + 4 h 39 min + 2 h 50 min + 23 min = {WORST_END}.
+Limit: the 2025 slip is one case. In 2021, without an agreement, the vote came at a 09:00 sitting on 3 December.

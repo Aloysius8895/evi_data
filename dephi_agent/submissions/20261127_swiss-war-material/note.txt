@@ -1,0 +1,14 @@
+FACT
+The fög (University of Zurich) Abstimmungsmonitor interim report on the 29 Nov 2026 votes (dated 18.11.2026, read 2026-11-27 05:24 UTC) gives the War Materiel Act amendment a media tonality index of -1 (162 articles). Original: "Beim Kriegsmaterialgesetz halten sich Zustimmung und Ablehnung die Waage (–1) – ein Hinweis darauf, dass es bei dieser Behördenvorlage mehr Kritik gibt als sonst." (Approval and rejection are balanced (-1), a sign of more criticism than usual for an authority proposal.) Fig. 1 of the same report lists the tonality of all 74 federal proposals since September 2018, each measured over the same 9 campaign weeks. Of the 33 optional referendums in it, the 10 with tonality <= 0 passed 3 times; the 23 with tonality > 0 passed 19 times. All 5 with tonality between -3 and +3 failed.
+
+SOURCE
+fög, "Abstimmungsmonitor November 2026 – Zwischenbericht", PDF p.2-3 and Fig. 1: https://www.foeg.uzh.ch/dam/jcr:e8ca7528-b6fb-4e9a-a866-fe3ed2273e9d/Abstimmungsmonitor_ZB_November_2026.pdf (server Last-Modified 17 Nov 2026 21:46 GMT). Fig. 1 caption: "Erfasst wurden jeweils 9 Wochen im Abstimmungskampf." Official results: swissvotes.ch dataset, column volkja-proz (BK/BFS figures). Attached CSV: one row per referendum with tonality, article count, official Yes % and source.
+
+RELEVANCE
+Yes requires a majority of valid popular votes (no cantonal majority). The tonality base rate points to No.
+
+CALCULATION
+Fig. 1 values were read from the PDF text layer in chart order. Checks: the report text gives +5, -1, -14 and -5 for the four current proposals, matching Fig. 1; the earlier interim reports give Zivildienstgesetz +4 (ZB Juni 2026) and Individualbesteuerung +9 (ZB März 2026), also matching.
+Tonality <= 0, optional referendums (tonality, Yes %): Versichertenüberwachung 2018 (-12, 64.72), Kinderabzüge 2020 (-4, 36.76), E-ID 2021 (-6, 35.64), PMT 2021 (-5, 56.58), Stempelabgaben 2022 (-1, 37.37), Filmgesetz 2022 (-7, 58.42), BVG 2024 (0, 32.87), Autobahnen 2024 (-3, 47.30), Untermiete 2024 (-1, 48.42), Eigenbedarf 2024 (-1, 46.17). Passed 3/10, mean Yes 46.42%.
+Tonality > 0: passed 19/23, mean Yes 57.13%. All 33: passed 22/33.
+Limit: for the 29 of these referendums with a gfs.bern wave-2 poll, tonality is not correlated with the poll-to-result shift (r = -0.04, computed in the CSV).

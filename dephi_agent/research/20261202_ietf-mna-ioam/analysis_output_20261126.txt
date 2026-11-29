@@ -1,0 +1,106 @@
+positions fetched 2026-11-26T15:26:00Z; telechat events 2026-11-26T15:26:42Z; docmeta 2026-11-26T15:32:28Z
+all cohort ballots: 326
+
+## Current IESG (telechats 2026-04-02..2026-11-05), all drafts: 127 ballots on 16 telechats
+  any DISCUSS by D+20h (window end):            107/127 = 0.843
+  any DISCUSS by D-12h (evidence cutoff):       102/127 = 0.803
+  first DISCUSS in (D-12h, D+20h]:              5/127 = 0.039
+  P(DISCUSS by D+20h | none by D-12h):          5/25 = 0.200
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 60/80 = 0.750
+
+## Current IESG, intended Proposed Standard: 96 ballots on 16 telechats
+  any DISCUSS by D+20h (window end):            80/96 = 0.833
+  any DISCUSS by D-12h (evidence cutoff):       80/96 = 0.833
+  first DISCUSS in (D-12h, D+20h]:              0/96 = 0.000
+  P(DISCUSS by D+20h | none by D-12h):          0/16 = 0.000
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 42/58 = 0.724
+
+## Current IESG, Proposed Standard, Routing area: 23 ballots on 13 telechats
+  any DISCUSS by D+20h (window end):            21/23 = 0.913
+  any DISCUSS by D-12h (evidence cutoff):       21/23 = 0.913
+  first DISCUSS in (D-12h, D+20h]:              0/23 = 0.000
+  P(DISCUSS by D+20h | none by D-12h):          0/2 = 0.000
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 7/9 = 0.778
+
+## Current IESG, Routing area, any status: 35 ballots on 14 telechats
+  any DISCUSS by D+20h (window end):            32/35 = 0.914
+  any DISCUSS by D-12h (evidence cutoff):       30/35 = 0.857
+  first DISCUSS in (D-12h, D+20h]:              2/35 = 0.057
+  P(DISCUSS by D+20h | none by D-12h):          2/5 = 0.400
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 14/17 = 0.824
+
+## Current IESG, responsible AD Jim Guichard: 12 ballots on 11 telechats
+  any DISCUSS by D+20h (window end):            11/12 = 0.917
+  any DISCUSS by D-12h (evidence cutoff):       9/12 = 0.750
+  first DISCUSS in (D-12h, D+20h]:              2/12 = 0.167
+  P(DISCUSS by D+20h | none by D-12h):          2/3 = 0.667
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 4/5 = 0.800
+
+## Current IESG, MPLS WG: 4 ballots on 4 telechats
+  any DISCUSS by D+20h (window end):            4/4 = 1.000
+  any DISCUSS by D-12h (evidence cutoff):       4/4 = 1.000
+  first DISCUSS in (D-12h, D+20h]:              0/4 = 0.000
+  P(DISCUSS by D+20h | none by D-12h):          0/0
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 1/1 = 1.000
+
+## Previous IESG (telechats 2025-04-03..2026-03-05), all drafts: 182 ballots on 23 telechats
+  any DISCUSS by D+20h (window end):            133/182 = 0.731
+  any DISCUSS by D-12h (evidence cutoff):       119/182 = 0.654
+  first DISCUSS in (D-12h, D+20h]:              14/182 = 0.077
+  P(DISCUSS by D+20h | none by D-12h):          14/63 = 0.222
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 64/113 = 0.566
+
+## Previous IESG, Proposed Standard: 139 ballots on 22 telechats
+  any DISCUSS by D+20h (window end):            100/139 = 0.719
+  any DISCUSS by D-12h (evidence cutoff):       97/139 = 0.698
+  first DISCUSS in (D-12h, D+20h]:              3/139 = 0.022
+  P(DISCUSS by D+20h | none by D-12h):          3/42 = 0.071
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 44/83 = 0.530
+
+intended status counts, current IESG: [('ps', 96), ('inf', 19), ('bcp', 6), ('exp', 5), ('std', 1)]
+area counts, current IESG: [('rtg', 35), ('ops', 34), ('sec', 31), ('wit', 14), ('int', 7), ('art', 6)]
+
+First-DISCUSS timing, current IESG (hours relative to telechat day 00:00 UTC):
+  before D-7d      32
+  D-7d..D-3d       32
+  D-3d..D-36h      28
+  D-36h..D-12h     10
+  D-12h..D 00:00   2
+  D 00:00..D+20h   3
+  after D+20h      0
+  hour (UTC) of all DISCUSS events on telechat day: [(0, 3), (1, 2), (2, 1), (3, 4), (5, 3), (6, 3), (8, 1), (9, 4), (10, 5), (11, 1), (12, 4), (13, 5), (14, 1)]
+
+Per-AD DISCUSS rate, current IESG cohort (ballots during tenure, not responsible AD):
+  Jim Guichard             1/115 = 0.009
+  Éric Vyncke             54/119 = 0.454
+  Gunter Van de Velde     19/114 = 0.167
+  Andy Newton              5/124 = 0.040
+  Charles Eckel            3/124 = 0.024
+  Christopher Inacio      18/123 = 0.146
+  Deb Cooley              12/101 = 0.119
+  Gorry Fairhurst         13/119 = 0.109
+  Jen Linkova              0/  0 = 0.000
+  Ketan Talaulikar        36/117 = 0.308
+  Mahesh Jethanandani     44/115 = 0.383
+  Mike Bishop             19/121 = 0.157
+  Mohamed Boucadair       44/107 = 0.411
+  Roman Danyliw           30/127 = 0.236
+  independence model, 11 ADs with No Record on 2026-11-26: P(>=1 DISCUSS) = 0.898
+
+## Current IESG, >=3 positions and no DISCUSS by D-6d8h38m: 39 ballots on 15 telechats
+  any DISCUSS by D+20h (window end):            25/39 = 0.641
+  any DISCUSS by D-12h (evidence cutoff):       24/39 = 0.615
+  first DISCUSS in (D-12h, D+20h]:              1/39 = 0.026
+  P(DISCUSS by D+20h | none by D-12h):          1/15 = 0.067
+  P(DISCUSS by D+20h | none by D-6d8h38m 'now'): 25/39 = 0.641
+
+MPLS WG and MNA ballots in the data:
+  2025-05-22 draft-ietf-mpls-spring-lsp-ping-path-sid ps    first DISCUSS -201.2 h; DISCUSS by: ['Ketan Talaulikar', 'Mohamed Boucadair']
+  2026-02-05 draft-ietf-mpls-mna-hdr                  ps    first DISCUSS -53.9 h; DISCUSS by: ['Mohamed Boucadair', 'Éric Vyncke']
+  2026-04-30 draft-ietf-mpls-mna-nrp-selector         ps    first DISCUSS -129.9 h; DISCUSS by: ['Ketan Talaulikar', 'Mahesh Jethanandani', 'Mohamed Boucadair', 'Éric Vyncke']
+  2026-07-02 draft-ietf-mpls-mldp-yang                ps    first DISCUSS -181.4 h; DISCUSS by: ['Mahesh Jethanandani', 'Mohamed Boucadair', 'Éric Vyncke']
+  2026-08-06 draft-ietf-mpls-mna-ps-hdr               ps    first DISCUSS -155.4 h; DISCUSS by: ['Christopher Inacio', 'Ketan Talaulikar', 'Éric Vyncke']
+  2026-09-03 draft-ietf-mpls-stamp-pw                 ps    first DISCUSS -317.1 h; DISCUSS by: ['Gorry Fairhurst', 'Gunter Van de Velde', 'Ketan Talaulikar', 'Roman Danyliw', 'Éric Vyncke']
+  2026-12-03 draft-ietf-mpls-mna-ioam                 ps    first DISCUSS None h; DISCUSS by: []
+
+wrote iesg_ballots_2025_2026.csv

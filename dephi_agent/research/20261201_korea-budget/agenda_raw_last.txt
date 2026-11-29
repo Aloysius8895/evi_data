@@ -1,0 +1,1 @@
+retrieved 2026-11-29T06:25:44Z https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&pIndex=1&pSize=10&UNIT_CD=100022

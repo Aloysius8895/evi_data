@@ -1,0 +1,8 @@
+item,mm_pct,eff_weight_pct,contrib_pp,note
+gasoline (low_passthrough),-6.081,2.216,-0.135,"NCR -13.99%, AONCR raw -10.07% x 0.49"
+diesel (low_passthrough),-1.95,0.946,-0.018,"NCR -5.07%, AONCR raw -1.97%"
+gasoline (full_passthrough),-10.573,2.216,-0.234,"NCR -13.99%, AONCR raw -10.07% x 1.00"
+diesel (full_passthrough),-2.716,0.946,-0.026,"NCR -5.07%, AONCR raw -1.97%"
+LPG,-2.278,1.847,-0.042,"NCR -1.82%, AONCR -2.41% (Gasul 11kg path)"
+electricity (AONCR +1.0%),1.551,4.534,0.07,NCR Meralco +3.25%
+electricity (AONCR +2.0%),2.306,4.534,0.105,NCR Meralco +3.25%

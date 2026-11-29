@@ -1,0 +1,7 @@
+The House of Councillors plenary of 25 November 2026 approved the bill amending the Commercial Code and the International Carriage of Goods by Sea Act (Cabinet bill No. 21, 222nd session), 242 votes to 0. The House's official record (House Gazette plenary proceedings of 25 November 2026) reads: "右の議案は、法務委員長から委員会審査の経過及び結果の報告があった後、押しボタン式投票をもって採決の結果、賛成二四二、反対〇にて全会一致をもって可決された。" (translation: after the committee chair's report, the bill was put to a vote and approved, 242 in favour and 0 against).
+
+Source: House of Councillors, House Gazette plenary proceedings of 25 November 2026 (参議院公報 本会議 議事経過), https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/h20261125.htm. The sitting opened 10:01 JST (01:01 UTC) on 2026-11-25. Read 2026-11-28 22:30 UTC; HTTP Last-Modified Wed, 25 Nov 2026 18:05:15 GMT.
+
+Relevance: Yes requires House of Councillors approval of this bill in a plenary vote after 2026-11-24 09:11 UTC and at or before 2026-12-09 14:59 UTC; No covers rejection, withdrawal or no plenary vote by then. This record is a plenary vote held on 25 November 2026, inside that window, and the bill was approved. It points to Yes.
+
+Calculation: 242 in favour vs 0 against; the record states the result (可決).

@@ -1,0 +1,16 @@
+[TEMPLATE - branch A only (censure ADOPTED). Fill from `python -I censure_fill.py` output and censure_by_kaiha.csv. If the script prints DECISION: NO_SUBMISSION, do not file. Replace every <...>, then delete this bracketed line.]
+
+The House of Councillors plenary vote record for 2026-11-27 (posted at <URL>, read <YYYY-MM-DD HH:MM> UTC) shows the censure motion against Education Minister Yoshihiro Seki adopted, <YES> in favour to <NO> against, with <CAST> votes cast. The two ruling groups, the LDP (自由民主党・無所属の会) and Ishin (日本維新の会), cast <R_NO> votes against the motion. Nippon Hoshu: <name1> <vote>, <name2> <vote>. Independents (各派に属しない議員, excluding the President, who does not vote): <yes count> for, <no count> against, <none count> not voting (<names by vote>).
+
+Sources:
+- House of Councillors, 本会議投票結果, 2026-11-27, per-member record: <URL>
+- House of Representatives bill record, 閣法第1号 (food consumption tax bill). Groups voting for in the House of Representatives on 2026-11-06: 自由民主党・無所属の会; 日本維新の会. Every other group voted against: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm
+- Per-group and per-member rows: attached censure_by_kaiha.csv
+
+Relevance: Yes requires the bill to be approved by a majority in a House of Councillors plenary vote at or before 2026-12-09 14:59 UTC. In this 2026-11-27 division, the ruling groups plus the Hoshu and independent members who voted with them totalled <GOV>. Every other member present voted for the censure, <OPP> in all. That leaves the ruling side <OPP - GOV> votes short on this attendance. This points to No.
+
+Working:
+- Seats (House of Councillors 会派 table, as of 2026-11-25): 246 members; the President does not vote, so 245 can vote and a full-house majority is 123. LDP 100 + Ishin 19 = 119.
+- Implied bill count on 11-27 attendance: bill yes = ruling members voting (<R>) + Hoshu or independent members who voted against the censure (<S_GOV>) = <BY>. Bill no = members of all other groups voting (<O>) + Hoshu or independent members who voted for the censure (<S_OPP>) = <BN>.
+- Assumption: every group votes on the bill as its counterpart group voted in the House of Representatives on 11-06. Hoshu and the independents have no recorded group position, so each is assumed to vote as on the censure.
+- <BY> vs <BN>: the ruling side needs <max(0, BN - BY + 1)> more vote(s) from the groups that opposed the bill in the House of Representatives.

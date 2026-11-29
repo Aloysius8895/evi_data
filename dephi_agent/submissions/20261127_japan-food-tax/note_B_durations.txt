@@ -1,0 +1,17 @@
+[TEMPLATE - fill only after `python -I durations_fill.py` prints a complete calculation (all 4 questioning meetings status=OK). Replace every <...>. Delete this bracketed line and any line that ends in "[if ...]" when its condition is false.]
+
+The official minutes of the House of Councillors Special Committee on the Consumption Tax and Support Payment Bill (消費税・支援金法案に関する特別委員会), published in the NDL Diet record database (read <YYYY-MM-DD HH:MM> UTC), put the committee's four questioning meetings on the bill at <TOTAL> hours net sitting time: 11-13 <h1> h, 11-16 <h2> h, 11-18 <h3> h, 11-19 <h4> h. The committee has not met for questioning since 11-19. It held a public hearing on 11-24 and no meeting on 11-25, 11-26 or 11-27 (House of Councillors Gazette Nos. 35-37).
+
+Sources:
+- Minutes (open and close times are on the first and last lines of each record): <URL 11-13>, <URL 11-16>, <URL 11-18>, <URL 11-19>
+- Gazette No. 37 (2026-11-26), committee schedule for 11-27: https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/koho/ko110202611260370.htm
+- Per-meeting rows with source URLs: attached committee_durations.csv
+
+Relevance: Yes requires a House of Councillors plenary approval of the bill (閣法第1号) at or before 2026-12-09 14:59 UTC (23:59 JST). Before the plenary vote, the committee still has to close questioning and vote. The calculation below gives the earliest weekday on which questioning could reach 30 hours. <Direction sentence, chosen by the rule in notes.md: "That day leaves <k> weekday(s) in the window for the committee vote and the plenary vote; this points to No." OR do not file.>
+
+Working (computed from the minutes; assumptions stated):
+- Net sitting time = (散会 - 開会) - recesses, taken from each record's 「…開会」「…散会」「…休憩」「…再開」 lines. This includes the minister's explanation on 11-13 (a few minutes), so it slightly overstates questioning time.
+- Remaining hours to reach 30: 30 - <TOTAL> = <NEED>. The 30-hour figure is the benchmark reported by Jiji Press on 2026-11-26. It is not in the minutes and is used here only as the threshold.
+- Meetings needed: <NEED>/7 = <n7> (7-hour days); <NEED>/6 = <n6> (6-hour days); <NEED>/<PACE> = <np> (average pace so far, <TOTAL>/4 = <PACE> h per meeting).
+- The earliest restart is Monday 11-30. Assuming meetings on consecutive weekdays (11-30, 12-01, 12-02, 12-03, 12-04, 12-07, 12-08, 12-09), the last questioning day is <d7> / <d6> / <dp>. That leaves <k7> / <k6> / <kp> weekday(s) up to 12-09 for the closing session, the committee vote and the plenary vote.
+- The session ends 2026-12-12 (House of Representatives session table, 69 days from 10-05). Plenary days 12-10 to 12-12 fall inside the session but outside the window.

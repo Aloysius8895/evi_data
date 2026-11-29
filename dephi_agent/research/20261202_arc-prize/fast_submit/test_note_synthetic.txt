@@ -1,0 +1,7 @@
+Fact and date: The Kaggle leaderboard of the "ARC Prize 2026 - ARC-AGI-3" competition, Private tab, read 2026-12-02 09:15 UTC, lists rank 1 "Tufa Labs" with score 71.20 and rank 2 "Yi-Chia Chen @ Fields Model" with score 70.90. At 2026-11-26 17:16 UTC the same page showed the banner "The private leaderboard will become available after the results are verified."
+
+Source: Kaggle competition leaderboard, Private tab: https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard. Page text, quoted: "The private leaderboard is calculated with approximately 50% of the test data" and "This leaderboard reflects the final standings". Section label above the table: "Prize Winners". Row 1 as displayed: rank 1, team "Tufa Labs", score 71.20. Row 2: rank 2, team "Yi-Chia Chen @ Fields Model", score 70.90.
+
+Relevance to the resolution criteria: Yes requires the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, to show the team entry named "Yi-Chia Chen @ Fields Model" ranked 1st; No requires it to show any other team ranked 1st. Rank 1 on this board is "Tufa Labs", which is not the named entry "Yi-Chia Chen @ Fields Model". This points to No.
+
+Calculation: rank-1 score 71.20 minus rank-2 score 70.90 = 0.30 points. The page was read with these private standings at 2026-12-02T09:15Z, later than 2026-11-26T17:16Z (banner still shown), 2026-11-24T09:09:23.537Z and earlier than 2026-12-04T23:00:00.000Z.

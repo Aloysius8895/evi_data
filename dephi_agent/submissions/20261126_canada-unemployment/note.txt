@@ -1,0 +1,17 @@
+1) Fact
+Statistics Canada's Labour Force Survey for October 2026 (released 2026-11-06) gives, for Canada, 15 years and over, seasonally adjusted: unemployment 1,507.7 thousand, labour force 22,607.7 thousand, published unemployment rate 6.7%; standard error of the change in unemployment 28.8 thousand (Table note 2: "Average standard error of change between two consecutive months"). September 2026: unemployment 1,474.9 thousand, labour force 22,579.7 thousand, rate 6.5%. The unrounded October rate is 1,507.7 / 22,607.7 = 6.669%.
+
+2) Source
+Statistics Canada, The Daily, "Labour Force Survey, October 2026", Table 1 "Labour force characteristics by age group and gender, seasonally adjusted", published 2026-11-06, read 2026-11-26: https://www150.statcan.gc.ca/n1/daily-quotidien/261106/t001a-eng.htm
+Rows quoted: "Labour force | 22,579.7 | 22,607.7 | 33.5 | 28.0"; "Unemployment | 1,474.9 | 1,507.7 | 28.8 | 32.8"; "Unemployment rate | 6.5 | 6.7 | 0.1 | 0.2".
+The same values are in table 14-10-0287-01 (vectors v2062814 unemployment, v2062810 labour force, v2062815 rate), read through Statistics Canada's Web Data Service on 2026-11-26. The table's footnote 8 states that rates are "rounded to the nearest tenth".
+
+3) Relevance and direction
+The market resolves Yes if the November 2026 seasonally adjusted Canada-wide rate in the 2026-12-04 release is 6.8% or higher. With rounding to the nearest tenth, that needs an unrounded November rate of at least 6.75%, a rise of at least 0.081 percentage points from October's 6.669%. A published 6.7% at the midpoint of its rounding interval would need 0.05 point. This points weakly toward No.
+
+4) Working
+- Break-even: 0.0675 x 22,607.7 - 1,507.7 = +18.3 thousand more unemployed with an unchanged labour force (+19.6 thousand if all of them are new labour-force entrants: 18.3 / (1 - 0.0675)). 18.3 / 28.8 = 0.64 of the published standard error of the monthly change.
+- The October base is not expected to be revised on 2026-12-04: in 63 consecutive LFS releases in The Daily (August 2021 to October 2026 data), Table 1's previous-month unemployment and labour force equalled that month's first release in 58; the 5 exceptions were the February releases that follow the annual January revisions (2022-02-04, 2023-02-10, 2024-02-09, 2025-02-07, 2026-02-06).
+- Analog months, table 14-10-0287-01 (current vintage; month pairs touching March 2020 to December 2021 excluded): when the unrounded rate sat 0.075 point or more below the next rounding line (October 2026: 0.081), the next month's published rate was at least 0.1 point higher in 40 of 137 months (29%) in 1976-2019 and 8 of 23 (35%) in 2022-2026. When the gap was 0.025 point or less, the share was 61 of 128 (48%) in 1976-2019 and 5 of 11 in 2022-2026. In first-release data from The Daily (April 2022 to October 2026), the same gap condition was followed by a rise of at least 0.1 point in 4 of 13 months.
+- Against No: in first-release data since April 2022, 21 of 55 monthly changes (38%) were +0.081 point or more, reflecting the rate's rise from 4.9% (June and July 2022, first release) to 6.7%; the unrounded rate rose in September (+0.083) and October (+0.137).
+- Attached CSV: monthly unemployment, labour force, unrounded and published rates 1976-01 to 2026-10, gap to the next rounding line, next-month outcome, and first-release values with release dates for 2021-07 to 2026-10.

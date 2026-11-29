@@ -1,0 +1,66 @@
+### python -I fill.py --test
+[2026-11-28 22:30:39 UTC] market B 0x169f02be2177934e0d9fbb29c52b1d6d1891026c TEST: 商法改正案 (閣法第21号), plenary 2026-11-25
+  state: votes: 16 plenary votes listed, 1 on the bill
+  state: keika: 8 plenary days listed, checked 2 from 2026-11-25
+  state: bill page: committee 議決日=令和8年11月19日 議決=可決; plenary 議決日=令和8年11月25日 議決=可決; LM Wed, 25 Nov 2026 18:23:58 GMT
+  state: agenda: 9 gazette blocks, 1 list the bill; LM Fri, 27 Nov 2026 18:45:41 GMT
+SEND YES
+  record: vote; record date (JST) 2026-11-25; HTTP Last-Modified Wed, 25 Nov 2026 02:45:28 GMT; read 2026-11-28T22:30:39Z; use --published 2026-11-25T02:45:28Z
+  link: https://www.sangiin.go.jp/japanese/touhyoulist/222/222-1125-v001.htm
+  note: C:\maven\Trading\Evidence Mining\dephi_agent\research\20261208_japan-food-tax\fast_submit\test_note_vote.txt (1289 chars)
+  also hit: SEND Yes keika <https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/h20261125.htm>
+  also hit: SEND Yes bill_plenary <https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222021.htm>
+  also hit: NEAR Yes agenda <https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/nittei/ni0600000.htm>
+  commands:
+    cd "c:/maven/Trading/Evidence Mining/dephi_agent/gensyn-delphi-skills"
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- entry-state --market 0x169f02be2177934e0d9fbb29c52b1d6d1891026c
+    DELPHI_AGENT_ID=chill-miner-2 python -I ../scripts/freshness_check.py --market 0x169f02be2177934e0d9fbb29c52b1d6d1891026c --published 2026-11-25T02:45:28Z --live-pot <judgementPotRemainingBaseUnits/1e6 from entry-state>
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- list --market 0x169f02be2177934e0d9fbb29c52b1d6d1891026c
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- limits
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- claim --market 0x169f02be2177934e0d9fbb29c52b1d6d1891026c --note "food tax bill House of Councillors record (Yes)"
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- submit --market 0x169f02be2177934e0d9fbb29c52b1d6d1891026c --note-file "C:/maven/Trading/Evidence Mining/dephi_agent/research/20261208_japan-food-tax/fast_submit/test_note_vote.txt" --link https://www.sangiin.go.jp/japanese/touhyoulist/222/222-1125-v001.htm
+    DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- result --id <id> --wait
+
+### filled note: test_note_agenda.txt (1408 chars)
+The House of Councillors plenary agenda (議事日程) No. 7, published in House Gazette No. 35, lists the bill amending the Commercial Code and the International Carriage of Goods by Sea Act (Cabinet bill No. 21, 222nd session) as item 1 for the plenary of 25 November 2026. The House's official record (House Gazette No. 35, plenary agenda) reads: "○議事日程第七号令和八年十一月二十五日（水曜日）午前十時開議第一商法及び国際海上物品運送法の一部を改正する法律案" (translation: plenary agenda for 2026-11-25, item 1: the bill).
+
+Source: House of Councillors, House Gazette No. 35, plenary agenda (参議院公報 議事日程), https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/nittei/ni0600000.htm. Read 2026-11-28 22:30 UTC; HTTP Last-Modified Fri, 27 Nov 2026 18:45:41 GMT. The House's plenary vote-result list (本会議投票結果) had no vote on the bill at reading time.
+
+Relevance: Yes requires House of Councillors approval of the bill amending the Commercial Code and the International Carriage of Goods by Sea Act in a plenary vote after 2026-11-24 09:11 UTC and at or before 2026-12-09 14:59 UTC (23:59 JST); committee passage alone does not count. The agenda schedules the plenary vote for 25 November 2026, 14 days before the deadline date. It points to Yes.
+
+Calculation: 2026-11-25 vs deadline 2026-12-09: on or before.
+
+### filled note: test_note_bill_plenary.txt (1244 chars)
+The House of Councillors plenary of 25 November 2026 approved the bill amending the Commercial Code and the International Carriage of Goods by Sea Act (Cabinet bill No. 21, 222nd session), by electronic push-button vote (unanimous). The House's official record (bill record (議案情報), House of Councillors plenary section) reads: "参議院本会議経過 議決日 令和8年11月25日 議決 可決 採決態様 全会一致 採決方法 押しボタン" (translation: House of Councillors plenary: decided 2026-11-25, result approved).
+
+Source: House of Councillors, bill record (議案情報), House of Councillors plenary section (議案情報 参議院本会議経過), https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222021.htm. Read 2026-11-28 22:30 UTC; HTTP Last-Modified Wed, 25 Nov 2026 18:23:58 GMT.
+
+Relevance: Yes requires House of Councillors approval of this bill in a plenary vote after 2026-11-24 09:11 UTC and at or before 2026-12-09 14:59 UTC; No covers rejection, withdrawal or no plenary vote by then. This record is a plenary vote held on 25 November 2026, inside that window, and the bill was approved. It points to Yes.
+
+Calculation: None needed; the result is stated on the record.
+
+### filled note: test_note_keika.txt (1410 chars)
+The House of Councillors plenary of 25 November 2026 approved the bill amending the Commercial Code and the International Carriage of Goods by Sea Act (Cabinet bill No. 21, 222nd session), 242 votes to 0. The House's official record (House Gazette plenary proceedings of 25 November 2026) reads: "右の議案は、法務委員長から委員会審査の経過及び結果の報告があった後、押しボタン式投票をもって採決の結果、賛成二四二、反対〇にて全会一致をもって可決された。" (translation: after the committee chair's report, the bill was put to a vote and approved, 242 in favour and 0 against).
+
+Source: House of Councillors, House Gazette plenary proceedings of 25 November 2026 (参議院公報 本会議 議事経過), https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/h20261125.htm. The sitting opened 10:01 JST (01:01 UTC) on 2026-11-25. Read 2026-11-28 22:30 UTC; HTTP Last-Modified Wed, 25 Nov 2026 18:05:15 GMT.
+
+Relevance: Yes requires House of Councillors approval of this bill in a plenary vote after 2026-11-24 09:11 UTC and at or before 2026-12-09 14:59 UTC; No covers rejection, withdrawal or no plenary vote by then. This record is a plenary vote held on 25 November 2026, inside that window, and the bill was approved. It points to Yes.
+
+Calculation: 242 in favour vs 0 against; the record states the result (可決).
+
+### filled note: test_note_vote.txt (1410 chars)
+The House of Councillors plenary of 25 November 2026 approved the bill amending the Commercial Code and the International Carriage of Goods by Sea Act (Cabinet bill No. 21, 222nd session), 242 votes to 0 with 242 votes cast. The House's official record (plenary vote result of 25 November 2026) reads: "日程第１商法及び国際海上物品運送法の一部を改正する法律案（内閣提出、衆議院送付） 投票総数 242 賛成票 242 反対票 0" (translation: agenda item 1, the bill (Cabinet bill, sent by the House of Representatives): votes cast 242, in favour 242, against 0).
+
+Source: House of Councillors, plenary vote result of 25 November 2026 (本会議投票結果), https://www.sangiin.go.jp/japanese/touhyoulist/222/222-1125-v001.htm. The page lists each member's vote by parliamentary group. Read 2026-11-28 22:30 UTC; HTTP Last-Modified Wed, 25 Nov 2026 02:45:28 GMT.
+
+Relevance: Yes requires House of Councillors approval of this bill in a plenary vote after 2026-11-24 09:11 UTC and at or before 2026-12-09 14:59 UTC; No covers rejection, withdrawal or no plenary vote by then. This record is a plenary vote held on 25 November 2026, inside that window, and the bill was approved. It points to Yes.
+
+Calculation: 242 in favour vs 0 against out of 242 cast; a majority of the votes cast (Constitution art. 56: majority of members present), so the bill was approved.
+
+### python -I fill.py (live)
+[2026-11-28 22:30:51 UTC] market B 0x169f02be2177934e0d9fbb29c52b1d6d1891026c LIVE
+  state: votes: 16 plenary votes listed, 0 on the bill
+  state: keika: 8 plenary days listed, checked 1 from 2026-11-26
+  state: bill page: committee 議決日=- 議決=-; plenary 議決日=- 議決=-; LM Fri, 13 Nov 2026 18:23:05 GMT
+  state: agenda: 9 gazette blocks, 0 list the bill; LM Fri, 27 Nov 2026 18:45:41 GMT
+NO SIGNAL  votes: 16 plenary votes listed, 0 on the bill | keika: 8 plenary days listed, checked 1 from 2026-11-26 | bill page: committee 議決日=- 議決=-; plenary 議決日=- 議決=-; LM Fri, 13 Nov 2026 18:23:05 GMT | agenda: 9 gazette blocks, 0 list the bill; LM Fri, 27 Nov 2026 18:45:41 GMT

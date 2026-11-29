@@ -1,0 +1,11 @@
+Fact: The technical report of team "Yi-Chia Chen @ Fields Model" (Y. C. Chen and S. Frieder, "Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3", November 2026, Table 2, PDF page 6) reports repeat runs of both of its selected ARC-AGI-3 final submissions on the hidden Kaggle games: 57678190 (public 75.56) scored a mean of 74.55 over 3 runs, range 71.07-77.01; 57846476 (public 75.44) scored a mean of 75.32 over 2 runs, range 75.20-75.44. The lowest of these 5 runs, 71.07, is above Tufa Labs' 70.24, the 2nd-place public leaderboard score (180 entries; Kaggle public leaderboard read 2026-11-26 17:16 UTC).
+
+Source: paper.pdf in the team's code release https://github.com/ycchen-tw/ARC-Forge-2026 (repository created 2026-11-09 21:50 UTC; paper committed 2026-11-09 22:39 UTC; MIT-0 license). Report text, PDF page 5: "Each submission of a notebook version runs the whole system again on the hidden tasks, so resubmitting an identical version gives a repeat measurement." Kaggle data page: "a separate, private set of 110 games ... Half of these are used for the Public Leaderboard score, and the other half for the Private Leaderboard score." Verbatim excerpts, including Kaggle's rule on two selected final submissions, are in the attached TXT.
+
+Relevance: The market resolves Yes if the final private leaderboard shows "Yi-Chia Chen @ Fields Model" ranked 1st. Every rerun of either selected submission scored above Tufa Labs' best public score, so the 5.32-point public lead (75.56 vs 70.24) is not a single high run. This points to Yes.
+
+Working:
+- Runs of 57678190: 71.07, 77.01, and 3 x 74.55 - 71.07 - 77.01 = 75.57 (the 75.56 public run, within rounding). Sample SD = 3.10 points.
+- Gap of each final's run mean over Tufa Labs' 70.24: 74.55 - 70.24 = 4.31; 75.32 - 70.24 = 5.08.
+- The report (PDF page 10) gives a per-game score-difference SD of 19.2 points between two identical runs. Over one 55-game half this is 19.2 / sqrt(55) = 2.59 points; the 5.32-point public gap is 2.05 times that.
+Limits: all scores above are public-half scores; private scores of these runs are not published. Tufa Labs' repeat runs and per-game scores are not public, and per-game differences between two different systems may be larger than between two identical runs.

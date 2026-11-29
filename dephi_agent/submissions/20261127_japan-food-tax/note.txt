@@ -1,0 +1,14 @@
+Jiji Press (published 2026-11-26 20:31 JST = 11:31 UTC, read 2026-11-26 UTC) quotes a senior LDP House of Councillors member: "どんなにスムーズに進んでも成立は１２月１１日までずれ込む" ("however smoothly it goes, enactment will slip to December 11"). The market window closes 2026-12-09 14:59 UTC. The same article says government questioning in the special committee totals 12 hours so far, against the "30時間超" (30+ hours) benchmark the ruling and opposition parties use. The original plan was enactment by December 2. The article also quotes an LDP executive: "会期延長は不可避" ("a session extension is unavoidable").
+
+Sources:
+- Jiji Press, "問責可否、消費減税へ波及 迫る会期末、自民に延長論", 2026-11-26 20:31 JST: https://www.jiji.com/jc/article?k=2026112601104&g=pol
+- House of Councillors Gazette No. 37 (2026-11-26), committee schedule for 2026-11-27. The only meeting listed is the Committee on Rules and Administration (議院運営委員会); the Special Committee on the Consumption Tax and Support Payment Bill does not appear: https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/koho/ko110202611260370.htm
+- Gazette No. 35 (2026-11-24) records that committee's last meeting: a public hearing (公聴会 第一回) on 2026-11-24. Gazette No. 36 lists no meeting of it on 11-25 or 11-26.
+
+Relevance: the bill (閣法第1号) passed the House of Representatives on 2026-11-06. Under that procedure, enactment (成立) happens at the House of Councillors plenary approval. An enactment date of December 11 is therefore a plenary approval two days after the Yes window ends (2026-12-09 14:59 UTC). This points to No.
+
+Working (computed from the figures above, not stated in the sources):
+- Remaining questioning to reach the benchmark: 30 - 12 = 18+ hours.
+- The committee questioned the government at 4 meetings (11-13, 11-16, 11-18, 11-19; House of Councillors question-item list s442_list.html). Average: 12 / 4 = 3.0 hours per meeting.
+- 18 / 3.0 = 6 more questioning meetings. The earliest restart is Monday 11-30 (no meeting 11-25 to 11-27, Gazettes No. 36 and 37). Six consecutive weekday meetings from 11-30 end on 12-07. A committee vote and a plenary vote would then both have to fit into 12-08 and 12-09.
+- The session ends 2026-12-12 (House of Representatives session table: 69 days from 10-05). A December 10-12 vote is inside the session but outside the market window.

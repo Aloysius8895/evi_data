@@ -1,0 +1,12 @@
+The Bundestag's "Geplanter Ablauf der Plenarsitzungen" (Stand: 27.11.2026, 10:43 Uhr; read 2026-11-29 05:29 UTC) for the 114th to 116th sittings on 9, 10 and 11 December 2026 lists 24 agenda items (TOP 1 to 24) and none of them is the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869). The plenary agenda data for calendar week 50 (read 2026-11-29 05:28 UTC) contains no "Pflege" or "21/8869" string; its health-committee items are TOP 3 "Änderung des Transplantationsgesetzes" and a Beschlussempfehlung on an alcohol-prevention motion (Drs. 21/6016, 21/9190).
+
+Source: https://www.bundestag.de/apps/plenar/plenar/conferenceWeekJSON?year=2026&week=50 (sittings 114 "9. Dezember 2026", 115 "10. Dezember 2026", 116 "11. Dezember 2026"). The attached PDF is the "Geplanter Ablauf" as served at https://www.bundestag.de/resource/blob/473454/710fba26441bf302f6034eaa163a6c15/Ablaufplan-kommende-Woche-data.pdf, a URL that is overwritten each week. The Bundestag sitting calendar for 2026 (bundestag.de/parlament/plenum/sitzungskalender/bt2026-1084980, read 2026-11-26) lists "Dezember 07.12. - 11.12.2026 14.12. - 18.12.2026".
+
+Relevance: Yes needs a third-reading vote adopting BT-Drs. 21/8869 after 2026-11-24 and by 2026-12-11 22:00 UTC. 9 to 11 December is the only sitting week inside that window, and the plan for it has no PNOG item. This points to No.
+
+Working (counted from the week-50 agenda data):
+- Sittings in the window after this record: 114, 115, 116 (9 to 11 December). Next sitting week: 14 to 18 December, after the window.
+- Agenda items per sitting: 114: TOP 1 to 5; 115: TOP 6 to 18 plus TOP 23 and 24; 116: TOP 19 to 22. Total 24.
+- "Zweite und dritte Beratung" occurrences: 114: 2, 115: 5, 116: 1. None concerns 21/8869.
+- Sitting 116 on Friday 11 December is planned to end at 11:55 (TOP 22, "11:20 - 11:55 Uhr").
+Limits: the document is a plan; the Bundestag can add items (Zusatzpunkte) during the sitting week.

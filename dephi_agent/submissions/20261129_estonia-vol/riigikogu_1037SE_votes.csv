@@ -1,0 +1,116 @@
+item,period,value,unit,source
+voting description,2026-11-12,II lugemise katkestamine,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+voting votingNumber,2026-11-12,104469,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+voting startDateTime,2026-11-12,2026-11-12T00:56:00.037,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+voting present,2026-11-12,97,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+voting absent,2026-11-12,4,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+voting inFavor,2026-11-12,47,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+voting against,2026-11-12,50,,https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+"third reading: Komisjoni istung teisipäev, 17.11.2026 kell 14.00 decision SAATA_TK_PAEVAKORDA (Teha ettepanek võtta eelnõu täiskogu päevakorda)",2026-11-17,2026-12-09T14:00:00,plenary agenda date-time (Tallinn time),https://api.riigikogu.ee/api/volumes/drafts/776c8e2a-5c25-469a-863f-f1abcb5470b8
+bill activeDraftStage / activeDraftStatus,read 2026-11-29,KOLMAS_LUGEMINE / SAADETUD_III_LUGEMISELE,,https://api.riigikogu.ee/api/volumes/drafts/776c8e2a-5c25-469a-863f-f1abcb5470b8
+member vote: Ando Kiviberg | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Diana Ingerainen | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Irja Lutsar | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Juku-Kalle Raid | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kadri Tali | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Lauri Hussar | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Marek Reinaas | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Peeter Tali | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Stig Rästa | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Tanel Tein | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Tarmo Tamm | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Toomas Uibo | Eesti 200 fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Aleksandr Tšaplõgin | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Aleksei Jevgrafov | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Anastassia Kovalenko-Kõlvart | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Andrei Korobeinik | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Lauri Laats | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Vadim Belobrovtsev | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Vladimir Arhipov | Eesti Keskerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Anti Poolamets | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Arvo Aller | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Evelin Poolamets | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Helle-Moonika Helme | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mart Helme | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Martin Helme | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,PUUDUB,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Rain Epler | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Rene Kokk | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Siim Pohlak | Eesti Konservatiivse Rahvaerakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Aivar Sõerd | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Andres Sutt | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Andrus Seeme | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Annely Akkermann | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Anti Haugas | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Eerik-Niiles Kross | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Eero Merilind | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Hanah Lahe | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Hanno Pevkur | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Jüri Jaanson | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kalle Laanet | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kristina Šmigun-Vähi | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kristo Enn Vaga | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Liina Kersna | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Luisa Värk | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Madis Timpson | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Maido Ruusmann | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mait Klaassen | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Margit Sutrop | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mario Kadastik | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Marko Mihkelson | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mart Võrklaev | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mati Raidma | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mihkel Lees | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Pipi-Liis Siemann | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Signe Kivi | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Signe Riisalo | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Timo Suslov | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Toomas Järveoja | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Toomas Kivimägi | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Urmas Kruuse | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Urve Tiidus | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Valdo Randpere | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Vilja Toomast | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Yoko Alender | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Õnne Pillak | Eesti Reformierakonna fraktsioon,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Alar Laneman | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Andre Hanimägi | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Ants Frosch | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Enn Eesmaa | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Ester Karuse | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Henn Põlluaas | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,PUUDUB,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Jaak Aab | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Jaak Valge | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Jaanus Karilaid | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kalev Stoicescu | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kalle Grünthal | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Kersti Sarapuu | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,PUUDUB,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Leo Kunnas | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Maria Jufereva-Skuratovski | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,VASTU,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Meelis Kiili | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Peeter Ernits | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Tanel Kiik | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Tõnis Mölder | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,PUUDUB,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Varro Vooglaid | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Züleyxa Izmailova | Fraktsiooni mittekuuluvad Riigikogu liikmed,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Aivar Kokk | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Andres Metsoja | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Helir-Valdor Seeder | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Lea Danilson-Järg | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Mart Maastik | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Priit Sibul | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Tõnis Lukas | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Urmas Reinsalu | Isamaa fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Anti Allas | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Heljo Pikhof | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Helmen Kütt | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Lauri Läänemets | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Madis Kallas | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Raimond Kaljulaid | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Reili Rand | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Riina Sikkut | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+member vote: Tiit Maran | Sotsiaaldemokraatliku Erakonna fraktsioon,2026-11-12,POOLT,"POOLT=for, VASTU=against, PUUDUB=absent",https://api.riigikogu.ee/api/votings/7dfd354c-7ee4-4895-ac8a-acfe6c626dff
+first-reading voting description,2026-10-21,Tagasi lükkamine,,https://api.riigikogu.ee/api/votings/d034d348-1fee-49bb-b534-6ce761f3b4b8
+first-reading voting votingNumber,2026-10-21,104332,,https://api.riigikogu.ee/api/votings/d034d348-1fee-49bb-b534-6ce761f3b4b8
+first-reading voting startDateTime,2026-10-21,2026-10-21T14:24:23.913,,https://api.riigikogu.ee/api/votings/d034d348-1fee-49bb-b534-6ce761f3b4b8
+first-reading voting inFavor,2026-10-21,28,,https://api.riigikogu.ee/api/votings/d034d348-1fee-49bb-b534-6ce761f3b4b8
+first-reading voting against,2026-10-21,48,,https://api.riigikogu.ee/api/votings/d034d348-1fee-49bb-b534-6ce761f3b4b8

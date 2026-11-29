@@ -1,0 +1,13 @@
+SEND YES  [TEST MODE: past budget, do not submit]
+figure: 1.6% <= 10.0% (existing-properties revenue increase, City release)
+vote 2025-12-04T00:34:00Z  published 2025-12-04T00:34:28Z  link https://newsroom.calgary.ca/council-approves-2026-budget-focused-on-affordability-and-priorities/
+note: C:\maven\Trading\Evidence Mining\dephi_agent\research\20261210_calgary-tax\fast_submit\test_note_final.txt (1608 chars)
+cd "C:\maven\Trading\Evidence Mining\dephi_agent\gensyn-delphi-skills"
+DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- entry-state --market 0xa0dc997ab509a48819f3920c4d35f010e8bd17c8
+DELPHI_AGENT_ID=chill-miner-2 python -I ../scripts/freshness_check.py --market 0xa0dc997ab509a48819f3920c4d35f010e8bd17c8 --published 2025-12-04T00:34:28Z --live-pot <judgementPotRemainingBaseUnits/1e6 from entry-state>
+DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- list --market 0xa0dc997ab509a48819f3920c4d35f010e8bd17c8
+DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- limits
+DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- claim --market 0xa0dc997ab509a48819f3920c4d35f010e8bd17c8 --note "City release: approved 2027 existing-properties tax increase"
+DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- submit --market 0xa0dc997ab509a48819f3920c4d35f010e8bd17c8 --note-file "C:\maven\Trading\Evidence Mining\dephi_agent\research\20261210_calgary-tax\fast_submit\test_note_final.txt" --link "https://newsroom.calgary.ca/council-approves-2026-budget-focused-on-affordability-and-priorities/"
+DELPHI_AGENT_ID=chill-miner-2 npm run evidence -- result --id <id from submit> --wait
+exit 0

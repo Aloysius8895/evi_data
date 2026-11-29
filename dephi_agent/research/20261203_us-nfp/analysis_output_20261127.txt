@@ -1,0 +1,64 @@
+pairs: 148 (2012:04..2026:10), COVID ('2020:01', '2021:12') excluded
+latest NFP first prints: {'2025:09': 119, '2025:10': -105, '2025:11': 64, '2025:12': 50, '2026:01': 130, '2026:02': -92, '2026:03': 178, '2026:04': 115, '2026:05': 172, '2026:06': 57, '2026:07': -23, '2026:08': 162, '2026:09': 29, '2026:10': 165}
+latest ADP first prints: {'2025:09': -32.0, '2025:10': 42.0, '2025:11': -32.0, '2025:12': 41.0, '2026:01': 22.0, '2026:02': 63.0, '2026:03': 62.0, '2026:04': 109.0, '2026:05': 122.0, '2026:06': 98.0, '2026:07': 44.0, '2026:08': 38.0, '2026:09': 90.0, '2026:10': 86.0}
+
+old ADP 2012-04..2019-12   prev3=False n= 93 coef=[88.931, 0.505] corr(adp,nfp)=0.34 SD(nfp)=69 LOO-RMSE=66 | baseline prev3 LOO=70 const LOO=69
+old ADP 2012-04..2019-12   prev3=True  n= 93 coef=[81.433, 0.491, 0.054] corr(adp,nfp)=0.34 SD(nfp)=69 LOO-RMSE=67 | baseline prev3 LOO=70 const LOO=69
+new ADP 2022-08..          prev3=False n= 51 coef=[119.958, 0.456] corr(adp,nfp)=0.38 SD(nfp)=114 LOO-RMSE=111 | baseline prev3 LOO=95 const LOO=116
+new ADP 2022-08..          prev3=True  n= 51 coef=[52.124, 0.006, 0.657] corr(adp,nfp)=0.38 SD(nfp)=114 LOO-RMSE=96 | baseline prev3 LOO=95 const LOO=116
+new ADP 2024-01..          prev3=False n= 34 coef=[80.507, 0.614] corr(adp,nfp)=0.37 SD(nfp)=104 LOO-RMSE=104 | baseline prev3 LOO=96 const LOO=107
+new ADP 2024-01..          prev3=True  n= 34 coef=[40.344, 0.199, 0.554] corr(adp,nfp)=0.37 SD(nfp)=104 LOO-RMSE=98 | baseline prev3 LOO=96 const LOO=107
+
+incremental test on the NFP surprise (LOO RMSE, k):
+  ADP_fp(M) minus mean ADP_fp(M-1..M-3)            2012-04..2019-12 n= 90 slope=+0.342 corr=+0.22 LOO with=75.0 without=76.0
+  ADP_fp(M) minus mean ADP_fp(M-1..M-3)            2022-11..2026-10 n= 48 slope=-0.261 corr=-0.22 LOO with=98.4 without=98.9
+  ADP_fp(M) minus mean ADP_fp(M-1..M-3)            2024-01..2026-10 n= 34 slope=-0.180 corr=-0.10 LOO with=100.2 without=97.8
+  JOLTS hires change (M-1), current vintage        2012-04..2019-12 n= 93 slope=-0.065 corr=-0.12 LOO with=75.8 without=75.9
+  JOLTS hires change (M-1), current vintage        2022-11..2026-10 n= 48 slope=-0.026 corr=-0.05 LOO with=101.2 without=98.9
+  JOLTS hires change (M-1), current vintage        2024-01..2026-10 n= 34 slope=-0.094 corr=-0.20 LOO with=100.8 without=97.8
+  JOLTS openings change (M-1), current vintage     2012-04..2019-12 n= 93 slope=+0.035 corr=+0.10 LOO with=76.1 without=75.9
+  JOLTS openings change (M-1), current vintage     2022-11..2026-10 n= 48 slope=+0.082 corr=+0.28 LOO with=97.8 without=98.9
+  JOLTS openings change (M-1), current vintage     2024-01..2026-10 n= 34 slope=+0.029 corr=+0.10 LOO with=102.6 without=97.8
+  JOLTS layoffs change (M-1), current vintage      2012-04..2019-12 n= 93 slope=+0.038 corr=+0.05 LOO with=76.6 without=75.9
+  JOLTS layoffs change (M-1), current vintage      2022-11..2026-10 n= 48 slope=-0.034 corr=-0.05 LOO with=100.2 without=98.9
+  JOLTS layoffs change (M-1), current vintage      2024-01..2026-10 n= 34 slope=-0.043 corr=-0.06 LOO with=99.5 without=97.8
+  initial claims ref-week change, current vintage  2012-04..2019-12 n= 93 slope=-0.964 corr=-0.20 LOO with=75.2 without=75.9
+  initial claims ref-week change, current vintage  2022-11..2026-10 n= 48 slope=-1.400 corr=-0.21 LOO with=99.6 without=98.9
+  initial claims ref-week change, current vintage  2024-01..2026-10 n= 34 slope=-0.941 corr=-0.13 LOO with=102.6 without=97.8
+
+DECISION MODEL pooled: NFP_fp = 61.2 + 0.211*ADP_fp + 0.460*prev3, n=141 (2012:04..2026:10), LOO SD 79.7k (same sample without ADP: 80.2k)
+DECISION MODEL recent: NFP_fp = 40.3 + 0.199*ADP_fp + 0.554*prev3, n=34 (2024:01..2026:10), LOO SD 98.3k (same sample without ADP: 95.8k)
+prev3 for 2026-11 = mean of first prints ['2026:08', '2026:09', '2026:10'] [162, 29, 165] = 118.7k
+pooled LOO residual deciles: [-96, -61, -34, -18, 4, 20, 37, 64, 92]
+
+empirical P(NFP_fp>=90 | ADP_fp bin):
+  since 2012:04 [('[-1e+09,0)', 4, 3, 0.75), ('[0,50)', 7, 3, 0.43), ('[50,100)', 11, 7, 0.64), ('[100,150)', 28, 25, 0.89), ('[150,200)', 46, 42, 0.91), ('[200,1e+09)', 52, 50, 0.96)]
+  since 2022:11 [('[-1e+09,0)', 3, 2, 0.67), ('[0,50)', 6, 3, 0.5), ('[50,100)', 10, 6, 0.6), ('[100,150)', 14, 13, 0.93), ('[150,200)', 8, 8, 1.0), ('[200,1e+09)', 7, 6, 0.86)]
+  since 2024:01 [('[-1e+09,0)', 3, 2, 0.67), ('[0,50)', 6, 3, 0.5), ('[50,100)', 9, 5, 0.56), ('[100,150)', 9, 8, 0.89), ('[150,200)', 6, 6, 1.0), ('[200,1e+09)', 1, 0, 0.0)]
+
+ADP  -200k -> pooled mean   73.6k P 0.42/0.42 | recent mean   66.3k P 0.41  DO NOT SEND
+ADP  -180k -> pooled mean   77.9k P 0.44/0.46 | recent mean   70.3k P 0.42  DO NOT SEND
+ADP  -160k -> pooled mean   82.1k P 0.46/0.48 | recent mean   74.3k P 0.44  DO NOT SEND
+ADP  -140k -> pooled mean   86.3k P 0.48/0.51 | recent mean   78.3k P 0.45  DO NOT SEND
+ADP  -120k -> pooled mean   90.5k P 0.51/0.52 | recent mean   82.2k P 0.47  DO NOT SEND
+ADP  -100k -> pooled mean   94.7k P 0.53/0.54 | recent mean   86.2k P 0.49  DO NOT SEND
+ADP   -80k -> pooled mean   98.9k P 0.55/0.55 | recent mean   90.2k P 0.50  DO NOT SEND
+ADP   -60k -> pooled mean  103.2k P 0.57/0.57 | recent mean   94.2k P 0.52  DO NOT SEND
+ADP   -40k -> pooled mean  107.4k P 0.59/0.60 | recent mean   98.1k P 0.53  DO NOT SEND
+ADP   -20k -> pooled mean  111.6k P 0.61/0.62 | recent mean  102.1k P 0.55  DO NOT SEND
+ADP     0k -> pooled mean  115.8k P 0.63/0.65 | recent mean  106.1k P 0.57  DO NOT SEND
+ADP    20k -> pooled mean  120.0k P 0.65/0.66 | recent mean  110.0k P 0.58  DO NOT SEND
+ADP    40k -> pooled mean  124.2k P 0.67/0.70 | recent mean  114.0k P 0.60  DO NOT SEND
+ADP    60k -> pooled mean  128.5k P 0.69/0.74 | recent mean  118.0k P 0.61  DO NOT SEND
+ADP    80k -> pooled mean  132.7k P 0.71/0.76 | recent mean  122.0k P 0.63  DO NOT SEND
+ADP   100k -> pooled mean  136.9k P 0.72/0.78 | recent mean  125.9k P 0.64  DO NOT SEND
+ADP   120k -> pooled mean  141.1k P 0.74/0.78 | recent mean  129.9k P 0.66  DO NOT SEND
+ADP   140k -> pooled mean  145.3k P 0.76/0.79 | recent mean  133.9k P 0.67  DO NOT SEND
+ADP   160k -> pooled mean  149.5k P 0.77/0.80 | recent mean  137.8k P 0.69  DO NOT SEND
+ADP   180k -> pooled mean  153.8k P 0.79/0.82 | recent mean  141.8k P 0.70  SEND YES
+ADP   200k -> pooled mean  158.0k P 0.80/0.84 | recent mean  145.8k P 0.72  SEND YES
+ADP   220k -> pooled mean  162.2k P 0.82/0.86 | recent mean  149.8k P 0.73  SEND YES
+ADP   240k -> pooled mean  166.4k P 0.83/0.87 | recent mean  153.7k P 0.74  SEND YES
+ADP   260k -> pooled mean  170.6k P 0.85/0.87 | recent mean  157.7k P 0.76  SEND YES
+ADP   280k -> pooled mean  174.8k P 0.86/0.89 | recent mean  161.7k P 0.77  SEND YES
+ADP   300k -> pooled mean  179.1k P 0.87/0.89 | recent mean  165.6k P 0.78  SEND YES

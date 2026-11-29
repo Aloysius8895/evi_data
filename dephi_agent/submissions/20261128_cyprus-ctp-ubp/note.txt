@@ -1,0 +1,11 @@
+1) Fact: Using YSK's own district records, CTP's voters are concentrated in Lefkosa, so a D'Hondt allocation with the 2026 district seat counts gives CTP strictly more seats than UBP only when CTP leads UBP by about 1.5 points or more among voters; at leads of 0.5-1.0 points the model gives a 23-23 tie. At the last legally publishable poll lead (Gezici, fieldwork 12-17 Nov 2026, CTP 38.8% vs UBP 36.4%, lead 2.4) the allocation is CTP 24, UBP 21 or 22.
+
+2) Sources (YSK, ysk.gov.ct.tr):
+- 2026 seats per district, YSK Duyuru No 8, 10 Oct 2026: Lefkosa 16, Gazimagusa 12, Girne 12, Iskele 5, Guzelyurt 3, Lefke 2 (2022: Gazimagusa 13, Girne 11).
+- 19 Oct 2025 presidential district tables (YSK 39A): Erhurman (CTP) minus Tatar lead by district: Lefkosa +39.0, Girne +27.2, Guzelyurt +26.0, Lefke +25.5, Gazimagusa +20.7, Iskele +3.3 points.
+- 23 Jan 2022 Assembly district tables (YSK 39C), party vote units by district.
+- YSK Duyuru No 25, 18 Nov 2026: under Law 5/1976 art. 65(3), no poll may be published after 21 Nov 2026.
+
+3) Relevance: the market resolves Yes only if YSK's seat totals show CTP strictly above UBP; a tie resolves No. The computation converts the vote lead into the seat condition. The last legally publishable poll (Gezici, published 21 Nov 2026, kibrispostasi.com/c35-KIBRIS_HABERLERI/n620562) shows a 2.4-point CTP lead, above the computed 1.5-point break-even, which points toward Yes; the margin over break-even (0.9 points) is inside that poll's stated +/-2.5 error.
+
+4) Working: (a) Check: the same code with 2022 votes and 2022 seats reproduces the 2022 result exactly (UBP 24, CTP 18, DP 3, HP 3, YDP 2). (b) CTP-vs-UBP split per district = national log-odds + the district's 2025 Erhurman/Tatar log-odds deviation; other parties keep 2022 district shares scaled to the Gezici national levels; weights = 2025 valid ballots; 5% national threshold; D'Hondt per district. (c) Results by CTP-UBP voter lead: 0.0 -> 22-24; +0.5 and +1.0 -> 23-23; +1.5 and +2.0 -> 24-22; +2.5 to +5.0 -> 24-21; +5.5 or more -> 25-20. With 2022 party geography instead, any lead above 0 gives CTP 25 vs UBP 20-21. Full inputs and outputs, each row with its source, are in the attached CSV.

@@ -1,0 +1,43 @@
+== data
+TurkStat food months parsed: 82 ((2020, 1)..(2026, 10)); Türk-İş months with stated m/m: 79 since 2020; paired 2020-01..2026-10: 79
+headline in CBRT PDF Table 1 vs CBRT Consumer Prices page, mismatches: none
+
+== (a) TurkStat food m/m = a + b * Türk-İş m/m
+2020-01..2026-10 (excl. 2021-12)       n= 78 a=+1.520 b=+0.442 (t=+4.25) resid SD=2.477 R2=0.192
+2022-01..2026-10 [MAIN]                n= 58 a=+1.857 b=+0.411 (t=+3.33) resid SD=2.716 R2=0.166
+2024-01..2026-10                       n= 34 a=+1.379 b=+0.398 (t=+2.03) resid SD=2.247 R2=0.114
+2026-01..2026-10                       n= 10 a=-0.022 b=+1.018 (t=+2.03) resid SD=2.344 R2=0.339
+Novembers 2020-2025                    n=  6 a=+5.070 b=-0.536 (t=-0.91) resid SD=2.333 R2=0.173
+lag: food_t on TK_(t-1), 2022-01..     n= 58 a=+2.233 b=+0.284 (t=+3.18) resid SD=2.736 R2=0.153
+rolling OOS 2024-01..2026-10, fit from (2020, 1): n=34 RMSE=2.240 (past-mean benchmark 2.432), mean error -0.419
+rolling OOS 2024-01..2026-10, fit from (2022, 1): n=34 RMSE=2.415 (past-mean benchmark 2.777), mean error -0.983
+[MAIN, used for decisions] food_t = a + b*TK_t + c*food_(t-1), 2022-01..2026-10: n=58 a=+1.271 b=+0.266 (t=+2.11) c=+0.313 (t=+2.86) resid SD=2.557 R2=0.273
+rolling OOS 2024-01..2026-10, fit from (2020, 1): n=34 RMSE two-var 2.097, TK only 2.240, previous-month TurkStat food only 2.186
+rolling OOS 2024-01..2026-10, fit from (2022, 1): n=34 RMSE two-var 2.203, TK only 2.415, previous-month TurkStat food only 2.340
+
+November pairs (TK, TurkStat food, TurkStat headline):
+  2020 1.39 4.16 2.3
+  2021 3.18 3.92 3.51
+  2022 4.87 5.75 2.88
+  2023 2.49 2.78 3.28
+  2024 0.64 5.1 2.24
+  2025 4.98 -0.69 0.87
+October 2026: 0.59 3.5 2.58
+
+== (b) headline: H = S + w*b*(x - x_ref) + u;  S = 1.09  w = 0.2443  refs: {'median TK 2025-11..2026-10': 1.68, 'median TK Novembers 2022-2025': 3.68}
+break-even reading per variant (x where mean H = 1.045):
+  median TK 2025-11..2026-10: x = 0.99
+  median TK Novembers 2022-2025: x = 2.99
+
+grid: no SEND NO cell ; no SEND YES cell
+  beyond the grid: first SEND YES reading = 6.25
+  beyond the grid: first SEND NO reading = -2.3
+  Türk-İş m/m 2022-01..2026-10: n=58 min 0.05 max 13.0; share in SEND NO zone: 0.00 (<= -2.3); share >= 6.25: 0.19
+  x=-1.00: P range 0.229..0.407 -> DO NOT SEND
+  x=0.00: P range 0.289..0.453 -> DO NOT SEND
+  x=0.60: P range 0.328..0.482 -> DO NOT SEND
+  x=1.00: P range 0.356..0.501 -> DO NOT SEND
+  x=2.00: P range 0.427..0.575 -> DO NOT SEND
+  x=3.00: P range 0.501..0.646 -> DO NOT SEND
+  x=4.00: P range 0.548..0.712 -> DO NOT SEND
+  x=5.00: P range 0.594..0.772 -> DO NOT SEND

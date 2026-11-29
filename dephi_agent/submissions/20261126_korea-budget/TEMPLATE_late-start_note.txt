@@ -1,0 +1,22 @@
+1) Fact
+The National Assembly's plenary-schedule open API (service nekcaiymatialqlxr), read {READ_UTC} UTC, gives {NEW_TIME} KST as the start of plenary sitting 제439-15차 on 2026-12-02. Until {PREV_READ_UTC} UTC the same row gave 14:00. {BUDGET_SENTENCE} A {NEW_TIME} start leaves {MARGIN} before 23:59 KST. Six past sittings with the budget on the order of business were called for 2 December at 20:00 or later (2015, 2016, 2017, 2020, 2021, 2025), and two of them (2020, 2025) reached the budget vote before 23:59. With the seven lags recorded in the minutes, a {NEW_TIME} start ends before 23:59 in {K} of 7 cases.
+
+2) Source
+- National Assembly Secretariat, open API "본회의 일정": https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&UNIT_CD=100022&MEETTING_DATE=2026-12-02 (the server returns HTTP 400 to curl's default User-Agent and the JSON to a browser User-Agent; the response read at {READ_UTC} UTC is copied unchanged in the attached file, Part A). Row: MEETTING_DATE "2026-12-02", MEETTING_TIME "{NEW_TIME}", TITLE "제439-15차(의사일정)". The full schedule responses read at {PREV_READ_UTC} UTC (MEETTING_TIME "14:00") and at {CHANGE_READ_UTC} UTC (MEETTING_TIME "{NEW_TIME}") are copied unchanged in Part C.
+- Past sittings: official plenary minutes (국회본회의 회의록), record.assembly.go.kr, read 2026-11-26 and 2026-11-27. Ids, front-page start times and time stamps are in the attached file, Part B.
+
+3) Relevance and direction
+No wins if no plenary vote approving the 2027 budget occurs at or before 2026-12-02T14:59Z (23:59 KST on 2 Dec). The clock time of the vote decides, not the date of the sitting. The record moves the only sitting listed for 2 December from 14:00 to {NEW_TIME}. This points to No.
+
+4) Working
+Lag = start time on the minutes' front page -> first time stamp after the budget vote. The front-page time is the last time announced for the sitting.
+2014 (id 38908): 17:00 -> 22:24 = 5 h 24 min
+2015 (ids 40074, 40075): 20:00 -> 01:00 on 3 Dec = 5 h 00 min (opened 23:10, adjourned 23:59, new sitting 00:06, budget called 00:18)
+2016 (ids 41876, 41877): 22:00 -> 04:09 on 3 Dec = 6 h 09 min (adjourned 23:33, new sitting 03:25)
+2017 (ids 42691, 42693): 21:00 -> 00:44 on 6 Dec = 75 h 44 min (budget called 21:33, suspended 21:48, not resumed)
+2020 (id 45563): 20:00 -> 20:49 = 0 h 49 min
+2021 (ids 46397, 46398): 20:00 -> 09:45 on 3 Dec = 13 h 45 min (suspended 22:01, not resumed)
+2025 (id 55912): 20:30 -> 23:52 = 3 h 22 min (budget called 23:29)
+{NEW_TIME} + lag is at or before 23:59 for {K} of 7 ({K_YEARS}) and after it for {FAIL_YEARS}.
+Called for 20:00 or later: 2015, 2016, 2017, 2020, 2021, 2025 = 6 sittings. Voted before 23:59: 2020 and 2025 = 2 of 6. In 2025 the vote fell between 23:29 and 23:52, 7 to 30 minutes before 23:59.
+Limit: the API time of a future sitting can still change.

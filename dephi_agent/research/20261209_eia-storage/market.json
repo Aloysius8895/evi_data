@@ -1,0 +1,26 @@
+{
+ "address": "0x1340f8f42377054932a7f9ffd5d1d590a5992567",
+ "question": "Will EIA's weekly gas storage report on Dec 10, 2026 show a Lower 48 net withdrawal of ≥50 Bcf for the week ending Dec 4?",
+ "delphiUrl": "https://delphi.fyi/market/45e0c08f-ba90-4800-8a66-ff47c803de26",
+ "category": "weather_energy_crops",
+ "marketTier": "A",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.389646,
+  "no": 0.610354
+ },
+ "closesAt": "2026-12-10T14:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the EIA Weekly Natural Gas Storage Report released on 2026-12-10 (covering the week ending December 4, 2026) reports a Lower 48 net withdrawal of 50 Bcf or greater, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n- \"No\": Wins if the same EIA Weekly Natural Gas Storage Report reports a Lower 48 net change that is a net withdrawal of less than 50 Bcf, a net injection of any amount, or zero change, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n\nClarifications:\n- \"Net withdrawal\" refers to the week-over-week decrease in Lower 48 working gas in underground storage (in Bcf) as reported in the EIA Weekly Natural Gas Storage Report for the week ending December 4, 2026. A net withdrawal of ≥50 Bcf means the reported figure is a decrease of at least 50 Bcf. A net injection (increase) or a withdrawal smaller than 50 Bcf resolves \"No\".",
+ "dataSources": [
+  "https://ir.eia.gov/ngs/ngs.html",
+  "https://www.eia.gov/naturalgas/storage/"
+ ],
+ "settled": null,
+ "categoryLabel": "Weather, energy and crops"
+}

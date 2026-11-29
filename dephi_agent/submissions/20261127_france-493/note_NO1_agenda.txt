@@ -1,0 +1,14 @@
+[TEMPLATE - rule R1a-1 only (notes.md). Fill every <...>, delete this line and every [..] line. Exactly 3 items: this note + link https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf + file feuille_verte_excerpt_<stamp>.pdf written by monitor.py (page 1 header + pages for 7-11 Dec and the first PLFSS day). No other links. Do not name the PDF author.]
+Fact: The Assemblée nationale sitting agenda set by the Conférence des présidents of <mardi 1er décembre 2026> (feuille verte, PDF CreationDate <YYYY-MM-DD HH:MM> Paris, read <YYYY-MM-DD HH:MM> UTC) first schedules the 2027 PLFSS new reading on <lundi 14 décembre 2026>; its sittings of 7 to 11 December 2026 list no PLFSS item.
+
+Source: Assemblée nationale, "Ordre du jour de l'Assemblée nationale (Conférence des présidents du <mardi 1er décembre 2026>)", feuille verte (linked; excerpt attached: header page and the pages for 7-<14> December). The bill was rejected by the Assemblée at first reading on 23 Oct 2026 (T.A. n° 358, assemblee-nationale.fr dossier PLFSS_2027); senat.fr records the joint committee as "Commission mixte paritaire (désaccord)", report n° 194 (2026-2027, Senate numbering), 26 Nov 2026.
+
+Relevance and direction: Article 49 al. 3 of the Constitution: "Le Premier ministre peut, après délibération du conseil des ministres, engager la responsabilité du Gouvernement devant l'Assemblée nationale sur le vote d'un projet de loi de finances ou de financement de la sécurité sociale" ("may, after deliberation of the Council of Ministers, engage the Government's responsibility before the National Assembly on the vote of a finance or social security financing bill"). Yes needs that invocation on the 2027 PLFSS by 11 Dec 2026 23:59 UTC. The agenda's first Assembly sitting on the bill is <14 Dec>, after that time. Points to No.
+
+Working (agenda items as printed, 7-11 Dec 2026):
+- Lundi 7: "<French items>" (<English: ...>)
+- Mardi 8: "<French items>" (<English: ...>)
+- Mercredi 9: "<French items>" (<English: ...>)
+- Jeudi 10: "<French items>" (<English: ...>)
+- Vendredi 11: "<French items>" (<English: ...>)
+- <Lundi 14>: "<Nlle lect. Pt financement de la sécurité sociale pour 2027 ...>" (<English: new reading of the 2027 social security financing bill>)

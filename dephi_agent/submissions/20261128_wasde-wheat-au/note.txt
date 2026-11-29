@@ -1,0 +1,13 @@
+USDA's December WASDE raised Australia's wheat production above its own November figure in 6 of the last 10 years (2016-2025), and in both years in which it had already raised Australia in November: 2022 (Nov +1.5, then Dec +2.1 Mt) and 2025 (Nov +1.5, then Dec +1.0 Mt). The November 2026 WASDE (WASDE-677, released 2026-11-10, read 2026-11-28 00:29 UTC) raised Australia 2026/27 from 31.00 to 32.50 Mt, which is exactly this market's threshold.
+
+Source: USDA WASDE text files on the USDA ESMIS archive, table "World Wheat Supply and Use (Cont'd)", p.19 of each December report, which prints the November and December projections for Australia on adjacent lines. WASDE-677: https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt (lines "Australia / Oct 6.36 31.00 ... / Nov 6.57 32.50 ..."). The ten December files are listed with URLs in the attached CSV.
+
+Relevance: Yes requires the 2026-12-10 WASDE (WASDE-678) to state Australia's 2026/27 wheat production strictly above 32.5 Mt. Because November already prints 32.50, the market resolves Yes on any upward December revision and No on an unchanged or lower figure. The record points to Yes.
+
+Working (December minus November, Mt, computed from the files):
+2016/17 28.3 to 33.0 (+4.7); 2017/18 21.5 to 21.5 (0); 2018/19 17.5 to 17.0 (-0.5); 2019/20 17.2 to 16.1 (-1.1); 2020/21 28.5 to 30.0 (+1.5); 2021/22 31.5 to 34.0 (+2.5); 2022/23 34.5 to 36.6 (+2.1); 2023/24 24.5 to 25.5 (+1.0); 2024/25 32.0 to 32.0 (0); 2025/26 36.0 to 37.0 (+1.0).
+Raised 6, unchanged 2, cut 2. Years with a November increase over October: 2022/23 and 2025/26, both followed by a December increase. The two cuts came in 2018 and 2019, when November had already been cut from October (-1.0 and -0.8).
+
+Context from USDA's World Agricultural Production circular WAP 11-26 (pp.1-2, https://apps.fas.usda.gov/PSDOnline/Circulars/2026/11/production.pdf): the November increase was a yield change (2.95 t/ha, harvested area unchanged at 11.0 Mha), with crops "mostly in excellent condition as reported by industry sources and observed by FAS/Canberra and FAS/Washington on a recent crop assessment tour"; "harvest began in October and will continue through December."
+
+Limitation: ten years is a small sample. The ABARES December crop report is scheduled for 2026-12-01, before the December WASDE.

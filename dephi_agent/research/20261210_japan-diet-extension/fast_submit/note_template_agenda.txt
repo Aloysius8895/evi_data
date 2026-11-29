@@ -1,0 +1,7 @@
+The House of Representatives {body_en} agreed on {date_en} that the {sess} Diet session should be extended by {days} days, from {start_en} to {new_end_en}. The House Gazette ({record_en}) reads: "{quote_ja}" (translation: {quote_en}).
+
+Source: House of Representatives, {record_en} ({record_ja}), {link}. Read {read_utc} UTC; HTTP Last-Modified {last_modified}. {plenary_status}
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the {sess} session beyond {sched_close_en}, voted after {win_open} UTC and at or before {win_close} UTC. House of Representatives Rules arts. 20-21 have the House decide an extension after the Speaker consults the standing committee chairs; {step_line}, dated {date_en}, and the proposed closing date {new_end_en} is after {sched_close_en}. It points to Yes.
+
+Calculation: scheduled close {sched_close_iso} (convened {convened_iso}, {orig_days} days). Proposed: {start_en} + {days} days - 1 = {new_end_en}.

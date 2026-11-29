@@ -1,0 +1,7 @@
+Fact and date: The Assemblée nationale legislative file for the projet de loi de financement de la sécurité sociale pour {year} lists "Engagement de responsabilité du Gouvernement (Art.49.3)" dated {date_fr} ({date_iso}, Paris date). The entry for the text on which the Government engaged its responsibility carries "{online_fr}" ({online_utc} UTC). Read {read_time} UTC.
+
+Source: Assemblée nationale, dossier législatif: {url}. Original text, quoted: "{entry}" / "{date_fr}" / "{texte}". English: the Government engaged its responsibility before the National Assembly under Article 49, paragraph 3, of the Constitution on the text described in the entry.
+
+Relevance to the resolution criteria: Yes requires the French Prime Minister to formally invoke Article 49, alinéa 3 of the Constitution on the PLFSS for {year} strictly after {win_start} and at or before {win_end}, as confirmed by an official announcement at the National Assembly or by the Prime Minister's office; any part of the PLFSS qualifies. This entry is in the National Assembly's own file for that bill. This points to Yes.
+
+Calculation: {date_iso} is after {win_start} and before {win_end}. Engagements on this bill dated inside that window: {count}.

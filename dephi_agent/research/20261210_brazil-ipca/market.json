@@ -1,0 +1,27 @@
+{
+ "address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+ "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+ "delphiUrl": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+ "category": "official_statistics",
+ "marketTier": "A",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.364197,
+  "no": 0.635803
+ },
+ "closesAt": "2026-12-11T11:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of 0.35% or higher when expressed to two decimal places.\n- \"No, below 0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) below 0.35% when expressed to two decimal places.\n\nClarifications:\n- The monthly change figure is the headline variação mensal (%) for Brazil as a whole, rounded to two decimal places, as stated in IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026). If IBGE publishes a corrected figure before 2026-12-11T19:00:00.000Z, the corrected figure applies.",
+ "dataSources": [
+  "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
+  "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
+  "https://www.ibge.gov.br/en/indicators.html"
+ ],
+ "settled": null,
+ "categoryLabel": "Official statistics"
+}

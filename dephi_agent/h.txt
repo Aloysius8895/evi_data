@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Cache-Control: private
+Content-Length: 101010
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+Set-Cookie: ASP.NET_SessionId=hu3cpvwbhandvhzp3klowdc2; path=/; HttpOnly; SameSite=Lax
+X-AspNet-Version: 4.0.30319
+Request-Context: appId=cid-v1:251bb513-a0f0-489e-917e-ad04f4414f2e
+Access-Control-Expose-Headers: Request-Context
+X-Powered-By: C_ASP.net_pro51
+X-UA-Compatible: IE=Edge
+Date: Fri, 27 Nov 2026 06:00:43 GMT
+Set-Cookie: BIGipServerLB_NuevoPortal=795136522.20480.0000; expires=Fri, 27-Nov-2026 06:20:44 GMT; path=/; Httponly; Secure
+

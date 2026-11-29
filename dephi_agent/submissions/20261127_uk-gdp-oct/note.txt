@@ -1,0 +1,16 @@
+SMMT's "UK New Vehicle Manufacturing October 2026" release (published 2026-11-27 00:01 UTC, read 08:05 UTC) gives 64,141 cars and commercial vehicles built in October 2026 (61,746 cars, 2,395 CVs), not seasonally adjusted. Converted with ONS's own October seasonal factors for this series, that is a seasonally adjusted fall of about 15.6% from September 2026, which maps to roughly -0.02 pp of October GDP through motor-vehicle manufacturing (SIC C29).
+
+Sources:
+- SMMT release, table "Total vehicle manufacturing", row Production: Oct-25 61,223, Oct-26 64,141, +4.8%. https://www.smmt.co.uk/car-production-up-again-but-road-to-recovery-fragile/ (RSS copy attached in the CSV source column).
+- ONS "UK new vehicle registrations and production" dataset, Table 3 (published 2026-11-12): SMMT production NSA and the ONS seasonally adjusted series; September 2026 all vehicles SA = 65,740. https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/uknewvehicleregistrationsandproduction/2026/smmtvehicleregandproddataset121126.xlsx
+- ONS monthly GDP low-level aggregates, SA CVM (published 2026-11-12), for C29 and total GVA.
+
+Resolution: the market resolves Yes if the ONS first estimate of October 2026 GDP month-on-month growth is >=0.1% (one decimal, so unrounded >=0.05%). This fact points to No: it is a negative contribution from one industry, released after the market opened.
+
+Calculation (all inputs in the attached CSV):
+1. October seasonal factor = NSA / SA in ONS Table 3: 2022 1.148, 2023 1.115, 2024 1.207 (2025 = 1.339 left out: JLR cyber-attack month). Mean 1.157.
+2. October 2026 SA = 64,141 / 1.157 = 55,453 (range 53,141-57,526). Change vs September SA 65,740 = -15.6% (range -19.2% to -12.5%).
+3. Regression of ONS C29 SA MoM on SMMT SA production MoM, 2019-2026 excluding 2020-21, n=68, corr 0.57: C29 = 0.075 + 0.335 x. At -15.6%: C29 = -5.2% (range -6.4% to -4.1%).
+4. C29 share of GVA, September 2026 = 0.470%. Contribution = -5.2% x 0.00470 = -0.024 pp (range -0.030 to -0.019).
+5. History, May 2018 to September 2026 excluding 2020-21 and Jan-Mar 2022: in the 11 months where SMMT SA production fell 10% or more, the GDP first estimate was >=0.1% in 5 (45%); across all 65 months with data, 34 (52%).
+Limits: ONS will re-estimate seasonal factors when it adds October; C29 also includes parts and trailers that SMMT does not count.

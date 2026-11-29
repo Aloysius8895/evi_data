@@ -1,0 +1,119 @@
+check: months = 254 deposit days = 5311
+sanity: corr(cal y/y, sum of 12 NFP first prints) = +0.15 (n=159)
+robustness: acc_wk pooled, |acc|<10pp: n=117 corr=-0.05
+robustness: acc_wk2 pooled, |acc|<10pp: n=113 corr=+0.09
+
+Signal levels, last 16 months (y/y %, n deposit days):
+  2025:08 n=21 sum=   261737 cal= +5.87 day=+10.91 wk=+15.95 wk2=+16.03
+  2025:09 n=21 sum=   279333 cal= +5.34 day= +0.32 wk= -2.35 wk2= +8.62
+  2025:10 n=22 sum=   268150 cal= +5.49 day= +5.49 wk= +3.60 wk2= +6.78
+  2025:11 n=18 sum=   262192 cal= +0.83 day= +6.44 wk=+11.81 wk2=+18.74
+  2025:12 n=22 sum=   348017 cal= +5.19 day= +0.41 wk= +5.19 wk2= +6.77
+  2026:01 n=20 sum=   298533 cal= +0.81 day= +5.85 wk=+16.53 wk2=+15.73
+  2026:02 n=19 sum=   305418 cal= +4.71 day= +4.71 wk= +4.71 wk2=+11.37
+  2026:03 n=22 sum=   378625 cal= +6.17 day= +1.34 wk= -0.36 wk2=+13.50
+  2026:04 n=22 sum=   285843 cal= +4.60 day= +4.60 wk= +4.42 wk2= +8.17
+  2026:05 n=20 sum=   275400 cal= +4.70 day= +9.94 wk=+15.13 wk2=+22.61
+  2026:06 n=21 sum=   291922 cal= +2.50 day= -2.38 wk= -4.68 wk2= +0.41
+  2026:07 n=23 sum=   279929 cal= +6.52 day= +1.89 wk= +3.96 wk2=+11.13
+  2026:08 n=21 sum=   293897 cal=+12.29 day=+12.29 wk=+25.69 wk2=+37.60
+  2026:09 n=21 sum=   276291 cal= -1.09 day= -1.09 wk=-10.48 wk2= -8.33
+  2026:10 n=21 sum=   273335 cal= +1.93 day= +6.79 wk=+14.43 wk2=+12.26
+  2026:11 n=16 sum=   251780 cal= -3.97 day= +8.03 wk= +8.88 wk2=+23.03
+
+Incremental test: target = NFP_fp(M) - mean NFP_fp(M-1..M-3); LOO RMSE (k) with vs without predictor
+  acc_cal  2010-01..2019-12                         n=120 slope=  -0.7k/pp corr=-0.04 LOO with= 102.6 without= 101.7
+  acc_cal  2022-04..2025-12 (both yrs same table)   n= 39 slope=  +2.2k/pp corr=+0.12 LOO with= 107.0 without= 105.9
+  acc_cal  pooled                                   n=159 slope=  +0.2k/pp corr=+0.01 LOO with= 103.0 without= 102.4
+  acc_cal  pooled, Apr-Dec only                     n=122 slope=  +0.5k/pp corr=+0.02 LOO with= 101.8 without= 101.1
+  acc_day  2010-01..2019-12                         n=120 slope=  -0.1k/pp corr=-0.00 LOO with= 102.6 without= 101.7
+  acc_day  2022-04..2025-12 (both yrs same table)   n= 39 slope=  +5.2k/pp corr=+0.28 LOO with= 103.1 without= 105.9
+  acc_day  pooled                                   n=159 slope=  +1.5k/pp corr=+0.08 LOO with= 102.7 without= 102.4
+  acc_day  pooled, Apr-Dec only                     n=122 slope=  +2.5k/pp corr=+0.13 LOO with= 101.0 without= 101.1
+  acc_wk   2010-01..2019-12                         n=120 slope=  +1.6k/pp corr=+0.14 LOO with= 101.5 without= 101.7
+  acc_wk   2022-04..2025-12 (both yrs same table)   n= 39 slope=  +5.1k/pp corr=+0.42 LOO with=  98.9 without= 105.9
+  acc_wk   pooled                                   n=159 slope=  +2.4k/pp corr=+0.21 LOO with= 100.8 without= 102.4
+  acc_wk   pooled, Apr-Dec only                     n=122 slope=  +2.8k/pp corr=+0.24 LOO with=  98.8 without= 101.1
+  acc_wk2  2010-01..2019-12                         n=120 slope=  +1.6k/pp corr=+0.13 LOO with= 101.7 without= 101.7
+  acc_wk2  2022-04..2025-12 (both yrs same table)   n= 27 slope=  +1.0k/pp corr=+0.11 LOO with= 119.5 without= 116.8
+  acc_wk2  pooled                                   n=147 slope=  +1.4k/pp corr=+0.12 LOO with= 104.0 without= 104.1
+  acc_wk2  pooled, Apr-Dec only                     n=113 slope=  +2.0k/pp corr=+0.18 LOO with= 101.2 without= 102.1
+  d1_wk    2010-01..2019-12                         n=120 slope=  +1.1k/pp corr=+0.14 LOO with= 101.1 without= 101.7
+  d1_wk    2022-04..2025-12 (both yrs same table)   n= 39 slope=  +2.6k/pp corr=+0.32 LOO with= 102.3 without= 105.9
+  d1_wk    pooled                                   n=159 slope=  +1.5k/pp corr=+0.19 LOO with= 101.0 without= 102.4
+  d1_wk    pooled, Apr-Dec only                     n=122 slope=  +1.7k/pp corr=+0.22 LOO with=  99.1 without= 101.1
+  wk       2010-01..2019-12                         n=120 slope=  +0.5k/pp corr=+0.04 LOO with= 102.3 without= 101.7
+  wk       2022-04..2025-12 (both yrs same table)   n= 39 slope=  +5.3k/pp corr=+0.39 LOO with= 100.5 without= 105.9
+  wk       pooled                                   n=159 slope=  +1.5k/pp corr=+0.12 LOO with= 102.2 without= 102.4
+  wk       pooled, Apr-Dec only                     n=122 slope=  +2.1k/pp corr=+0.17 LOO with= 100.3 without= 101.1
+
+November rows (acc_wk in pp; NFP first print k):
+  2007:11 wk= +5.16 acc_wk=-1.51 acc_wk2=  n/a prev3=  90.7 NFP_fp=    94 >=90:1
+  2008:11 wk=+17.19 acc_wk=+14.41 acc_wk2=+7.48 prev3=-161.0 NFP_fp=  -533 >=90:0
+  2009:11 wk=-14.58 acc_wk=-8.64 acc_wk2=-1.68 prev3=-223.0 NFP_fp=   -11 >=90:0
+  2010:11 wk= +0.06 acc_wk=-6.47 acc_wk2=-8.94 prev3=   0.7 NFP_fp=    39 >=90:0
+  2011:11 wk= +0.21 acc_wk=+1.10 acc_wk2=+0.89 prev3=  61.0 NFP_fp=   120 >=90:1
+  2012:11 wk= +5.93 acc_wk=-0.07 acc_wk2=-0.43 prev3= 127.0 NFP_fp=   146 >=90:1
+  2013:11 wk=+24.73 acc_wk=+13.79 acc_wk2=+5.78 prev3= 173.7 NFP_fp=   203 >=90:1
+  2014:11 wk=+15.39 acc_wk=+9.28 acc_wk2=+18.92 prev3= 201.3 NFP_fp=   321 >=90:1
+  2015:11 wk= -2.72 acc_wk=-11.97 acc_wk2=-3.63 prev3= 195.3 NFP_fp=   211 >=90:1
+  2016:11 wk= +3.11 acc_wk=+1.06 acc_wk2=-3.75 prev3= 156.0 NFP_fp=   178 >=90:1
+  2017:11 wk= +6.63 acc_wk=+0.23 acc_wk2=+0.42 prev3= 128.0 NFP_fp=   228 >=90:1
+  2018:11 wk= -2.99 acc_wk=-1.69 acc_wk2=-0.14 prev3= 195.0 NFP_fp=   155 >=90:1
+  2019:11 wk=+17.76 acc_wk=+11.38 acc_wk2=+4.57 prev3= 131.3 NFP_fp=   266 >=90:1
+  2022:11 wk= +1.82 acc_wk=-0.78 acc_wk2=-0.71 prev3= 279.7 NFP_fp=   263 >=90:1
+  2023:11 wk=   n/a acc_wk=  n/a acc_wk2=  n/a prev3= 224.3 NFP_fp=   199 >=90:1
+  2024:11 wk=+12.69 acc_wk=+7.20 acc_wk2=  n/a prev3= 136.0 NFP_fp=   227 >=90:1
+  2025:11 wk=+11.81 acc_wk=+6.07 acc_wk2=+8.26 prev3=  12.0 NFP_fp=    64 >=90:0
+
+sign agreement acc_wk: 83/159 = 0.52
+   acc_wk low  tercile [-900.00,-3.10)pp n=53 mean surprise  -11.3k  share NFP_fp>=90: 0.81
+   acc_wk mid  tercile [-3.10,+3.03)pp n=53 mean surprise  -19.9k  share NFP_fp>=90: 0.74
+   acc_wk high tercile [+3.03,+900.00)pp n=53 mean surprise  +31.0k  share NFP_fp>=90: 0.89
+sign agreement acc_wk2: 87/147 = 0.59
+   acc_wk2 low  tercile [-900.00,-3.18)pp n=49 mean surprise   -9.6k  share NFP_fp>=90: 0.76
+   acc_wk2 mid  tercile [-3.18,+1.82)pp n=49 mean surprise   -6.2k  share NFP_fp>=90: 0.80
+   acc_wk2 high tercile [+1.82,+900.00)pp n=49 mean surprise  +18.6k  share NFP_fp>=90: 0.86
+
+DECISION MODEL (wk, pooled): NFP_fp = 69.3 + +2.13*acc_wk[pp] + 0.585*prev3 n=159 (2010:01..2026:10) LOO SD 93.5k (without DTS 94.8k); prev3(2026-11)=118.7k
+   acc -3.0pp -> mean  132.4k P(>=90k) normal 0.68 empirical 0.74
+   acc -2.0pp -> mean  134.5k P(>=90k) normal 0.68 empirical 0.75
+   acc -1.5pp -> mean  135.5k P(>=90k) normal 0.69 empirical 0.75
+   acc -1.0pp -> mean  136.6k P(>=90k) normal 0.69 empirical 0.76
+   acc -0.5pp -> mean  137.7k P(>=90k) normal 0.70 empirical 0.76
+   acc +0.0pp -> mean  138.7k P(>=90k) normal 0.70 empirical 0.76
+   acc +0.5pp -> mean  139.8k P(>=90k) normal 0.70 empirical 0.77
+   acc +1.0pp -> mean  140.9k P(>=90k) normal 0.71 empirical 0.77
+   acc +1.5pp -> mean  141.9k P(>=90k) normal 0.71 empirical 0.78
+   acc +2.0pp -> mean  143.0k P(>=90k) normal 0.72 empirical 0.78
+   acc +3.0pp -> mean  145.1k P(>=90k) normal 0.72 empirical 0.79
+   rule thresholds: SEND YES if acc >= 0.0pp ; SEND NO if acc <= Nonepp
+   historical share of months with acc >= 0.0: 0.491; acc <= None: 0.000; SD of acc 8.58pp
+DECISION MODEL (wk, 2022-04..2025-12 (both yrs same table)): NFP_fp = 26.0 + +4.76*acc_wk[pp] + 0.789*prev3 n=39 (2022:04..2026:10) LOO SD 96.4k (without DTS 102.2k); prev3(2026-11)=118.7k
+   acc -3.0pp -> mean  105.4k P(>=90k) normal 0.57 empirical 0.54
+   acc -2.0pp -> mean  110.1k P(>=90k) normal 0.58 empirical 0.56
+   acc -1.5pp -> mean  112.5k P(>=90k) normal 0.59 empirical 0.59
+   acc -1.0pp -> mean  114.9k P(>=90k) normal 0.60 empirical 0.62
+   acc -0.5pp -> mean  117.3k P(>=90k) normal 0.61 empirical 0.62
+   acc +0.0pp -> mean  119.6k P(>=90k) normal 0.62 empirical 0.64
+   acc +0.5pp -> mean  122.0k P(>=90k) normal 0.63 empirical 0.64
+   acc +1.0pp -> mean  124.4k P(>=90k) normal 0.64 empirical 0.67
+   acc +1.5pp -> mean  126.8k P(>=90k) normal 0.65 empirical 0.67
+   acc +2.0pp -> mean  129.2k P(>=90k) normal 0.66 empirical 0.67
+   acc +3.0pp -> mean  133.9k P(>=90k) normal 0.68 empirical 0.69
+   rule thresholds: SEND YES if acc >= 4.3pp ; SEND NO if acc <= -17.0pp
+   historical share of months with acc >= 4.3: 0.308; acc <= -17.0: 0.025; SD of acc 8.58pp
+DECISION MODEL (wk2, pooled): NFP_fp = 70.5 + +1.34*acc_wk2[pp] + 0.581*prev3 n=147 (2010:01..2026:10) LOO SD 96.1k (without DTS 96.4k); prev3(2026-11)=118.7k
+   acc -3.0pp -> mean  135.4k P(>=90k) normal 0.68 empirical 0.76
+   acc -2.0pp -> mean  136.7k P(>=90k) normal 0.69 empirical 0.77
+   acc -1.5pp -> mean  137.4k P(>=90k) normal 0.69 empirical 0.77
+   acc -1.0pp -> mean  138.1k P(>=90k) normal 0.69 empirical 0.77
+   acc -0.5pp -> mean  138.7k P(>=90k) normal 0.70 empirical 0.77
+   acc +0.0pp -> mean  139.4k P(>=90k) normal 0.70 empirical 0.78
+   acc +0.5pp -> mean  140.1k P(>=90k) normal 0.70 empirical 0.78
+   acc +1.0pp -> mean  140.8k P(>=90k) normal 0.70 empirical 0.78
+   acc +1.5pp -> mean  141.4k P(>=90k) normal 0.71 empirical 0.78
+   acc +2.0pp -> mean  142.1k P(>=90k) normal 0.71 empirical 0.78
+   acc +3.0pp -> mean  143.4k P(>=90k) normal 0.71 empirical 0.79
+   rule thresholds: SEND YES if acc >= 0.4pp ; SEND NO if acc <= Nonepp
+   historical share of months with acc >= 0.4: 0.463; acc <= None: 0.000; SD of acc 8.83pp

@@ -1,0 +1,25 @@
+{
+ "address": "0x04442be66b75030e192651cafc4aaf7426182164",
+ "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
+ "delphiUrl": "https://delphi.fyi/market/917a20da-d924-4c74-b2b1-1b000ef76982",
+ "category": "official_statistics",
+ "marketTier": "A",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.474726,
+  "no": 0.525274
+ },
+ "closesAt": "2026-12-03T20:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-03T00:00:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Philippine Statistics Authority (PSA) Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline (all-items, all-income households) year-on-year inflation rate for November 2026 at 7.8 percent or higher.\n- \"No\": Wins if the PSA Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline year-on-year inflation rate for November 2026 below 7.8 percent.\n\nClarifications:\n- The reference figure is the national headline (all-items, all income households) year-on-year CPI inflation rate (2018=100) for November 2026 as reported in the PSA's official Summary Inflation Report released on or around December 4, 2026; regional, bottom-30%, or core inflation figures are not used.",
+ "dataSources": [
+  "https://psa.gov.ph/price-indices/cpi-ir"
+ ],
+ "settled": null,
+ "categoryLabel": "Official statistics"
+}

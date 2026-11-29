@@ -1,0 +1,324 @@
+META,German CPI (VPI) November 2026 threshold working; all inputs read 2026-11-26 UTC; built by build_model.py
+META,CPI index: https://api.statistiken.bundesbank.de/rest/data/BBDP1/M.DE.N.VPI.C.A00000.I20.A?format=csv&lang=en (Destatis data; last update 2026-11-17)
+META,CPI sub-indices: https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Preismonitor/_Grafik/_Interaktiv/auto-verkehr.html?showChartData=1 and .../energie-wasser.html?showChartData=1 (value + 100 = index 2020=100)
+META,Weights: Waegungsschema 2020 https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Methoden/Downloads/waegungsschema-2020.pdf?__blob=publicationFile&v=3 ; Waegungsschema 2015 https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Methoden/Downloads/waegungsschema-2015.pdf?__blob=publicationFile&v=4 ; vpi142a
+META,"Weekly Oil Bulletin: https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx (sheet Prices with taxes, columns DE_price_with_tax_*)"
+META,"ADAC: presse.adac.de/meldungen/adac-ev/verkehr/ releases of 2026-11-02, -04, -11, -18, -25"
+META,"Destatis PR 392 (11 Nov 2026, corrected 17 Nov): 'Motor fuels | 30.46 | 175.4 | 28.9 | -5.5'; text 'motor fuels (-5.5%, including supergrade petrol: -5.8%; diesel: -5.1%)'"
+
+A_inputs,item,value,source
+A_inputs,CPI index 2025-10,123.0,Bundesbank BBDP1 series (Destatis)
+A_inputs,CPI index 2025-11,122.7,same; Destatis PR 447 table
+A_inputs,CPI index 2026-09,126.6,same
+A_inputs,CPI index 2026-10,126.5,same; Destatis PR 392 table
+A_inputs,CPI sub-index super 2026-09,178.6,Destatis Preismonitor (value+100)
+A_inputs,CPI sub-index diesel 2026-09,211.1,Destatis Preismonitor (value+100)
+A_inputs,CPI sub-index heizoel 2026-09,323.0,Destatis Preismonitor (value+100)
+A_inputs,CPI sub-index super 2026-10,168.3,Destatis Preismonitor (value+100)
+A_inputs,CPI sub-index diesel 2026-10,200.2,Destatis Preismonitor (value+100)
+A_inputs,CPI sub-index heizoel 2026-10,338.0,Destatis Preismonitor (value+100)
+A_inputs,2020 weights super+other / diesel / light heating oil / rest (per mille),23.54 / 6.92 / 1.7 / 967.84,Waegungsschema 2020; vpi142a
+A_inputs,effective weights Oct 2026 super / diesel / heating oil (%),3.132 / 1.095 / 0.454,weight x sub-index / (1000 x 126.5)
+A_inputs,check: motor fuels 30.46 x 175.4 / 126.5 (%),4.223,PR 392 row; equals super+diesel effective weights
+A_inputs,ADAC Oct avg E10 / diesel,2.114 / 2.261,ADAC 2026-11-02
+A_inputs,ADAC Sep avg implied E10 / diesel,2.266 / 2.386,ADAC 2026-11-02: Oct 15.2 ct / 12.5 ct below previous month
+A_inputs,ADAC reading 2026-11-04 E10 / diesel,2.041 / 2.26,ADAC 2026-11-04
+A_inputs,ADAC reading 2026-11-11 E10 / diesel,1.978 / 2.217,ADAC 2026-11-11
+A_inputs,ADAC reading 2026-11-18 E10 / diesel,1.938 / 2.181,ADAC 2026-11-18
+A_inputs,ADAC reading 2026-11-25 E10 / diesel,1.866 / 2.085,ADAC 2026-11-25
+
+B_wob_weekly_germany,monday,euro95_eur_per_1000l,diesel_eur_per_1000l,heating_oil_eur_per_1000l
+B_wob_weekly_germany,2026-09-07,2331.0,2328.0,1520.9
+B_wob_weekly_germany,2026-09-14,2357.0,2426.0,1683.0
+B_wob_weekly_germany,2026-09-21,2348.0,2457.0,1709.5
+B_wob_weekly_germany,2026-09-28,2345.0,2437.0,1697.4
+B_wob_weekly_germany,2026-10-05,2196.0,2254.0,1654.4
+B_wob_weekly_germany,2026-10-12,2214.0,2270.0,1698.1
+B_wob_weekly_germany,2026-10-19,2179.0,2266.0,1712.8
+B_wob_weekly_germany,2026-10-26,2167.0,2298.0,1750.1
+B_wob_weekly_germany,2026-11-02,2128.0,2282.0,1716.9
+B_wob_weekly_germany,2026-11-09,2067.0,2253.0,1690.9
+B_wob_weekly_germany,2026-11-16,2030.0,2215.0,1657.2
+B_wob_weekly_germany,2026-11-23,1964.0,2125.0,1549.7
+
+C_calibration,series,n_months,corr,mean(CPI_mm - WOB_mm),sd,max_abs
+C_calibration,super,81,0.986,-0.02,0.82,2.33
+C_calibration,diesel,81,0.988,-0.03,0.96,3.72
+C_calibration,heizoel,81,0.935,0.16,4.09,19.76
+C_oct2026_check,item,CPI (Preismonitor),CPI (PR 392 text),WOB,ADAC,gap CPI-WOB,gap CPI-ADAC
+C_oct2026_check,super,-5.77,-5.8,-6.66,-6.71,0.9,0.94
+C_oct2026_check,diesel,-5.16,-5.1,-5.8,-5.24,0.64,0.08
+C_oct2026_check,heating oil,4.64,4.6,3.09,,1.55,
+
+D_fuel_nov2026,scenario,super_mm_pct,diesel_mm_pct,heating_oil_mm_pct,motor_fuel_mm_pct(weighted),pull_pp,pull_pp_heating_oil_flat
+D_fuel_nov2026,WOB,-6.48,-2.34,-2.94,-5.41,-0.242,-0.228
+D_fuel_nov2026,ADAC,-7.49,-3.33,-2.94,-6.41,-0.284,-0.271
+D_fuel_nov2026,WOB_oct_discounted,-5.58,-1.7,-2.94,-4.58,-0.207,-0.193
+D_fuel_nov2026,ADAC_oct_discounted,-6.55,-3.25,-2.94,-5.69,-0.254,-0.241
+D_fuel_nov2026,WOB_30Nov_at_23Nov_level,-7.24,-3.17,-4.17,-6.18,-0.28,-0.261
+D_end_of_month,"ADAC 25 Nov minus Nov mean, E10 / diesel (EUR/l)",-0.0897 / -0.1008
+D_end_of_month,"WOB 23 Nov minus Nov mean, euro95 / diesel / heating oil (EUR/1000 l)",-83.25 / -93.75 / -103.98
+
+E_threshold,item,value
+E_threshold,126.1/122.7-1 (%),2.771
+E_threshold,126.0/122.7-1 (%),2.689
+E_threshold,CPI m/m needed if Oct unrounded = 126.45,-0.316
+E_threshold,"  rest m/m needed (%), fuel=WOB",-0.078
+E_threshold,"  rest m/m needed (%), fuel=ADAC",-0.034
+E_threshold,"  rest m/m needed (%), fuel=WOB_oct_discounted",-0.115
+E_threshold,"  rest m/m needed (%), fuel=ADAC_oct_discounted",-0.065
+E_threshold,"  rest m/m needed (%), fuel=WOB_30Nov_at_23Nov_level",-0.038
+E_threshold,CPI m/m needed if Oct unrounded = 126.5,-0.356
+E_threshold,"  rest m/m needed (%), fuel=WOB",-0.119
+E_threshold,"  rest m/m needed (%), fuel=ADAC",-0.075
+E_threshold,"  rest m/m needed (%), fuel=WOB_oct_discounted",-0.156
+E_threshold,"  rest m/m needed (%), fuel=ADAC_oct_discounted",-0.107
+E_threshold,"  rest m/m needed (%), fuel=WOB_30Nov_at_23Nov_level",-0.079
+E_threshold,CPI m/m needed if Oct unrounded = 126.55,-0.395
+E_threshold,"  rest m/m needed (%), fuel=WOB",-0.161
+E_threshold,"  rest m/m needed (%), fuel=ADAC",-0.116
+E_threshold,"  rest m/m needed (%), fuel=WOB_oct_discounted",-0.198
+E_threshold,"  rest m/m needed (%), fuel=ADAC_oct_discounted",-0.148
+E_threshold,"  rest m/m needed (%), fuel=WOB_30Nov_at_23Nov_level",-0.12
+
+F_history_nov,year,oct_idx,nov_idx,cpi_mm_pct,fuel_pp,heating_oil_pp,rest_pp,rest_mm_pct,rest_yoy_nov_pct,rest_mm_minus_yoy/12,note
+F_history_nov,2020,99.9,99.7,-0.2,-0.089,0.003,-0.113,-0.117,,,temporary VAT cut from 1 Jul 2020; corona restrictions from 2 Nov 2020 (Destatis PR 496/2020)
+F_history_nov,2021,104.3,104.5,0.192,0.115,0.005,0.071,0.074,3.509,-0.218,
+F_history_nov,2022,113.5,113.7,0.176,-0.151,-0.063,0.391,0.41,8.454,-0.294,
+F_history_nov,2023,117.8,117.3,-0.424,-0.101,-0.009,-0.314,-0.328,3.708,-0.637,
+F_history_nov,2024,120.2,119.9,-0.25,-0.004,-0.005,-0.24,-0.249,2.619,-0.467,
+F_history_nov,2025,123.0,122.7,-0.244,0.04,0.017,-0.301,-0.313,2.362,-0.509,
+F_history_nov,2026-10 rest y/y (Destatis publishes +1.7%),1.706,rest share of CPI,0.9532
+
+F2_approx_2015_2019,year,cpi_mm_pct,oil_pp_approx,rest_mm_approx_pct,rest_yoy_approx_pct,rest_seasonal_approx,note
+F2_approx_2015_2019,2015,-0.632,0.034,-0.693,,,"approx: 2015 basket (package holidays 26.62 per mille vs 13.22 in 2020), WOB monthly averages as fuel/heating-oil sub-index proxy"
+F2_approx_2015_2019,2016,-0.628,-0.038,-0.614,0.806,-0.681,"approx: 2015 basket (package holidays 26.62 per mille vs 13.22 in 2020), WOB monthly averages as fuel/heating-oil sub-index proxy"
+F2_approx_2015_2019,2017,-0.413,0.019,-0.45,1.435,-0.57,"approx: 2015 basket (package holidays 26.62 per mille vs 13.22 in 2020), WOB monthly averages as fuel/heating-oil sub-index proxy"
+F2_approx_2015_2019,2018,-0.605,0.092,-0.731,1.371,-0.846,"approx: 2015 basket (package holidays 26.62 per mille vs 13.22 in 2020), WOB monthly averages as fuel/heating-oil sub-index proxy"
+F2_approx_2015_2019,2019,-0.699,-0.015,-0.713,1.673,-0.852,"approx: 2015 basket (package holidays 26.62 per mille vs 13.22 in 2020), WOB monthly averages as fuel/heating-oil sub-index proxy"
+
+G_scenarios,fuel,analog_year,method,rest_mm_pct,extra_household_energy_pp,cpi_mm_pct,nov_idx_unrounded,nov_idx,yoy_pct,oct_unrounded_needed_for_126.1
+G_scenarios,WOB,2020,raw,-0.117,0.0,-0.354,126.053,126.1,2.8,126.497
+G_scenarios,WOB,2020,raw,-0.117,0.05,-0.304,126.116,126.1,2.8,126.434
+G_scenarios,WOB,2021,raw,0.074,0.0,-0.171,126.284,126.3,2.9,126.266
+G_scenarios,WOB,2021,raw,0.074,0.05,-0.121,126.347,126.3,2.9,126.203
+G_scenarios,WOB,2021,trend_adj,-0.076,0.0,-0.314,126.103,126.1,2.8,126.447
+G_scenarios,WOB,2021,trend_adj,-0.076,0.05,-0.264,126.166,126.2,2.9,126.384
+G_scenarios,WOB,2022,raw,0.41,0.0,0.149,126.689,126.7,3.3,125.862
+G_scenarios,WOB,2022,raw,0.41,0.05,0.199,126.752,126.8,3.3,125.799
+G_scenarios,WOB,2022,trend_adj,-0.152,0.0,-0.387,126.011,126.0,2.7,126.539
+G_scenarios,WOB,2022,trend_adj,-0.152,0.05,-0.337,126.074,126.1,2.8,126.476
+G_scenarios,WOB,2023,raw,-0.328,0.0,-0.554,125.799,125.8,2.5,126.752
+G_scenarios,WOB,2023,raw,-0.328,0.05,-0.504,125.862,125.9,2.6,126.689
+G_scenarios,WOB,2023,trend_adj,-0.495,0.0,-0.713,125.598,125.6,2.4,126.955
+G_scenarios,WOB,2023,trend_adj,-0.495,0.05,-0.663,125.661,125.7,2.4,126.892
+G_scenarios,WOB,2024,raw,-0.249,0.0,-0.479,125.894,125.9,2.6,126.657
+G_scenarios,WOB,2024,raw,-0.249,0.05,-0.429,125.957,126.0,2.7,126.593
+G_scenarios,WOB,2024,trend_adj,-0.325,0.0,-0.552,125.802,125.8,2.5,126.749
+G_scenarios,WOB,2024,trend_adj,-0.325,0.05,-0.502,125.865,125.9,2.6,126.686
+G_scenarios,WOB,2025,raw,-0.313,0.0,-0.54,125.817,125.8,2.5,126.734
+G_scenarios,WOB,2025,raw,-0.313,0.05,-0.49,125.88,125.9,2.6,126.67
+G_scenarios,WOB,2025,trend_adj,-0.367,0.0,-0.592,125.751,125.8,2.5,126.801
+G_scenarios,WOB,2025,trend_adj,-0.367,0.05,-0.542,125.814,125.8,2.5,126.737
+G_scenarios,WOB,2015,raw,-0.693,0.0,-0.903,125.358,125.4,2.2,127.198
+G_scenarios,WOB,2015,raw,-0.693,0.05,-0.853,125.422,125.4,2.2,127.134
+G_scenarios,WOB,2016,raw,-0.614,0.0,-0.827,125.454,125.5,2.3,127.101
+G_scenarios,WOB,2016,raw,-0.614,0.05,-0.777,125.517,125.5,2.3,127.037
+G_scenarios,WOB,2016,trend_adj,-0.539,0.0,-0.755,125.544,125.5,2.3,127.009
+G_scenarios,WOB,2016,trend_adj,-0.539,0.05,-0.705,125.608,125.6,2.4,126.945
+G_scenarios,WOB,2017,raw,-0.45,0.0,-0.671,125.651,125.7,2.4,126.902
+G_scenarios,WOB,2017,raw,-0.45,0.05,-0.621,125.714,125.7,2.4,126.838
+G_scenarios,WOB,2017,trend_adj,-0.428,0.0,-0.65,125.678,125.7,2.4,126.874
+G_scenarios,WOB,2017,trend_adj,-0.428,0.05,-0.6,125.742,125.7,2.4,126.81
+G_scenarios,WOB,2018,raw,-0.731,0.0,-0.939,125.312,125.3,2.1,127.245
+G_scenarios,WOB,2018,raw,-0.731,0.05,-0.889,125.375,125.4,2.2,127.181
+G_scenarios,WOB,2018,trend_adj,-0.703,0.0,-0.912,125.346,125.3,2.1,127.211
+G_scenarios,WOB,2018,trend_adj,-0.703,0.05,-0.862,125.409,125.4,2.2,127.146
+G_scenarios,WOB,2019,raw,-0.713,0.0,-0.921,125.335,125.3,2.1,127.222
+G_scenarios,WOB,2019,raw,-0.713,0.05,-0.871,125.398,125.4,2.2,127.158
+G_scenarios,WOB,2019,trend_adj,-0.71,0.0,-0.918,125.338,125.3,2.1,127.218
+G_scenarios,WOB,2019,trend_adj,-0.71,0.05,-0.868,125.401,125.4,2.2,127.154
+G_scenarios,ADAC,2020,raw,-0.117,0.0,-0.396,125.999,126.0,2.7,126.551
+G_scenarios,ADAC,2020,raw,-0.117,0.05,-0.346,126.062,126.1,2.8,126.488
+G_scenarios,ADAC,2021,raw,0.074,0.0,-0.213,126.23,126.2,2.9,126.319
+G_scenarios,ADAC,2021,raw,0.074,0.05,-0.163,126.293,126.3,2.9,126.256
+G_scenarios,ADAC,2021,trend_adj,-0.076,0.0,-0.357,126.049,126.0,2.7,126.501
+G_scenarios,ADAC,2021,trend_adj,-0.076,0.05,-0.307,126.112,126.1,2.8,126.438
+G_scenarios,ADAC,2022,raw,0.41,0.0,0.107,126.635,126.6,3.2,125.915
+G_scenarios,ADAC,2022,raw,0.41,0.05,0.157,126.698,126.7,3.3,125.853
+G_scenarios,ADAC,2022,trend_adj,-0.152,0.0,-0.429,125.957,126.0,2.7,126.593
+G_scenarios,ADAC,2022,trend_adj,-0.152,0.05,-0.379,126.02,126.0,2.7,126.53
+G_scenarios,ADAC,2023,raw,-0.328,0.0,-0.597,125.745,125.7,2.4,126.807
+G_scenarios,ADAC,2023,raw,-0.328,0.05,-0.547,125.809,125.8,2.5,126.743
+G_scenarios,ADAC,2023,trend_adj,-0.495,0.0,-0.756,125.544,125.5,2.3,127.01
+G_scenarios,ADAC,2023,trend_adj,-0.495,0.05,-0.706,125.607,125.6,2.4,126.946
+G_scenarios,ADAC,2024,raw,-0.249,0.0,-0.522,125.84,125.8,2.5,126.711
+G_scenarios,ADAC,2024,raw,-0.249,0.05,-0.472,125.903,125.9,2.6,126.647
+G_scenarios,ADAC,2024,trend_adj,-0.325,0.0,-0.594,125.748,125.7,2.4,126.803
+G_scenarios,ADAC,2024,trend_adj,-0.325,0.05,-0.544,125.812,125.8,2.5,126.74
+G_scenarios,ADAC,2025,raw,-0.313,0.0,-0.582,125.763,125.8,2.5,126.788
+G_scenarios,ADAC,2025,raw,-0.313,0.05,-0.532,125.827,125.8,2.5,126.725
+G_scenarios,ADAC,2025,trend_adj,-0.367,0.0,-0.634,125.698,125.7,2.4,126.855
+G_scenarios,ADAC,2025,trend_adj,-0.367,0.05,-0.584,125.761,125.8,2.5,126.791
+G_scenarios,ADAC,2015,raw,-0.693,0.0,-0.945,125.305,125.3,2.1,127.253
+G_scenarios,ADAC,2015,raw,-0.693,0.05,-0.895,125.368,125.4,2.2,127.188
+G_scenarios,ADAC,2016,raw,-0.614,0.0,-0.869,125.4,125.4,2.2,127.155
+G_scenarios,ADAC,2016,raw,-0.614,0.05,-0.819,125.464,125.5,2.3,127.091
+G_scenarios,ADAC,2016,trend_adj,-0.539,0.0,-0.798,125.491,125.5,2.3,127.064
+G_scenarios,ADAC,2016,trend_adj,-0.539,0.05,-0.748,125.554,125.6,2.4,127.0
+G_scenarios,ADAC,2017,raw,-0.45,0.0,-0.714,125.597,125.6,2.4,126.956
+G_scenarios,ADAC,2017,raw,-0.45,0.05,-0.664,125.661,125.7,2.4,126.892
+G_scenarios,ADAC,2017,trend_adj,-0.428,0.0,-0.692,125.625,125.6,2.4,126.928
+G_scenarios,ADAC,2017,trend_adj,-0.428,0.05,-0.642,125.688,125.7,2.4,126.864
+G_scenarios,ADAC,2018,raw,-0.731,0.0,-0.981,125.259,125.3,2.1,127.299
+G_scenarios,ADAC,2018,raw,-0.731,0.05,-0.931,125.322,125.3,2.1,127.235
+G_scenarios,ADAC,2018,trend_adj,-0.703,0.0,-0.955,125.292,125.3,2.1,127.265
+G_scenarios,ADAC,2018,trend_adj,-0.703,0.05,-0.905,125.356,125.4,2.2,127.201
+G_scenarios,ADAC,2019,raw,-0.713,0.0,-0.963,125.281,125.3,2.1,127.276
+G_scenarios,ADAC,2019,raw,-0.713,0.05,-0.913,125.344,125.3,2.1,127.212
+G_scenarios,ADAC,2019,trend_adj,-0.71,0.0,-0.961,125.285,125.3,2.1,127.273
+G_scenarios,ADAC,2019,trend_adj,-0.71,0.05,-0.911,125.348,125.3,2.1,127.209
+G_scenarios,WOB_oct_discounted,2020,raw,-0.117,0.0,-0.318,126.097,126.1,2.8,126.453
+G_scenarios,WOB_oct_discounted,2020,raw,-0.117,0.05,-0.268,126.16,126.2,2.9,126.389
+G_scenarios,WOB_oct_discounted,2021,raw,0.074,0.0,-0.136,126.328,126.3,2.9,126.221
+G_scenarios,WOB_oct_discounted,2021,raw,0.074,0.05,-0.086,126.391,126.4,3.0,126.158
+G_scenarios,WOB_oct_discounted,2021,trend_adj,-0.076,0.0,-0.279,126.147,126.1,2.8,126.403
+G_scenarios,WOB_oct_discounted,2021,trend_adj,-0.076,0.05,-0.229,126.21,126.2,2.9,126.339
+G_scenarios,WOB_oct_discounted,2022,raw,0.41,0.0,0.184,126.733,126.7,3.3,125.818
+G_scenarios,WOB_oct_discounted,2022,raw,0.41,0.05,0.234,126.796,126.8,3.3,125.755
+G_scenarios,WOB_oct_discounted,2022,trend_adj,-0.152,0.0,-0.352,126.055,126.1,2.8,126.495
+G_scenarios,WOB_oct_discounted,2022,trend_adj,-0.152,0.05,-0.302,126.118,126.1,2.8,126.431
+G_scenarios,WOB_oct_discounted,2023,raw,-0.328,0.0,-0.519,125.843,125.8,2.5,126.708
+G_scenarios,WOB_oct_discounted,2023,raw,-0.328,0.05,-0.469,125.907,125.9,2.6,126.644
+G_scenarios,WOB_oct_discounted,2023,trend_adj,-0.495,0.0,-0.678,125.642,125.6,2.4,126.911
+G_scenarios,WOB_oct_discounted,2023,trend_adj,-0.495,0.05,-0.628,125.705,125.7,2.4,126.847
+G_scenarios,WOB_oct_discounted,2024,raw,-0.249,0.0,-0.444,125.938,125.9,2.6,126.612
+G_scenarios,WOB_oct_discounted,2024,raw,-0.249,0.05,-0.394,126.001,126.0,2.7,126.549
+G_scenarios,WOB_oct_discounted,2024,trend_adj,-0.325,0.0,-0.517,125.846,125.8,2.5,126.705
+G_scenarios,WOB_oct_discounted,2024,trend_adj,-0.325,0.05,-0.467,125.91,125.9,2.6,126.641
+G_scenarios,WOB_oct_discounted,2025,raw,-0.313,0.0,-0.505,125.861,125.9,2.6,126.69
+G_scenarios,WOB_oct_discounted,2025,raw,-0.313,0.05,-0.455,125.925,125.9,2.6,126.626
+G_scenarios,WOB_oct_discounted,2025,trend_adj,-0.367,0.0,-0.557,125.796,125.8,2.5,126.756
+G_scenarios,WOB_oct_discounted,2025,trend_adj,-0.367,0.05,-0.507,125.859,125.9,2.6,126.692
+G_scenarios,WOB_oct_discounted,2015,raw,-0.693,0.0,-0.868,125.403,125.4,2.2,127.153
+G_scenarios,WOB_oct_discounted,2015,raw,-0.693,0.05,-0.818,125.466,125.5,2.3,127.089
+G_scenarios,WOB_oct_discounted,2016,raw,-0.614,0.0,-0.792,125.498,125.5,2.3,127.056
+G_scenarios,WOB_oct_discounted,2016,raw,-0.614,0.05,-0.742,125.562,125.6,2.4,126.992
+G_scenarios,WOB_oct_discounted,2016,trend_adj,-0.539,0.0,-0.72,125.589,125.6,2.4,126.965
+G_scenarios,WOB_oct_discounted,2016,trend_adj,-0.539,0.05,-0.67,125.652,125.7,2.4,126.901
+G_scenarios,WOB_oct_discounted,2017,raw,-0.45,0.0,-0.636,125.695,125.7,2.4,126.857
+G_scenarios,WOB_oct_discounted,2017,raw,-0.45,0.05,-0.586,125.759,125.8,2.5,126.793
+G_scenarios,WOB_oct_discounted,2017,trend_adj,-0.428,0.0,-0.615,125.723,125.7,2.4,126.829
+G_scenarios,WOB_oct_discounted,2017,trend_adj,-0.428,0.05,-0.565,125.786,125.8,2.5,126.766
+G_scenarios,WOB_oct_discounted,2018,raw,-0.731,0.0,-0.904,125.357,125.4,2.2,127.2
+G_scenarios,WOB_oct_discounted,2018,raw,-0.731,0.05,-0.854,125.42,125.4,2.2,127.136
+G_scenarios,WOB_oct_discounted,2018,trend_adj,-0.703,0.0,-0.877,125.39,125.4,2.2,127.166
+G_scenarios,WOB_oct_discounted,2018,trend_adj,-0.703,0.05,-0.827,125.454,125.5,2.3,127.101
+G_scenarios,WOB_oct_discounted,2019,raw,-0.713,0.0,-0.886,125.379,125.4,2.2,127.177
+G_scenarios,WOB_oct_discounted,2019,raw,-0.713,0.05,-0.836,125.442,125.4,2.2,127.113
+G_scenarios,WOB_oct_discounted,2019,trend_adj,-0.71,0.0,-0.883,125.383,125.4,2.2,127.173
+G_scenarios,WOB_oct_discounted,2019,trend_adj,-0.71,0.05,-0.833,125.446,125.4,2.2,127.109
+G_scenarios,ADAC_oct_discounted,2020,raw,-0.117,0.0,-0.366,126.037,126.0,2.7,126.513
+G_scenarios,ADAC_oct_discounted,2020,raw,-0.117,0.05,-0.316,126.101,126.1,2.8,126.449
+G_scenarios,ADAC_oct_discounted,2021,raw,0.074,0.0,-0.183,126.268,126.3,2.9,126.281
+G_scenarios,ADAC_oct_discounted,2021,raw,0.074,0.05,-0.133,126.332,126.3,2.9,126.218
+G_scenarios,ADAC_oct_discounted,2021,trend_adj,-0.076,0.0,-0.326,126.087,126.1,2.8,126.463
+G_scenarios,ADAC_oct_discounted,2021,trend_adj,-0.076,0.05,-0.276,126.151,126.2,2.9,126.399
+G_scenarios,ADAC_oct_discounted,2022,raw,0.41,0.0,0.137,126.673,126.7,3.3,125.877
+G_scenarios,ADAC_oct_discounted,2022,raw,0.41,0.05,0.187,126.737,126.7,3.3,125.815
+G_scenarios,ADAC_oct_discounted,2022,trend_adj,-0.152,0.0,-0.399,125.995,126.0,2.7,126.555
+G_scenarios,ADAC_oct_discounted,2022,trend_adj,-0.152,0.05,-0.349,126.059,126.1,2.8,126.491
+G_scenarios,ADAC_oct_discounted,2023,raw,-0.328,0.0,-0.566,125.784,125.8,2.5,126.768
+G_scenarios,ADAC_oct_discounted,2023,raw,-0.328,0.05,-0.516,125.847,125.8,2.5,126.704
+G_scenarios,ADAC_oct_discounted,2023,trend_adj,-0.495,0.0,-0.725,125.582,125.6,2.4,126.971
+G_scenarios,ADAC_oct_discounted,2023,trend_adj,-0.495,0.05,-0.675,125.646,125.6,2.4,126.907
+G_scenarios,ADAC_oct_discounted,2024,raw,-0.249,0.0,-0.491,125.878,125.9,2.6,126.672
+G_scenarios,ADAC_oct_discounted,2024,raw,-0.249,0.05,-0.441,125.942,125.9,2.6,126.609
+G_scenarios,ADAC_oct_discounted,2024,trend_adj,-0.325,0.0,-0.564,125.787,125.8,2.5,126.765
+G_scenarios,ADAC_oct_discounted,2024,trend_adj,-0.325,0.05,-0.514,125.85,125.8,2.5,126.701
+G_scenarios,ADAC_oct_discounted,2025,raw,-0.313,0.0,-0.552,125.802,125.8,2.5,126.75
+G_scenarios,ADAC_oct_discounted,2025,raw,-0.313,0.05,-0.502,125.865,125.9,2.6,126.686
+G_scenarios,ADAC_oct_discounted,2025,trend_adj,-0.367,0.0,-0.604,125.736,125.7,2.4,126.816
+G_scenarios,ADAC_oct_discounted,2025,trend_adj,-0.367,0.05,-0.554,125.799,125.8,2.5,126.752
+G_scenarios,ADAC_oct_discounted,2015,raw,-0.693,0.0,-0.915,125.343,125.3,2.1,127.214
+G_scenarios,ADAC_oct_discounted,2015,raw,-0.693,0.05,-0.865,125.406,125.4,2.2,127.149
+G_scenarios,ADAC_oct_discounted,2016,raw,-0.614,0.0,-0.839,125.439,125.4,2.2,127.117
+G_scenarios,ADAC_oct_discounted,2016,raw,-0.614,0.05,-0.789,125.502,125.5,2.3,127.052
+G_scenarios,ADAC_oct_discounted,2016,trend_adj,-0.539,0.0,-0.767,125.529,125.5,2.3,127.025
+G_scenarios,ADAC_oct_discounted,2016,trend_adj,-0.539,0.05,-0.717,125.592,125.6,2.4,126.961
+G_scenarios,ADAC_oct_discounted,2017,raw,-0.45,0.0,-0.683,125.636,125.6,2.4,126.917
+G_scenarios,ADAC_oct_discounted,2017,raw,-0.45,0.05,-0.633,125.699,125.7,2.4,126.853
+G_scenarios,ADAC_oct_discounted,2017,trend_adj,-0.428,0.0,-0.662,125.663,125.7,2.4,126.89
+G_scenarios,ADAC_oct_discounted,2017,trend_adj,-0.428,0.05,-0.612,125.726,125.7,2.4,126.826
+G_scenarios,ADAC_oct_discounted,2018,raw,-0.731,0.0,-0.951,125.297,125.3,2.1,127.26
+G_scenarios,ADAC_oct_discounted,2018,raw,-0.731,0.05,-0.901,125.36,125.4,2.2,127.196
+G_scenarios,ADAC_oct_discounted,2018,trend_adj,-0.703,0.0,-0.924,125.331,125.3,2.1,127.226
+G_scenarios,ADAC_oct_discounted,2018,trend_adj,-0.703,0.05,-0.874,125.394,125.4,2.2,127.162
+G_scenarios,ADAC_oct_discounted,2019,raw,-0.713,0.0,-0.933,125.32,125.3,2.1,127.237
+G_scenarios,ADAC_oct_discounted,2019,raw,-0.713,0.05,-0.883,125.383,125.4,2.2,127.173
+G_scenarios,ADAC_oct_discounted,2019,trend_adj,-0.71,0.0,-0.931,125.323,125.3,2.1,127.234
+G_scenarios,ADAC_oct_discounted,2019,trend_adj,-0.71,0.05,-0.881,125.386,125.4,2.2,127.17
+G_scenarios,WOB_30Nov_at_23Nov_level,2020,raw,-0.117,0.0,-0.392,126.004,126.0,2.7,126.546
+G_scenarios,WOB_30Nov_at_23Nov_level,2020,raw,-0.117,0.05,-0.342,126.067,126.1,2.8,126.483
+G_scenarios,WOB_30Nov_at_23Nov_level,2021,raw,0.074,0.0,-0.209,126.235,126.2,2.9,126.314
+G_scenarios,WOB_30Nov_at_23Nov_level,2021,raw,0.074,0.05,-0.159,126.298,126.3,2.9,126.251
+G_scenarios,WOB_30Nov_at_23Nov_level,2021,trend_adj,-0.076,0.0,-0.352,126.054,126.1,2.8,126.496
+G_scenarios,WOB_30Nov_at_23Nov_level,2021,trend_adj,-0.076,0.05,-0.302,126.117,126.1,2.8,126.432
+G_scenarios,WOB_30Nov_at_23Nov_level,2022,raw,0.41,0.0,0.111,126.64,126.6,3.2,125.91
+G_scenarios,WOB_30Nov_at_23Nov_level,2022,raw,0.41,0.05,0.161,126.703,126.7,3.3,125.848
+G_scenarios,WOB_30Nov_at_23Nov_level,2022,trend_adj,-0.152,0.0,-0.425,125.962,126.0,2.7,126.588
+G_scenarios,WOB_30Nov_at_23Nov_level,2022,trend_adj,-0.152,0.05,-0.375,126.025,126.0,2.7,126.525
+G_scenarios,WOB_30Nov_at_23Nov_level,2023,raw,-0.328,0.0,-0.593,125.75,125.8,2.5,126.801
+G_scenarios,WOB_30Nov_at_23Nov_level,2023,raw,-0.328,0.05,-0.543,125.814,125.8,2.5,126.738
+G_scenarios,WOB_30Nov_at_23Nov_level,2023,trend_adj,-0.495,0.0,-0.752,125.549,125.5,2.3,127.005
+G_scenarios,WOB_30Nov_at_23Nov_level,2023,trend_adj,-0.495,0.05,-0.702,125.612,125.6,2.4,126.941
+G_scenarios,WOB_30Nov_at_23Nov_level,2024,raw,-0.249,0.0,-0.518,125.845,125.8,2.5,126.706
+G_scenarios,WOB_30Nov_at_23Nov_level,2024,raw,-0.249,0.05,-0.468,125.908,125.9,2.6,126.642
+G_scenarios,WOB_30Nov_at_23Nov_level,2024,trend_adj,-0.325,0.0,-0.59,125.753,125.8,2.5,126.798
+G_scenarios,WOB_30Nov_at_23Nov_level,2024,trend_adj,-0.325,0.05,-0.54,125.817,125.8,2.5,126.735
+G_scenarios,WOB_30Nov_at_23Nov_level,2025,raw,-0.313,0.0,-0.578,125.769,125.8,2.5,126.783
+G_scenarios,WOB_30Nov_at_23Nov_level,2025,raw,-0.313,0.05,-0.528,125.832,125.8,2.5,126.719
+G_scenarios,WOB_30Nov_at_23Nov_level,2025,trend_adj,-0.367,0.0,-0.63,125.703,125.7,2.4,126.85
+G_scenarios,WOB_30Nov_at_23Nov_level,2025,trend_adj,-0.367,0.05,-0.58,125.766,125.8,2.5,126.786
+G_scenarios,WOB_30Nov_at_23Nov_level,2015,raw,-0.693,0.0,-0.941,125.31,125.3,2.1,127.247
+G_scenarios,WOB_30Nov_at_23Nov_level,2015,raw,-0.693,0.05,-0.891,125.373,125.4,2.2,127.183
+G_scenarios,WOB_30Nov_at_23Nov_level,2016,raw,-0.614,0.0,-0.865,125.405,125.4,2.2,127.15
+G_scenarios,WOB_30Nov_at_23Nov_level,2016,raw,-0.614,0.05,-0.815,125.469,125.5,2.3,127.086
+G_scenarios,WOB_30Nov_at_23Nov_level,2016,trend_adj,-0.539,0.0,-0.794,125.496,125.5,2.3,127.059
+G_scenarios,WOB_30Nov_at_23Nov_level,2016,trend_adj,-0.539,0.05,-0.744,125.559,125.6,2.4,126.995
+G_scenarios,WOB_30Nov_at_23Nov_level,2017,raw,-0.45,0.0,-0.709,125.602,125.6,2.4,126.951
+G_scenarios,WOB_30Nov_at_23Nov_level,2017,raw,-0.45,0.05,-0.659,125.666,125.7,2.4,126.887
+G_scenarios,WOB_30Nov_at_23Nov_level,2017,trend_adj,-0.428,0.0,-0.688,125.63,125.6,2.4,126.923
+G_scenarios,WOB_30Nov_at_23Nov_level,2017,trend_adj,-0.428,0.05,-0.638,125.693,125.7,2.4,126.859
+G_scenarios,WOB_30Nov_at_23Nov_level,2018,raw,-0.731,0.0,-0.977,125.264,125.3,2.1,127.294
+G_scenarios,WOB_30Nov_at_23Nov_level,2018,raw,-0.731,0.05,-0.927,125.327,125.3,2.1,127.23
+G_scenarios,WOB_30Nov_at_23Nov_level,2018,trend_adj,-0.703,0.0,-0.951,125.297,125.3,2.1,127.26
+G_scenarios,WOB_30Nov_at_23Nov_level,2018,trend_adj,-0.703,0.05,-0.901,125.361,125.4,2.2,127.196
+G_scenarios,WOB_30Nov_at_23Nov_level,2019,raw,-0.713,0.0,-0.959,125.286,125.3,2.1,127.271
+G_scenarios,WOB_30Nov_at_23Nov_level,2019,raw,-0.713,0.05,-0.909,125.35,125.3,2.1,127.207
+G_scenarios,WOB_30Nov_at_23Nov_level,2019,trend_adj,-0.71,0.0,-0.957,125.29,125.3,2.1,127.268
+G_scenarios,WOB_30Nov_at_23Nov_level,2019,trend_adj,-0.71,0.05,-0.907,125.353,125.4,2.2,127.203
+
+G_summary,group,n_variants,n_yes(>=2.8),min_yoy,max_yoy,best_nov_idx_unrounded,oct_unrounded_needed_for_best,best_variant
+G_summary,"2023-2025 analogs, 4 fuel cases",48,0,2.3,2.7,126.001,126.549,WOB_oct_discounted 2024 raw +0.05
+G_summary,"2023-2025 analogs, WOB/ADAC undiscounted",24,0,2.3,2.7,125.957,126.593,WOB 2024 raw +0.05
+G_summary,"2023-2025 analogs, discounted only",24,0,2.4,2.7,126.001,126.549,WOB_oct_discounted 2024 raw +0.05
+G_summary,"2021-2022 analogs, 4 fuel cases",32,27,2.7,3.3,126.796,125.755,WOB_oct_discounted 2022 raw +0.05
+G_summary,"2021-2022 analogs trend_adj, 4 fuel cases",16,11,2.7,2.9,126.21,126.339,WOB_oct_discounted 2021 trend_adj +0.05
+G_summary,"2020 analog, 4 fuel cases",8,6,2.7,2.9,126.16,126.389,WOB_oct_discounted 2020 raw +0.05
+G_summary,"2021-2025 trend_adj, 4 fuel cases",40,11,2.3,2.9,126.21,126.339,WOB_oct_discounted 2021 trend_adj +0.05
+G_summary,"2015-2019 approx analogs, 4 fuel cases",72,0,2.1,2.5,125.786,126.766,WOB_oct_discounted 2017 trend_adj +0.05
+G_summary,"all 2020-basket analogs, WOB_30Nov_at_23Nov_level",22,7,2.3,3.3,126.703,125.848,WOB_30Nov_at_23Nov_level 2022 raw +0.05
+
+H_breakeven,analog_year,method,rest_pp(+0.05 extra),motor_fuel_mm_needed_for_yes_pct (heating oil m/m assumed 0)
+H_breakeven,2020,raw,-0.062,-6.96
+H_breakeven,2021,raw,0.121,-11.28
+H_breakeven,2021,trend_adj,-0.022,-7.89
+H_breakeven,2022,raw,0.441,-18.85
+H_breakeven,2022,trend_adj,-0.095,-6.17
+H_breakeven,2023,raw,-0.262,-2.21
+H_breakeven,2023,trend_adj,-0.421,1.55
+H_breakeven,2024,raw,-0.187,-3.98
+H_breakeven,2024,trend_adj,-0.26,-2.27
+H_breakeven,2025,raw,-0.248,-2.55
+H_breakeven,2025,trend_adj,-0.3,-1.32

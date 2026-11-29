@@ -1,0 +1,29 @@
+item,period,value,unit,source
+smmt_all_vehicles_nsa,2026-10,64141,units,"SMMT release 2026-11-27 https://www.smmt.co.uk/car-production-up-again-but-road-to-recovery-fragile/ table Total vehicle manufacturing, Production, Oct-26"
+smmt_all_vehicles_nsa,2025-10,61223,units,"same SMMT release, Oct-25 column"
+smmt_cars_nsa,2026-10,61746,units,"same SMMT release, Car manufacturing Total"
+smmt_cvs_nsa,2026-10,2395,units,"same SMMT release, CV manufacturing Total"
+ons_all_vehicles_nsa,2022-10,78264,units,"ONS dataset smmtvehicleregandproddataset121126.xlsx, sheet 3.VehicleProd, col All vehicles total NSA"
+ons_all_vehicles_sa,2022-10,68179.8,units,"same sheet, col All vehicles total SA"
+ons_all_vehicles_nsa,2023-10,104411,units,same sheet
+ons_all_vehicles_sa,2023-10,93669.3,units,same sheet
+ons_all_vehicles_nsa,2024-10,89871,units,same sheet
+ons_all_vehicles_sa,2024-10,74462.0,units,same sheet
+ons_all_vehicles_nsa,2025-10,61223,units,same sheet (excluded: JLR cyber-attack)
+ons_all_vehicles_sa,2025-10,45720.9,units,same sheet (excluded: JLR cyber-attack)
+ons_all_vehicles_sa,2026-09,65740.0,units,same sheet
+oct_seasonal_factor,2022,1.148,ratio,computed NSA/SA
+oct_seasonal_factor,2023,1.115,ratio,computed NSA/SA
+oct_seasonal_factor,2024,1.207,ratio,computed NSA/SA
+oct_seasonal_factor_mean,2022-2024,1.157,ratio,computed
+implied_sa,2026-10,55453,units,computed 64141/1.157
+implied_sa_mom,2026-10,-15.6,%,computed 55453/65740-1 (range -19.2 to -12.5)
+c29_regression_intercept,2019-2026,0.075,%,"computed: ONS low-level SA CVM C29 MoM on ONS SMMT SA MoM, excl 2020-21, n=68, corr 0.57"
+c29_regression_slope,2019-2026,0.335,ratio,same regression
+implied_c29_mom,2026-10,-5.17,%,computed 0.075+0.335*(-15.6)
+c29_share_gva,2026-09,0.47,%,"ONS mgdp low-level aggregates SA CVM published 2026-11-12, C29 / total"
+implied_gdp_contribution,2026-10,-0.024,pp,computed -5.17*0.00470
+history_big_drop_months,2018-05..2026-09,11,count,months with ONS SMMT SA MoM <= -10%: Apr19 Nov19 Sep22 Aug23 Feb24 Mar24 Nov24 Apr25 May25 Aug25 Sep25
+history_big_drop_fe_ge_0.1,2018-05..2026-09,5,count,"ONS monthly GDP revision triangle 2026-11-12, first estimates"
+history_all_months,2018-05..2026-09,65,count,"months with SMMT SA data and first estimate, excl 2020-21 and Jan-Mar 2022"
+history_all_fe_ge_0.1,2018-05..2026-09,34,count,same

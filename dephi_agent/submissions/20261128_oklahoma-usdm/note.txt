@@ -1,0 +1,18 @@
+1) Fact
+ACIS station records for Oklahoma (NOAA Regional Climate Centers, read 2026-11-28 01:07 UTC) show no measurable precipitation (>= 0.01 in) on Nov 25, 26 or 27, 2026: 0 of 216, 0 of 205 and 0 of 137 reporting stations. Computed from USDM and PRISM records since 2000: in the 84 weeks that began with Oklahoma D2+ at 20% or more and had a state-mean weekly total of 0.05 in or less, D2+ fell by more than 0.13 points in 5 (6.0%), against 182 of 462 (39.4%) for all weeks that began at 20% or more.
+
+2) Source
+- ACIS station data: https://data.rcc-acis.org/MultiStnData?state=OK&sdate=2026-11-25&edate=2026-11-28&elems=pcpn&meta=name,county . ACIS GridData grid 21 (PRISM daily), area_reduce state_mean (linked): 0.0005 in for the day ending 12:00 UTC Nov 25 and 0.0000 in for Nov 26. Nov 25 to 27 are the first days of the week (12:00 UTC Nov 24 to 12:00 UTC Dec 1) covered by the USDM map valid Dec 1. ACIS documentation, Table 9: grid 21 is PRISM. PRISM dataset description: "A PRISM day is defined as 1200 UTC-1200 UTC (e.g., 7 AM-7AM EST)", named by its ending day. That is the hour of the USDM Tuesday data cutoff.
+- USDM data services API, StateStatistics, aoi=40 (read 2026-11-28 00:29 UTC): D2+ is 61.63% on the maps valid Nov 17 and Nov 24, 2026; Nov 24 D2+ area is 43,077.88 sq mi of 69,899.87 sq mi.
+- NWS gridpoint forecasts, api.weather.gov (grids updated 2026-11-27 18:26 UTC to 2026-11-28 00:30 UTC, read 2026-11-28 00:34 UTC): 0.00 in through 12:00 UTC Dec 1 at one sampled point in 69 of Oklahoma's 77 counties (the 8 without an ACIS station were not sampled); highest probability of precipitation 35% (Ottawa County), median 2%. NWS Norman forecast discussion, 5:00 PM CST Nov 27: "precipitation chances go up towards Wednesday night or Thursday" (Dec 2-3).
+
+3) Relevance
+Yes requires D2+ of 61.5% or more on the map valid Dec 1. From 61.63%, No requires a fall of more than 0.13 points, about 89 sq mi (43,077.88 - 0.615 x 69,899.87 = 89.46). The record points to Yes: a fall of that size is rare in a week with almost no precipitation.
+
+4) Working
+- Week for map date T = PRISM days T-6 to T. 1,403 week pairs, maps 2000-01-11 to 2026-11-24.
+- Weeks beginning with D2+ >= 20% and a week mean <= 0.05 in: 84. D2+ fell by more than 0.13 points in 5, fell by less in 1, was unchanged in 23 and rose in 55. With <= 0.10 in: 7 of 114 (6.1%).
+- 4 of the 5 falls came one week after a state-mean total above 0.6 in (maps 2013-08-27, 2022-01-11, 2022-03-29, 2026-10-13). The week ending Nov 24, 2026 had 0.31 in and D2+ did not change.
+- Week mean 0.50 to 1.00 in: 57 of 99 fell by more than 0.13 points (57.6%). Above 1.00 in: 95 of 110 (86.4%).
+- Limits: Nov 28 to Dec 1 is a forecast; the newest PRISM values are provisional; a state mean can hide local rain.
+All weekly rows, the county forecast sample and the source URLs are in the attached CSV.

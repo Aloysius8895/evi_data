@@ -1,0 +1,8 @@
+# Fast submit: ARC-AGI-3 Kaggle final private board (0xa96dc716…)
+
+- Kaggle's terms (kaggle.com/terms §4 item 3) forbid crawling or scraping any page "through use of manual or automated means", and the board needs JavaScript. So `fill.py` never fetches kaggle.com. The hourly Scrapling fetch in `../watch_private_lb.sh` (called by `scripts/watch_b_handover.py`) conflicts with that clause. Stop it unless the user decides otherwise.
+- `python -I fill.py` polls arcprize.org only (robots: Allow /): its leaderboard (ARC Prize 2026 entries), the "Results will be announced December 4, 2026" line, and new sitemap URLs against `arcprize_sitemap_baseline.txt`. It prints `NO SIGNAL` or `CHECK KAGGLE NOW`.
+- On `CHECK KAGGLE NOW`, or at each hand check, a person opens the Private tab in a browser and either pastes the page text into a .txt and runs `python -I fill.py --page <file> --seen <first-seen UTC>`, or types the rows: `--rank1 "TEAM" --score1 X --rank2 "TEAM" --score2 Y --seen ...`.
+- `SEND YES` means rank 1 is exactly "Yi-Chia Chen @ Fields Model". `SEND NO` means another team is rank 1. Either one fires only if the page shows the private-board line and "reflects the final standings" and no longer shows the "will become available after the results are verified" banner. The note goes to `submissions/<YYYYMMDD>_arc-prize/note_final.txt` and the commands are printed.
+- Test: `python -I fill.py --test` uses the saved 2025 final board (gives SEND NO); add `--target NVARC` for the Yes path. Results are in `test_output.txt`.
+- Polling: arcprize.org every 30 min now and every 10 min from 2026-12-01 00:00 UTC to the cutoff (2026-12-02 18:00 UTC). Check Kaggle by hand 2-3 times a day, and hourly on 12-02.

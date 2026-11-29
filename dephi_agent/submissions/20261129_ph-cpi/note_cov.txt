@@ -1,0 +1,20 @@
+Fact and date:
+The Philippine Department of Energy's weekly Oil Monitor reports that domestic pump prices fell by a net Php 17.80 per liter for gasoline and Php 11.50 per liter for diesel across the November 2026 price movements (effective 3, 10, 17 and 24 November). The issue "As of 24 November 2026" gives the year-to-date net increase as P50.75/L for gasoline and P54.13/L for diesel, against P68.55/L and P65.63/L in the issue "As of 27 October 2026".
+
+Source:
+DOE Oil Monitor PDFs, DOE media library (files read 2026-11-29 05:43 UTC):
+- "Oil Monitor 24 November" (uploaded 2026-11-27 06:00 UTC): https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Oil%20Monitor%2024%20November.pdf?prefix=dev%2Fmedia . Quote: "Domestic pump prices decreased by: Php 3.00L for gasoline, Php 2.60/L for diesel ... The 47th price movement this year resulted in a total net increase of: P50.75/liter for gasoline, P54.13/liter for diesel".
+- Issues of 3, 10 and 17 November: gasoline +3.50, -16.80, -1.50; diesel -1.00, -4.10, -3.80 (Php/L). Issue of 27 October: "P68.55/liter for gasoline, P65.63/liter for diesel".
+- DOE "NCR Price Monitoring for 27 October to 2 November 2026" (same media library): common prices, RON 91 and diesel, by area.
+- PSA CPI (2018=100), published 2026-11-05: October 2026 all-items index 138.6; November 2025 index 128.9 (https://psa.gov.ph/price-indices/cpi-ir).
+
+Relevance and direction:
+Yes needs a published November 2026 national headline rate of 7.8% or higher in the PSA Summary Inflation Report. The fuel price falls lower the November index; this points to No.
+
+Working:
+- Threshold: 138.9 / 128.9 = 7.758% (rounds to 7.8%); 138.8 / 128.9 = 7.680% (7.7%). Yes needs a November index of at least 138.9, a month-on-month rise of at least +0.216% from 138.6. Rounded PSA indices reproduce the published year-on-year rate in 94 of 94 months, January 2019 to October 2026.
+- Net November change from the year-to-date totals: 68.55 - 50.75 = 17.80 (gasoline); 65.63 - 54.13 = 11.50 (diesel); equal to the sum of the four weekly moves.
+- Day-weighted November average versus the 27 Oct-2 Nov level: gasoline (2 x 0 + 7 x 3.50 - 7 x 13.30 - 7 x 14.80 - 7 x 17.80) / 30 = -9.89 Php/L; diesel 7 x (-1.00 - 5.10 - 8.90 - 11.50) / 30 = -6.18 Php/L.
+- Base level: mean of the "common price" entries in the 27 Oct-2 Nov NCR monitoring, RON 91 83.29 Php/L (9 entries), diesel 93.96 Php/L (11 entries). Changes: gasoline -11.9%, diesel -6.6%.
+- Effective October weights computed from the PSA 2018 weights and October item indices: gasoline 2.216%, diesel 0.946%. Contribution: -11.9% x 2.216% + -6.6% x 0.946% = -0.33 point if all areas follow the posted moves.
+- With that drag, all items other than gasoline and diesel need to add about +0.54 point in November (0.216 + 0.33) for the index to reach 138.9. Computed the same way from PSA item indices, their contribution in January-October 2026 was +0.80, +0.16, +0.61, +1.81, +0.04, +0.01, +0.17, +0.39, +0.87, +0.48 point: +0.54 or more in 4 of 10 months.

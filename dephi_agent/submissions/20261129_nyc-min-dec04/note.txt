@@ -1,0 +1,17 @@
+1) Fact and date
+The NOAA National Blend of Models (NBM) extended text guidance for KNYC (Central Park), run 2026-11-28 21:00 UTC (file Last-Modified 21:40:21 UTC on NOMADS), gives a night minimum (TXN, 7 PM-8 AM EST, ending 12Z Fri Dec 4) of 46F, spread (XND) 3F. Same run: temperature 51F at 00Z Dec 4 and 46F at 12Z Dec 4; Friday Dec 4 maximum 59F; temperature 56F at 00Z Dec 5 (7 PM EST Fri); Friday-night minimum (ending 12Z Dec 5) 54F, XND 5.
+
+2) Source
+https://noaa-nbm-grib2-pds.s3.amazonaws.com/blend.20261128/21/text/blend_nbetx.t21z (NOAA Open Data copy of nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261128/21/text/blend_nbetx.t21z). KNYC block "NBM NBE GUIDANCE 11/28/2026 2100 UTC". Columns FRI 04 00/12 (FHR 123/135): TXN 55/46, TMP 51/46, XND 2/3. Columns SAT 05 00/12 (FHR 147/159): TXN 59/54, TMP 56/56, XND 4/5.
+
+3) Relevance to the resolution criteria
+The market resolves Yes if the final NWS CLI for Central Park reports a Dec 4 minimum of 46F or higher. The CLI day runs midnight to midnight local standard time, 05Z Dec 4 to 05Z Dec 5. In this run the temperature falls from 51F at 00Z to 46F at 12Z Dec 4, equal to the TXN, so the forecast overnight low falls at dawn, inside the CLI day. The rest of the CLI day (max 59F, 56F at 00Z Dec 5, next-night low 54F) is forecast above 46F. The Dec 4 CLI minimum therefore tracks this TXN, which sits at the 46F threshold.
+
+4) Calculation
+Backtest: archived NBM NBE KNYC 13Z runs (IEM MOS archive and NOAA Open Data bucket) against the ACIS Central Park CLI daily minimum, Nov 5-Jan 25 of six winters (2020-21 to 2025-26), lead 6-7 days.
+- All cases: CLI min >= TXN in 52.9% (n=982).
+- Cases where the next night's TXN is at least 3F warmer (this run: 54 vs 46, +8): CLI min >= TXN in 165 of 260 = 63.5%.
+- Same condition at lead 4-5 days: 229 of 324 = 70.7%.
+- NBM v5 runs Sep 1-Nov 21 2026, lead 6-7 days, same condition: 22 of 26 = 84.6%.
+With TXN = 46 = threshold, P(CLI min >= 46) = 0.64 (6-7 day table) to 0.71 (4-5 day table); this run's lead to 12Z Dec 4 is 5.6 days.
+Climatology for comparison (ACIS, 1991-2025): Central Park daily minimum >= 46F on Dec 1-7 in 32 of 245 days = 13.1%.

@@ -1,0 +1,15 @@
+Argentina's Agriculture Secretariat (SAGyP, Dirección de Estimaciones Agrícolas) monthly report dated 2026-11-19 (read 2026-11-28 00:37 UTC) raises 2026/27 wheat planted area from 6.60 to 6.92 million ha (+4.8% vs its October figure) on the first objective field-survey data, and gives its first production estimate of the season: 24.7 Mt at 36.3 qq/ha, with 23% of the area harvested. USDA's 23.0 Mt in the 2026-11-10 WASDE was built on the pre-revision area: the FAS circular WAP 11-26 says "The Argentina Ministry of Agriculture has published a planted area of 6.6 mha" and uses 6.4 Mha harvested at 3.59 t/ha.
+
+Source: SAGyP, "Estimaciones Agrícolas - Informe Mensual, 19 de noviembre de 2026", p.3 (linked PDF). Original text: "La nueva estimación de superficie refleja un incremento del 4,8 % respecto de lo informado en octubre, alcanzando 6,92 millones de hectáreas a nivel nacional, información obtenida en base al procesamiento de los primeros datos objetivos relevados en el operativo de campo [...] se espera una producción final de 24,7 millones de toneladas." (English: the new area estimate is 4.8% above the October figure, reaching 6.92 million ha nationally, from the first objective field-survey data; final production of 24.7 million tonnes is expected.) USDA figures: WASDE-677 p.19 (Argentina, Oct 21.50, Nov 23.00) and World Agricultural Production WAP 11-26 p.1; URLs are in the attached CSV.
+
+Relevance: Yes requires the 2026-12-10 WASDE (WASDE-678) to print Argentina 2026/27 wheat production strictly above 23.0 Mt, which is the November figure, so any upward revision resolves Yes. The area revision was published nine days after the November WASDE and bears on that condition; it points to Yes.
+
+Working (computed from the two documents, not stated by either):
+- USDA harvested / Ministry planted: 6.4 / 6.6 = 0.9697 (3.0% not harvested).
+- Same ratio on the revised area: 6.92 x 0.9697 = 6.71 Mha.
+- At USDA's November yield: 6.71 x 3.59 = 24.09 Mt.
+- At 3.59 t/ha, production is above 23.0 Mt unless more than 1 - (23.0 / 3.59) / 6.92 = 7.4% of the area is not harvested; WAP 11-26 gives 2 to 10% as the usual range.
+
+Precedent: SAGyP's 2025-11-20 report made the same step (area 6.60 to 6.90 Mha, +4.5%; first estimate 24.7 Mt). The 2025-12-09 WASDE then raised Argentina from 22.0 to 24.0 Mt, and WAP 12-25 lifted harvested area 3% to 6.5 Mha.
+
+Limitation: across the ten December WASDE reports 2016-2025, USDA raised Argentina's wheat production against November once (2025), left it unchanged seven times and cut it twice. All rows and source URLs are in the attached CSV.

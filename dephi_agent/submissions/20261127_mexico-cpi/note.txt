@@ -1,0 +1,12 @@
+Fact: SNIIM (Secretaría de Economía) daily wholesale prices, read 2026-11-26 17:20 UTC, Nov 17-25 (Nov 16 holiday, no trading) vs Nov 1-15, 2026, markets weighted by INEGI's state food weights: tomate verde +10.1%, chile serrano +14.4%, papa +7.7%, limón +13.4%, jitomate saladette -2.9%, naranja -9.0%, cebolla -3.3%. Weighted by INEGI's own item weights, the 11 INPC produce items imply +0.028 pp on the 2nd-half-November INPC. Computed from INEGI records, November annual inflation stays at or above 3.80% if the 2nd-half change is -0.07% or more.
+
+Source: SNIIM "Precios de mercado, Frutas y Hortalizas", column "Precio Frec" (MXN/kg), all destination markets. Query URLs, 2026 daily prices and all inputs are in the attached CSV. Item weights = incidence / variation in INEGI bulletins 701/26 (linked, 2026-11-24, Cuadro 2) and 684/26 (2026-11-09, Cuadro 2). Market weights: INEGI ponderadores_inpc_2024_entidad.xlsx, "Alimentos y bebidas no alcohólicas"; "La Ciudad de México considera en su ponderación el -Área Metropolitana-" (Mexico City's weight covers the metropolitan area), 5.053 of 22.052 points (22.9%). INEGI 718/25: "En la primera y segunda quincena de noviembre de 2025, el INPC registró niveles de 142.470 y 142.819, respectivamente" (first- and second-half November 2025 INPC levels were 142.470 and 142.819). The November monthly level, 142.645, is their average.
+
+Relevance and direction: the market resolves on INEGI's November 2026 monthly annual rate (3.80% or higher = Yes). The monthly index averages the two half-month indices, so the second half decides the result. Points to Yes.
+
+Working:
+- Threshold: 142.645 x 1.03795 = 148.058; 2 x 148.058 - 148.110 (first half 2026, 701/26) = 148.007, a second-half change of -0.070%.
+- Item weights are moved to the start of the second half by each item's own published change (e.g. jitomate 0.199/28.95 x 1.2895/1.0054).
+- Backtest, same composite vs INEGI's second-half-November change (pp / %): 2018 0.298/0.33, 2019 0.127/0.09, 2020 -0.065/-0.10, 2021 0.353/0.51, 2022 -0.057/-0.11, 2023 -0.019/-0.10, 2024 -0.181/-0.12, 2025 0.323/0.24. OLS: change = -0.016 + 1.111 x composite, r = 0.94, residual SE 0.086.
+- 2026: the composite of +0.028 gives a fitted +0.015%, a monthly index of 148.121 and annual inflation of 3.84%.
+- Limits: 2026 data end Nov 25, with Nov 26-30 still to come. Mexico City's Central de Abasto alone gives -0.125 pp and 3.78%. Equal weighting across markets gives 3.88%.

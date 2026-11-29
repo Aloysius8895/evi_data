@@ -1,0 +1,15 @@
+TEMPLATE - fill after the ABARES December 2026 Australian Crop Report is published (scheduled Tuesday 2026-12-01, about 21:00-22:00 UTC on 2026-11-30). Replace every <...>. Delete this header before use. Do not send if <ABARES_DEC> could not be read from the ABARES page or data file itself.
+
+ABARES's Australian Crop Report, December 2026 edition (published <YYYY-MM-DD HH:MM> UTC, read <YYYY-MM-DD HH:MM> UTC) puts 2026-27 Australian wheat production at <ABARES_DEC> Mt, <up/down> from 29.9 Mt in its September 2026 edition. That is <ABARES_DEC minus 32.5, signed> Mt <above/below> the 32.50 Mt USDA printed for Australia in the 2026-11-10 WASDE (WASDE-677), the figure that is also this market's threshold.
+
+Source: ABARES, Australian Crop Report December 2026, <table name / page>, <direct URL of the report page or data file>. Key line: "<verbatim sentence or table row with the wheat figure>". USDA figure: WASDE-677 p.19, https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt .
+
+Relevance: Yes requires the 2026-12-10 WASDE (WASDE-678) to state Australia's 2026/27 wheat production strictly above 32.5 Mt, so it needs an upward revision from November. The ABARES figure is <above/below/equal to> that level and points to <Yes/No>.
+
+Working (computed from WASDE files; rows and URLs in the attached CSV): in the ten December reports 2016-2025 USDA raised Australia against November 6 times, left it unchanged twice and cut it twice. <ONLY IF VERIFIED FROM ABARES DECEMBER EDITIONS, add: "In <n> of those 10 years the December WASDE figure was within <x> Mt of the ABARES December figure published the week before"; list year, ABARES December figure, USDA December figure, each ABARES figure with its edition URL in the CSV.>
+
+Sending rule (pre-agreed check, main session):
+1. <ABARES_DEC> read from ABARES's own page or data file, not from a news article.
+2. Direction: <ABARES_DEC> >= 33.0 -> Yes; <= 32.5 -> No; between 32.5 and 33.0 -> do not send on this alone (USDA prints Australia to 0.1-0.5 Mt steps; outcome unclear).
+3. One direction per market: if note.txt (base-rate draft, Yes) was already sent and ABARES points to No, do not send the opposite direction.
+4. Attach wasde_dec_vs_nov_2016-2025.csv; link the ABARES page. If the ABARES page does not open without JavaScript, attach the PDF or data file as well and drop the CSV rows into the note.

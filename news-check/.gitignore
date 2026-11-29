@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/.gdelt_last_request
+data/.radar_seen.json
+data/radar_keywords.json
+*.log

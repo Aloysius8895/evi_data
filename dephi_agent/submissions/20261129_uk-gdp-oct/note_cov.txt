@@ -1,0 +1,14 @@
+Fact and date: ONS "Retail sales, Great Britain: October 2026" (released 2026-11-20 07:00 UTC, read 2026-11-29 05:43 UTC) gives: "Retail sales volumes are estimated to have risen by 0.7% in October 2026. This follows a fall of 0.6% in September 2026 (revised down from a 0.4% fall in our previous bulletin)". ONS "GDP monthly estimate, UK: September 2026" (released 2026-11-12, read 2026-11-29 05:43 UTC) gives September GDP +0.2% month on month and names retail as the largest drag on consumer-facing services that month: "The largest negative contribution to consumer-facing services in September 2026 came from retail trade, except of motor vehicles and motorcycles, which fell by 0.4%."
+
+Source:
+- https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest (bulletin dated 20 November 2026)
+- https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest (bulletin dated 12 November 2026; next release 11 December 2026)
+- ONS monthly GDP low-level industry dataset, SA CVM (released 2026-11-12), for the industry weight below.
+
+Relevance and direction: the market resolves Yes if the ONS first estimate of October 2026 GDP month-on-month growth (CVM, SA) is 0.1% or more, i.e. unrounded 0.05% or more. Retail trade (SIC 47) is one of the GDP output industries; its October volume rise adds to October GDP growth. Points to Yes.
+
+Working:
+1. SIC 47 share of total GVA, September 2026 (computed from the ONS low-level dataset, SA CVM) = 4.352%.
+2. Contribution to October GDP growth from retail = 0.7% x 0.04352 = +0.030 pp.
+3. Same industry in September GDP: -0.44% x 0.04352 = -0.019 pp. Swing in the retail contribution from September to October = +0.050 pp, against a September total of +0.2%.
+Limits: retail sales cover Great Britain while GDP covers the UK; ONS will revise September retail (now -0.6%) in the 11 December release, which changes the base for the October month-on-month figure.

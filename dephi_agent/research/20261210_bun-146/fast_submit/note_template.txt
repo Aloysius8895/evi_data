@@ -1,0 +1,8 @@
+GitHub's releases API for oven-sh/bun (read {read_at}) lists the release "{name}" with tag_name "{tag}" and published_at {published_at}. It is not a draft and has prerelease {prerelease_json}.
+
+Source: {api_url}
+Fields quoted from that API record: "tag_name": "{tag}", "name": "{name}", "draft": {draft_json}, "prerelease": {prerelease_json}, "published_at": "{published_at}", "target_commitish": "{target}". Release page: {html_url}. The release before it in the same API list is {prev_tag}, published_at {prev_published}.
+
+Relevance to the criteria: the Yes condition needs a release whose tag is exactly "{threshold_tag}" or a later semantic version of the form bun-vX.Y.Z, with published_at strictly after {win_start} and at or before {win_end}. This release meets the tag condition and the published_at condition. It points to Yes.
+
+Calculation: tag {tag} gives version ({ver_tuple}); the threshold {threshold_tag} gives ({thr_tuple}); compared as (major, minor, patch), ({ver_tuple}) {cmp_sign} ({thr_tuple}). published_at {published_at} is {after_h} hours after {win_start} and {before_h} hours before {win_end}.

@@ -1,0 +1,33 @@
+item,period,value,unit,source
+commits in bun-v1.3.0 not in bun-v1.2.23,2025-10-10T20:32:14Z,148,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.2.23...bun-v1.3.0
+commits in bun-v1.3.1 not in bun-v1.3.0,2025-10-22T07:53:48Z,120,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.0...bun-v1.3.1
+commits in bun-v1.3.2 not in bun-v1.3.1,2025-11-08T07:57:10Z,127,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.1...bun-v1.3.2
+commits in bun-v1.3.3 not in bun-v1.3.2,2025-11-21T19:32:02Z,89,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.2...bun-v1.3.3
+commits in bun-v1.3.4 not in bun-v1.3.3,2025-12-07T04:53:19Z,77,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.3...bun-v1.3.4
+commits in bun-v1.3.5 not in bun-v1.3.4,2025-12-17T16:55:41Z,48,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.4...bun-v1.3.5
+commits in bun-v1.3.6 not in bun-v1.3.5,2026-01-13T02:27:21Z,108,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.5...bun-v1.3.6
+commits in bun-v1.3.7 not in bun-v1.3.6,2026-01-27T07:04:03Z,126,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.6...bun-v1.3.7
+commits in bun-v1.3.8 not in bun-v1.3.7,2026-01-29T10:38:16Z,12,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.7...bun-v1.3.8
+commits in bun-v1.3.9 not in bun-v1.3.8,2026-02-08T09:31:23Z,39,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.8...bun-v1.3.9
+commits in bun-v1.3.10 not in bun-v1.3.9,2026-02-26T07:08:20Z,112,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.9...bun-v1.3.10
+commits in bun-v1.3.11 not in bun-v1.3.10,2026-03-18T04:31:40Z,134,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.10...bun-v1.3.11
+commits in bun-v1.3.12 not in bun-v1.3.11,2026-04-10T03:04:46Z,125,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.11...bun-v1.3.12
+commits in bun-v1.3.13 not in bun-v1.3.12,2026-04-20T08:07:57Z,116,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.12...bun-v1.3.13
+commits in bun-v1.3.14 not in bun-v1.3.13,2026-05-13T03:48:28Z,332,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.13...bun-v1.3.14
+commits in bun-v1.4.0 not in bun-v1.3.14,2026-08-20T14:07:21Z,2036,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.3.14...bun-v1.4.0
+commits in bun-v1.4.1 not in bun-v1.4.0,2026-09-04T08:33:19Z,476,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.0...bun-v1.4.1
+commits in bun-v1.4.2 not in bun-v1.4.1,2026-09-05T05:55:48Z,12,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.1...bun-v1.4.2
+commits in bun-v1.4.3 not in bun-v1.4.2,2026-10-10T05:24:54Z,512,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.2...bun-v1.4.3
+commits in bun-v1.4.4 not in bun-v1.4.3,2026-10-22T10:11:32Z,172,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.3...bun-v1.4.4
+commits in bun-v1.4.5 not in bun-v1.4.4,2026-11-19T08:47:28Z,24,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.4...bun-v1.4.5
+commits on main after bun-v1.4.4 (merge base 38afee6c84),read 2026-11-26T18:25Z,331,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.4...main
+bun-v1.4.5 vs main,read 2026-11-26T18:25Z,"diverged: main ahead 331, behind 24",status,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.5...main
+main commits after bun-v1.4.4 whose PR number also appears in bun-v1.4.5 (#46498 #46533 #46588 #47596 #47601 #47615 #47625 #47779 #47981 #48769 #48774 #48776 #48799 #48986 #49144 #49287 #49288 #49289),read 2026-11-26T18:25Z,18,commits,https://api.github.com/repos/oven-sh/bun/compare/bun-v1.4.4...bun-v1.4.5
+main commits after bun-v1.4.4 not in any release,read 2026-11-26T18:25Z,313,commits (331-18),computed
+median of the 21 per-release counts above,1.3.0-1.4.5,120,commits,computed
+releases with count >= 313,1.3.0-1.4.5,4 of 21 (1.3.14 332; 1.4.0 2036; 1.4.1 476; 1.4.3 512),releases,computed
+branch release/bun-v1.4.5 created from main commit 9ea3c693a2,2026-11-13T00:39:01Z,created,event,https://api.github.com/repos/oven-sh/bun/activity?ref=refs/heads/release/bun-v1.4.5
+branch release/bun-v1.4.5 deleted,2026-11-13T06:25:15Z,deleted,event,https://api.github.com/repos/oven-sh/bun/activity?ref=refs/heads/release/bun-v1.4.5
+branch release/bun-v1.4.5 created again from bun-v1.4.4 commit 38afee6c84,2026-11-19T03:21:37Z,created,event,https://api.github.com/repos/oven-sh/bun/activity?ref=refs/heads/release/bun-v1.4.5
+GitHub release bun-v1.4.5 published,2026-11-19T08:47:28Z,published,event,https://api.github.com/repos/oven-sh/bun/releases/tags/bun-v1.4.5
+branches matching refs/heads/release/,read 2026-11-26T18:25Z,release/bun-v1.4.5 only,refs,https://api.github.com/repos/oven-sh/bun/git/matching-refs/heads/release/

@@ -1,0 +1,7 @@
+The House of Representatives plenary passed a resolution extending the {sess} Diet session by {days} days, to {new_end_en}. The House's official record ({record_en}) reads: "{quote_ja}" (translation: {quote_en}).
+
+Source: House of Representatives, {record_en} ({record_ja}), {link}. {timing_line} Read {read_utc} UTC; HTTP Last-Modified {last_modified}.
+
+Relevance: Yes requires a House of Representatives plenary resolution extending the {sess} session beyond {sched_close_en}, voted after {win_open} UTC and at or before {win_close} UTC. {window_line} The new closing date, {new_end_en}, is after {sched_close_en}. It points to Yes.
+
+Calculation: scheduled close {sched_close_iso} (convened {convened_iso}, {orig_days} days, shugiin.go.jp session list). Extension: {start_en} + {days} days - 1 = {new_end_en}, {days} days after the scheduled close.

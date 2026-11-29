@@ -1,0 +1,44 @@
+#### OCT 0,59 (real page)
+DO NOT SEND
+reading 0.59%  food_hat 2.523%  P(yes) 0.328-0.481  model decision NONE  locked: None (no earlier send found)
+  median TK 2025-11..2026-10       sigma 0.35  mean H 1.019  P(yes) 0.470
+  median TK 2025-11..2026-10       sigma 0.45  mean H 1.019  P(yes) 0.477
+  median TK 2025-11..2026-10       sigma 0.55  mean H 1.019  P(yes) 0.481
+  median TK Novembers 2022-2025    sigma 0.35  mean H 0.889  P(yes) 0.328
+  median TK Novembers 2022-2025    sigma 0.45  mean H 0.889  P(yes) 0.364
+  median TK Novembers 2022-2025    sigma 0.55  mean H 0.889  P(yes) 0.388
+  reason: P(yes) range 0.328-0.481 is not all <= 0.35 or all >= 0.65
+#### hypothetical Nov -2,50
+SEND NO
+reading -2.5%  food_hat 1.700%  P(yes) 0.154-0.340  model decision NO  locked: None (no earlier send found)
+  median TK 2025-11..2026-10       sigma 0.35  mean H 0.818  P(yes) 0.258
+  median TK 2025-11..2026-10       sigma 0.45  mean H 0.818  P(yes) 0.307
+  median TK 2025-11..2026-10       sigma 0.55  mean H 0.818  P(yes) 0.340
+  median TK Novembers 2022-2025    sigma 0.35  mean H 0.688  P(yes) 0.154
+  median TK Novembers 2022-2025    sigma 0.45  mean H 0.688  P(yes) 0.214
+  median TK Novembers 2022-2025    sigma 0.55  mean H 0.688  P(yes) 0.258
+  wrote C:\Users\User\AppData\Local\Temp\claude\5224c2694f8db20e\74ef8f44-858b-43ab-b1f8-da3dfcf953d2\scratchpad\dry\r-2,50\note_turkis.txt (2387 chars) and turkstat_food_vs_turkis_2020_2026.csv
+  NEXT: fresh evidence-reviewer round before any submit (pre-scored about 6.1, below the 7.0 / D1>=7 bar; see notes.md 'Türk-İş 厨房通胀'). Sending first also locks this market's direction before ITO (12-01).
+  links[]: https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/
+#### hypothetical Nov 2,00
+DO NOT SEND
+reading 2.0%  food_hat 2.899%  P(yes) 0.427-0.575  model decision NONE  locked: None (no earlier send found)
+  median TK 2025-11..2026-10       sigma 0.35  mean H 1.111  P(yes) 0.575
+  median TK 2025-11..2026-10       sigma 0.45  mean H 1.111  P(yes) 0.558
+  median TK 2025-11..2026-10       sigma 0.55  mean H 1.111  P(yes) 0.548
+  median TK Novembers 2022-2025    sigma 0.35  mean H 0.981  P(yes) 0.427
+  median TK Novembers 2022-2025    sigma 0.45  mean H 0.981  P(yes) 0.443
+  median TK Novembers 2022-2025    sigma 0.55  mean H 0.981  P(yes) 0.453
+  reason: P(yes) range 0.427-0.575 is not all <= 0.35 or all >= 0.65
+#### hypothetical Nov 7,00
+SEND YES
+reading 7.0%  food_hat 4.231%  P(yes) 0.682-0.868  model decision YES  locked: None (no earlier send found)
+  median TK 2025-11..2026-10       sigma 0.35  mean H 1.436  P(yes) 0.868
+  median TK 2025-11..2026-10       sigma 0.45  mean H 1.436  P(yes) 0.808
+  median TK 2025-11..2026-10       sigma 0.55  mean H 1.436  P(yes) 0.762
+  median TK Novembers 2022-2025    sigma 0.35  mean H 1.306  P(yes) 0.772
+  median TK Novembers 2022-2025    sigma 0.45  mean H 1.306  P(yes) 0.719
+  median TK Novembers 2022-2025    sigma 0.55  mean H 1.306  P(yes) 0.682
+  wrote C:\Users\User\AppData\Local\Temp\claude\5224c2694f8db20e\74ef8f44-858b-43ab-b1f8-da3dfcf953d2\scratchpad\dry\r7,00\note_turkis.txt (2385 chars) and turkstat_food_vs_turkis_2020_2026.csv
+  NEXT: fresh evidence-reviewer round before any submit (pre-scored about 6.1, below the 7.0 / D1>=7 bar; see notes.md 'Türk-İş 厨房通胀'). Sending first also locks this market's direction before ITO (12-01).
+  links[]: https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/

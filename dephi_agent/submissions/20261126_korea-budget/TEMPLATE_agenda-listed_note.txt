@@ -1,0 +1,22 @@
+1) Fact
+The National Assembly's plenary-schedule open API (service nekcaiymatialqlxr), read {READ_UTC} UTC, lists "{BUDGET_LINE_KO}" as item {ITEM_NO} of {N_ITEMS} on the order of business of plenary sitting {TITLE_KO}, called for 2026-12-01 at {AGENDA_TIME} KST. At {PREV_READ_UTC} UTC the same row had {PREV_STATE}. A sitting on 1 December at {AGENDA_TIME} KST is {MARGIN} before 23:59 KST on 2 December. National Assembly Act art. 106-2(10) ends unlimited debate on the budget, and any plenary sitting in progress, at midnight on 1 December.
+
+2) Source
+- National Assembly Secretariat, open API "본회의 일정": https://open.assembly.go.kr/portal/openapi/nekcaiymatialqlxr?Type=json&UNIT_CD=100022&MEETTING_DATE=2026-12-01 (the server returns HTTP 400 to curl's default User-Agent and the JSON to a browser User-Agent; the response read at {READ_UTC} UTC is copied unchanged in the attached file, Part A). Row: MEETTING_DATE "2026-12-01", MEETTING_TIME "{AGENDA_TIME}", TITLE "{TITLE_KO}", CONTS "... {BUDGET_LINE_KO} ...". The full schedule responses read at {PREV_READ_UTC} UTC and {CHANGE_READ_UTC} UTC are in Part C.
+- National Assembly Act (국회법, in force 2026-10-02, Act No. 21883), https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289167&efYd=20261002 , art. 106-2(10): "예산안등과 제85조의3제4항에 따라 지정된 세입예산안 부수 법률안에 대해서는 제1항부터 제9항까지를 매년 12월 1일까지 적용하고, 같은 항에 따라 실시 중인 무제한토론, 계속 중인 본회의, 제출된 무제한토론의 종결동의에 대한 심의절차 등은 12월 1일 밤 12시에 종료한다." (English: "For the budget bills and the revenue-budget-attendant bills designated under Article 85-3(4), paragraphs 1 to 9 apply until 1 December each year; unlimited debate under way under those paragraphs, a plenary sitting in progress, and the deliberation of a submitted motion to close unlimited debate end at 12 midnight on 1 December.")
+- Past sittings: official plenary minutes (국회본회의 회의록), record.assembly.go.kr, read 2026-11-26 and 2026-11-27. Ids, front-page start times and time stamps are in the attached file, Part B.
+
+3) Relevance and direction
+Yes needs the plenary vote on the 2027 budget at or before 2026-12-02T14:59Z (23:59 KST on 2 Dec). The record puts the budget on the order of business of a 1 December sitting, one day before that limit. From 2014 to 2025, seven plenary sittings held on 2 December had the budget on the order of business (2014, 2015, 2016, 2017, 2020, 2021, 2025); three of them (2014, 2020, 2025) reached the budget vote before 23:59. This points to Yes.
+
+4) Working
+Lag = start time on the minutes' front page -> first time stamp after the budget vote. The front-page time is the last time announced for the sitting.
+2014 (id 38908): 17:00 -> 22:24 = 5 h 24 min
+2015 (ids 40074, 40075): 20:00 -> 01:00 on 3 Dec = 5 h 00 min
+2016 (ids 41876, 41877): 22:00 -> 04:09 on 3 Dec = 6 h 09 min
+2017 (ids 42691, 42693): 21:00 -> 00:44 on 6 Dec = 75 h 44 min (budget called 21:33, suspended 21:48, not resumed)
+2020 (id 45563): 20:00 -> 20:49 = 0 h 49 min
+2021 (ids 46397, 46398): 20:00 -> 09:45 on 3 Dec = 13 h 45 min
+2025 (id 55912): 20:30 -> 23:52 = 3 h 22 min
+{AGENDA_TIME} on 1 Dec to 23:59 on 2 Dec = {MARGIN}. Six of the seven lags are shorter (longest 13 h 45 min); the 2017 lag is longer.
+Limits: the API time and agenda of a future sitting can still change. Front-page times are the final times: the 2015 sitting had been set for 14:00 (Kyunghyang Shinmun, 2015-12-02 13:44 UTC: "오후 2시로 예정된 본회의는 연기됐다"; Money Today, 2015-12-02 06:03 UTC: "당초 오후 2시로 예정된 이날 본회의") and its minutes print 20:00; the API row for 2 Dec 2014 still shows 14:00 while the minutes print 17:00. In 2015, 2016, 2017 and 2021 the budget was on the 2 December order of business and was not voted that day; in 2021 it was item 84 and the sitting was suspended at 22:01 before reaching it.

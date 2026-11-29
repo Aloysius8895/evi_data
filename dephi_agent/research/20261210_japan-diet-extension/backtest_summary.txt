@@ -1,0 +1,28 @@
+rows 31 sessions 29 first 1989-05-28 last 2026-07-17
+[1989-2026, sessions 114-221] n=31 lead-days distribution (scheduled end minus vote date): {0: 18, 1: 8, 2: 5}
+   scheduled end on Sat/Sun: n=10; vote weekday: {'Sun': 1, 'Thu': 1, 'Fri': 8}
+      114 ordinary end 1989-05-28 Sun vote 1989-05-28 Sun plenary opened 00:10 JST
+      127 special end 1993-08-14 Sat vote 1993-08-12 Thu plenary opened 12:03 JST
+      131 extraordinary end 1994-12-03 Sat vote 1994-12-02 Fri plenary opened 13:00 JST
+      162 ordinary end 2005-06-19 Sun vote 2005-06-17 Fri plenary opened 16:03 JST
+      166 ordinary end 2007-06-23 Sat vote 2007-06-22 Fri plenary opened 13:03 JST
+      168 extraordinary end 2007-11-10 Sat vote 2007-11-09 Fri plenary opened 13:03 JST
+      168 extraordinary end 2007-12-15 Sat vote 2007-12-14 Fri plenary opened 13:03 JST
+      169 ordinary end 2008-06-15 Sun vote 2008-06-13 Fri plenary opened 13:02 JST
+      170 extraordinary end 2008-11-30 Sun vote 2008-11-28 Fri plenary opened 17:02 JST
+      216 extraordinary end 2024-12-21 Sat vote 2024-12-20 Fri plenary opened 17:02 JST
+   scheduled end on a weekday: n=21; lead-days: {0: 17, 1: 3, 2: 1}
+   plenary opened 20:00 or later / after midnight: [('114', '1989-05-28', '00:10'), ('122', '1991-12-10', '22:42'), ('128', '1993-12-15', '23:03'), ('192', '2016-12-14', '22:02')]
+   extraordinary-session votes: 16
+[2000-2026] n=21 lead-days distribution (scheduled end minus vote date): {0: 10, 1: 7, 2: 4}
+   scheduled end on Sat/Sun: n=7; vote weekday: {'Fri': 7}
+      162 ordinary end 2005-06-19 Sun vote 2005-06-17 Fri plenary opened 16:03 JST
+      166 ordinary end 2007-06-23 Sat vote 2007-06-22 Fri plenary opened 13:03 JST
+      168 extraordinary end 2007-11-10 Sat vote 2007-11-09 Fri plenary opened 13:03 JST
+      168 extraordinary end 2007-12-15 Sat vote 2007-12-14 Fri plenary opened 13:03 JST
+      169 ordinary end 2008-06-15 Sun vote 2008-06-13 Fri plenary opened 13:02 JST
+      170 extraordinary end 2008-11-30 Sun vote 2008-11-28 Fri plenary opened 17:02 JST
+      216 extraordinary end 2024-12-21 Sat vote 2024-12-20 Fri plenary opened 17:02 JST
+   scheduled end on a weekday: n=14; lead-days: {0: 10, 1: 3, 2: 1}
+   plenary opened 20:00 or later / after midnight: [('192', '2016-12-14', '22:02')]
+   extraordinary-session votes: 10

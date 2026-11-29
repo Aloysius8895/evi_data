@@ -1,0 +1,12 @@
+1) Fact: The English Wikipedia siteinfo API returned query.statistics.articles = 7,270,670 at 2026-11-28 22:18 UTC (7,270,594 at 18:37 UTC the same day; 7,270,089 at 2026-11-27 18:37 UTC). Reaching 7,275,500 at 2026-12-10 12:00 UTC needs 4,830 more articles in 11.57 days, 417.4 per day. Over the last 7 days the count grew 435.3 per day; over the last 28 days, 467.2 per day.
+
+2) Source: https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json (the market's listed source), queried at the times above; each reading is a row in the attached CSV (section article_count). Readings before 2026-11-26 are the Main Page {{NUMBEROFARTICLES}} value in Wayback Machine captures, dated by the page's parser-cache time, one capture URL per row. The deletion log (MediaWiki API list=logevents, type=delete) for 2026-11-26 to 11-28 shows 31, 0 and 6 Expired-LLMPROD main-namespace deletions per day; the largest single day since 2026-10-23 was 212 (2026-10-26). Category:AI-generated content proposed for deletion held 292 pages at 22:18 UTC.
+
+3) Relevance: Yes requires articles >= 7,275,500 when queried at 2026-12-10T12:00:00Z. The latest reading and recent growth put the count above that level on Dec 10, which points to Yes.
+
+4) Working (computed, inputs in CSV):
+required = (7,275,500 - 7,270,670) / 11.57 days = 417.4/day
+7-day pace: (7,270,670 - count 7 days earlier) / 7 = 435.3/day -> 7,270,670 + 435.3 x 11.57 = 7,275,706
+28-day pace: 467.2/day -> 7,276,075
+pace since 2026-10-23 01:01 UTC (end of the Oct 20-22 batch deletion of 2,622 pages): (7,270,670 - 7,253,923) / 36.89 days = 454.0/day -> 7,275,923
+Margin at the 7-day pace: +206 articles; at the 28-day pace: +575. Counts 7 and 28 days earlier are interpolated between the dated readings in the CSV.

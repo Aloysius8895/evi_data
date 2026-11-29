@@ -1,0 +1,53 @@
+Verbatim excerpts behind the note on ARC-AGI-3 repeat runs (market 0xa96dc716066329d666f3c50e6d8f71c701347296)
+Compiled 2026-11-26 17:30 UTC.
+
+=== 1. Team technical report ===
+Y. C. Chen, S. Frieder, "Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3", Technical Report, November 2026.
+URL: https://github.com/ycchen-tw/ARC-Forge-2026/blob/main/paper.pdf
+(Repository created 2026-11-09 21:50:57 UTC; commit "Add the paper ... (paper.pdf)" 2026-11-09 22:39:15 UTC; license MIT-0. Mirror: https://github.com/fieldsmodelorg/ARC-Forge)
+
+PDF page 5, Section 2.2 "Selected submissions and repeated runs":
+"Each submission of a notebook version runs the whole system again on the hidden tasks, so resubmitting an identical version gives a repeat measurement. We submitted each selected version two to five times, including identical late resubmissions after the deadline, which we use only as repeat measurements."
+"On ARC-AGI-3 the base version averages 74.55 and the toolkit variant 75.32. Scores of a single version span up to 5.00 points on ARC-AGI-2 and 5.94 points on ARC-AGI-3, while the two means of a track differ by less than one point."
+
+PDF page 6, Table 2 (ARC-AGI-3 rows; columns: Configuration, Submission, Public, Runs, Mean (range)):
+"Base (v35): compressed model, no RL weights; first-generation harness with a click report and a read-only reviewer | 57678190 | 75.56 | 3 | 74.55 (71.07-77.01)"
+"Toolkit + late RL (v40): adds a moving-camera toolkit, game cards for the reviewer, a final-call notice, and an in-place switch to RL weights after 6h | 57846476 | 75.44 | 2 | 75.32 (75.20-75.44)"
+Table caption: "'Public' is the public-leaderboard score of the selected submission. 'Runs' counts scored submissions of the identical notebook version (including post-deadline resubmissions used only as repeats), and 'Mean (range)' summarizes their scores."
+Page 5: "Each score is a Kaggle public-leaderboard score: it covers part of the hidden tasks, not the public development set, and private results were not available at the time of writing."
+
+PDF page 10, Section 3.6 "Interpreting variation across runs":
+"In a separate ARC-AGI-3 check, two identical configurations scored 78.6 and 79.4 across 25 games; the paired per-game differences had a standard deviation of 19.2 points. That statistic measures variation across games within a paired comparison, not the standard deviation of an aggregate score across many runs."
+
+PDF page 59, Section 14.2 "Limitations":
+"The two scores in the abstract, 87.22 on ARC-AGI-2 and 75.56 on ARC-AGI-3, are single runs on the public leaderboard, which covers part of the hidden tasks; private results were not available at the time of writing. ... the 75.56 run is one of three (mean 74.55)."
+
+=== 2. Kaggle competition pages (read 2026-11-26 17:16-17:24 UTC) ===
+Leaderboard, public tab: https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard
+"The competition has ended. The private leaderboard will become available after the results are verified."
+"This leaderboard is calculated with approximately 50% of the test data. The final results will be based on the other 50%, so the final standings may be different."
+Rank | Team | Score | Entries
+1 | Yi-Chia Chen @ Fields Model | 75.56 | 50
+2 | Tufa Labs | 70.24 | 180
+3 | NVARC3 | 60.95 | 81
+4 | xz | 58.59 | 16
+5 | Team Turducken | 56.02 | 218
+
+Data page: https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/data
+"Note: Competition evaluation uses a separate, private set of 110 games that your agent has never seen. Half of these are used for the Public Leaderboard score, and the other half for the Private Leaderboard score."
+
+Rules page: https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/rules
+"b. You may select up to two (2) Final Submissions for judging."
+"The potential winner(s) are determined solely by the leaderboard ranking on the Private Leaderboard, subject to compliance with these Rules."
+
+=== 3. Calculation ===
+Runs of 57678190 (n = 3, mean 74.55, min 71.07, max 77.01):
+  third run = 3 x 74.55 - 71.07 - 77.01 = 75.57  (= the 75.56 public run, within rounding)
+  sample SD = sqrt(((71.07-74.55)^2 + (75.57-74.55)^2 + (77.01-74.55)^2) / 2) = sqrt(19.20 / 2) = 3.10
+Runs of 57846476 (n = 2): 75.20, 75.44, mean 75.32
+Minimum over all 5 runs: 71.07 > 70.24 (Tufa Labs, public rank 2)
+Run mean minus Tufa Labs public score: 74.55 - 70.24 = 4.31 ; 75.32 - 70.24 = 5.08
+Public gap: 75.56 - 70.24 = 5.32
+Per-game paired SD of identical runs (report, p.10) = 19.2 ; over a 55-game half: 19.2 / sqrt(55) = 2.59 ; 5.32 / 2.59 = 2.05
+
+Limits: all run scores are public-half scores; private scores are unpublished. Tufa Labs' repeat runs and per-game scores are not public.

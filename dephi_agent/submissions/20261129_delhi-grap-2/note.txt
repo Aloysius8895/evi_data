@@ -1,0 +1,11 @@
+Fact and date: The IMD "Air Quality and Weather Bulletin for Delhi" dated 28/11/2026 (Time of Issue 1330hrs IST; file Last-Modified Sat, 28 Nov 2026 12:10:14 GMT) states: "The air quality over Delhi was in the Poor category with CPCB AQI 226 at 4PM on 27.11.2026." Its forecast: Poor on 28.11.2026, Very Poor on 29.11.2026 to 30.11.2026, Poor on 01.12.2026, and "The outlook for the subsequent 6 Days: The air quality is likely to be in the Poor to Very Poor category." Predicted ventilation index: 1800, 3500, 3000 and 1800 m2/s on 28.11 to 01.12.2026 (the bulletin states that below 6000 m2/s is unfavorable for dispersion). The bulletin contains no "Severe" forecast for any day.
+
+Source: India Meteorological Department, Environment Monitoring and Research Center, https://nwp.imd.gov.in/silam/aqbulletin.pdf (the file is overwritten daily; the 28.11.2026 issue, read 2026-11-28 22:26 UTC, is attached).
+
+Relevance to the resolution criteria: Yes requires a new CAQM order invoking GRAP Stage III (Severe, AQI 401-450) or Stage IV (AQI > 450) issued or effective after 2026-12-02 00:00 UTC and at or before 2026-12-11 18:30 UTC. This is the first IMD bulletin whose 6-day outlook begins on the window's first day: it covers 2-7 Dec 2026, 6 of the 10 Indian calendar days in the window (2-11 Dec), with a forecast ceiling of Very Poor (AQI 301-400), one category below the Stage III band. CAQM's GRAP order list (https://caqm.nic.in/website/api/Home/Getlatestdocumentpolicy?category=10&subcategory=18, read 2026-11-28 22:26 UTC, 94 rows) still shows the 17.11.2026 Stage III revocation as the latest Stage III/IV action; no newer order is listed.
+
+Working:
+- Outlook dates: issue date 28.11 + 4 forecast days (28.11 to 01.12) -> subsequent 6 days = 02.12 to 07.12.2026.
+- Window coverage: 02.12 to 07.12 = 6 days; window in IST = 02.12 05:30 to 12.12 00:00 = 10 calendar days; 6/10 = 60%.
+- Gap to the Stage III band: 401 - 226 (27.11 4PM) = 175 AQI points.
+- Limitation: Very Poor spans up to AQI 400, and CAQM has invoked Stage III ahead of forecast Severe days at Very Poor readings (for example 354 at 4PM on 16.01.2026, PIB PRID 2215456), so the outlook lowers but does not exclude an invocation in 2-7 Dec. Days 8-11 Dec are outside this outlook.

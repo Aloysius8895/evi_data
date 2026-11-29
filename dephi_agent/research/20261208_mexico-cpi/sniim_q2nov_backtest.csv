@@ -1,0 +1,634 @@
+row_type,year,item,value,unit,n_series,source
+
+sniim_change,2018,Jitomate (Tomate Saladette),27.05,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",58,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2018,Jitomate,0.1859,pp,,weight x sniim_change
+
+sniim_change,2018,Tomate verde (Tomate Verde),4.67,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",41,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2018,Tomate verde,0.0077,pp,,weight x sniim_change
+
+sniim_change,2018,Chile serrano (Chile Serrano),-0.33,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2018,Chile serrano,-0.0003,pp,,weight x sniim_change
+
+sniim_change,2018,Chile poblano (Chile Poblano),3.18,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2018,Chile poblano,0.0013,pp,,weight x sniim_change
+
+sniim_change,2018,Cebolla (Cebolla Bola),-5.12,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",36,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2018,Cebolla,-0.0188,pp,,weight x sniim_change
+
+sniim_change,2018,Calabacita (Calabacita Italiana),22.21,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2018,Calabacita,0.0301,pp,,weight x sniim_change
+
+sniim_change,2018,Papa y otros tuberculos (Papa Alpha),3.88,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",47,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2018,Papa y otros tuberculos,0.0136,pp,,weight x sniim_change
+
+sniim_change,2018,Limon (Limon s/semilla),-1.67,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",20,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2018,Limon,-0.0019,pp,,weight x sniim_change
+
+sniim_change,2018,Naranja (Naranja Valencia mediana),-3.89,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",26,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2018,Naranja,-0.0052,pp,,weight x sniim_change
+
+sniim_change,2018,Platanos (Platano Tabasco),1.18,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",28,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2018,Platanos,0.0024,pp,,weight x sniim_change
+
+sniim_change,2018,Aguacate (Aguacate Hass),-0.02,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",43,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2018,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2018,Aguacate,-0.0000,pp,,weight x sniim_change
+
+sniim_change,2019,Jitomate (Tomate Saladette),-0.67,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",56,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2019,Jitomate,-0.0046,pp,,weight x sniim_change
+
+sniim_change,2019,Tomate verde (Tomate Verde),10.40,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2019,Tomate verde,0.0172,pp,,weight x sniim_change
+
+sniim_change,2019,Chile serrano (Chile Serrano),-1.46,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",42,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2019,Chile serrano,-0.0014,pp,,weight x sniim_change
+
+sniim_change,2019,Chile poblano (Chile Poblano),0.27,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",41,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2019,Chile poblano,0.0001,pp,,weight x sniim_change
+
+sniim_change,2019,Cebolla (Cebolla Bola),18.34,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",27,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2019,Cebolla,0.0674,pp,,weight x sniim_change
+
+sniim_change,2019,Calabacita (Calabacita Italiana),-5.27,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",36,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2019,Calabacita,-0.0071,pp,,weight x sniim_change
+
+sniim_change,2019,Papa y otros tuberculos (Papa Alpha),-1.06,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",46,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2019,Papa y otros tuberculos,-0.0037,pp,,weight x sniim_change
+
+sniim_change,2019,Limon (Limon s/semilla),-3.37,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",20,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2019,Limon,-0.0039,pp,,weight x sniim_change
+
+sniim_change,2019,Naranja (Naranja Valencia mediana),-7.07,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",27,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2019,Naranja,-0.0095,pp,,weight x sniim_change
+
+sniim_change,2019,Platanos (Platano Tabasco),1.72,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",26,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2019,Platanos,0.0036,pp,,weight x sniim_change
+
+sniim_change,2019,Aguacate (Aguacate Hass),-1.58,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",45,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2019,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2019,Aguacate,-0.0020,pp,,weight x sniim_change
+
+sniim_change,2020,Jitomate (Tomate Saladette),1.50,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",46,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2020,Jitomate,0.0103,pp,,weight x sniim_change
+
+sniim_change,2020,Tomate verde (Tomate Verde),-4.71,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",34,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2020,Tomate verde,-0.0078,pp,,weight x sniim_change
+
+sniim_change,2020,Chile serrano (Chile Serrano),-7.20,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",36,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2020,Chile serrano,-0.0067,pp,,weight x sniim_change
+
+sniim_change,2020,Chile poblano (Chile Poblano),-4.09,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",35,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2020,Chile poblano,-0.0017,pp,,weight x sniim_change
+
+sniim_change,2020,Cebolla (Cebolla Bola),-17.41,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",21,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2020,Cebolla,-0.0640,pp,,weight x sniim_change
+
+sniim_change,2020,Calabacita (Calabacita Italiana),-9.14,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",34,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2020,Calabacita,-0.0124,pp,,weight x sniim_change
+
+sniim_change,2020,Papa y otros tuberculos (Papa Alpha),0.47,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",37,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2020,Papa y otros tuberculos,0.0017,pp,,weight x sniim_change
+
+sniim_change,2020,Limon (Limon s/semilla),0.10,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",20,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2020,Limon,0.0001,pp,,weight x sniim_change
+
+sniim_change,2020,Naranja (Naranja Valencia mediana),-0.22,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2020,Naranja,-0.0003,pp,,weight x sniim_change
+
+sniim_change,2020,Platanos (Platano Tabasco),0.61,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",19,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2020,Platanos,0.0013,pp,,weight x sniim_change
+
+sniim_change,2020,Aguacate (Aguacate Hass),-4.99,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",37,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2020,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2020,Aguacate,-0.0062,pp,,weight x sniim_change
+
+sniim_change,2021,Jitomate (Tomate Saladette),31.86,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",55,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2021,Jitomate,0.2190,pp,,weight x sniim_change
+
+sniim_change,2021,Tomate verde (Tomate Verde),18.25,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",37,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2021,Tomate verde,0.0302,pp,,weight x sniim_change
+
+sniim_change,2021,Chile serrano (Chile Serrano),5.34,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2021,Chile serrano,0.0050,pp,,weight x sniim_change
+
+sniim_change,2021,Chile poblano (Chile Poblano),12.79,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",38,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2021,Chile poblano,0.0052,pp,,weight x sniim_change
+
+sniim_change,2021,Cebolla (Cebolla Bola),-8.42,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",30,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2021,Cebolla,-0.0309,pp,,weight x sniim_change
+
+sniim_change,2021,Calabacita (Calabacita Italiana),12.40,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",34,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2021,Calabacita,0.0168,pp,,weight x sniim_change
+
+sniim_change,2021,Papa y otros tuberculos (Papa Alpha),0.74,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",43,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2021,Papa y otros tuberculos,0.0026,pp,,weight x sniim_change
+
+sniim_change,2021,Limon (Limon s/semilla),10.57,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",21,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2021,Limon,0.0121,pp,,weight x sniim_change
+
+sniim_change,2021,Naranja (Naranja Valencia mediana),-3.69,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",25,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2021,Naranja,-0.0050,pp,,weight x sniim_change
+
+sniim_change,2021,Platanos (Platano Tabasco),-0.03,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2021,Platanos,-0.0001,pp,,weight x sniim_change
+
+sniim_change,2021,Aguacate (Aguacate Hass),-2.51,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2021,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2021,Aguacate,-0.0031,pp,,weight x sniim_change
+
+sniim_change,2022,Jitomate (Tomate Saladette),-2.96,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",53,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2022,Jitomate,-0.0203,pp,,weight x sniim_change
+
+sniim_change,2022,Tomate verde (Tomate Verde),-12.62,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2022,Tomate verde,-0.0209,pp,,weight x sniim_change
+
+sniim_change,2022,Chile serrano (Chile Serrano),43.82,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2022,Chile serrano,0.0408,pp,,weight x sniim_change
+
+sniim_change,2022,Chile poblano (Chile Poblano),9.62,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",37,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2022,Chile poblano,0.0039,pp,,weight x sniim_change
+
+sniim_change,2022,Cebolla (Cebolla Bola),-14.35,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",30,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2022,Cebolla,-0.0527,pp,,weight x sniim_change
+
+sniim_change,2022,Calabacita (Calabacita Italiana),4.52,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",34,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2022,Calabacita,0.0061,pp,,weight x sniim_change
+
+sniim_change,2022,Papa y otros tuberculos (Papa Alpha),0.18,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",43,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2022,Papa y otros tuberculos,0.0006,pp,,weight x sniim_change
+
+sniim_change,2022,Limon (Limon s/semilla),-2.23,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2022,Limon,-0.0026,pp,,weight x sniim_change
+
+sniim_change,2022,Naranja (Naranja Valencia mediana),2.31,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",25,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2022,Naranja,0.0031,pp,,weight x sniim_change
+
+sniim_change,2022,Platanos (Platano Tabasco),-6.74,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2022,Platanos,-0.0140,pp,,weight x sniim_change
+
+sniim_change,2022,Aguacate (Aguacate Hass),-2.42,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",41,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2022,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2022,Aguacate,-0.0030,pp,,weight x sniim_change
+
+sniim_change,2023,Jitomate (Tomate Saladette),-0.82,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",56,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2023,Jitomate,-0.0057,pp,,weight x sniim_change
+
+sniim_change,2023,Tomate verde (Tomate Verde),6.34,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",42,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2023,Tomate verde,0.0105,pp,,weight x sniim_change
+
+sniim_change,2023,Chile serrano (Chile Serrano),-2.48,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2023,Chile serrano,-0.0023,pp,,weight x sniim_change
+
+sniim_change,2023,Chile poblano (Chile Poblano),-1.82,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2023,Chile poblano,-0.0007,pp,,weight x sniim_change
+
+sniim_change,2023,Cebolla (Cebolla Bola),0.14,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",28,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2023,Cebolla,0.0005,pp,,weight x sniim_change
+
+sniim_change,2023,Calabacita (Calabacita Italiana),2.03,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",34,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2023,Calabacita,0.0027,pp,,weight x sniim_change
+
+sniim_change,2023,Papa y otros tuberculos (Papa Alpha),-1.26,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",43,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2023,Papa y otros tuberculos,-0.0044,pp,,weight x sniim_change
+
+sniim_change,2023,Limon (Limon s/semilla),-15.73,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",25,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2023,Limon,-0.0181,pp,,weight x sniim_change
+
+sniim_change,2023,Naranja (Naranja Valencia mediana),-1.88,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",26,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2023,Naranja,-0.0025,pp,,weight x sniim_change
+
+sniim_change,2023,Platanos (Platano Tabasco),-1.88,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",24,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2023,Platanos,-0.0039,pp,,weight x sniim_change
+
+sniim_change,2023,Aguacate (Aguacate Hass),-7.99,"% Nov 16-30 (last trading day with data) vs Nov 1-15, matched-series geometric mean",42,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2023,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2023,Aguacate,-0.0100,pp,,weight x sniim_change
+
+sniim_change,2024,Jitomate (Tomate Saladette),-9.03,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",51,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2024,Jitomate,-0.0621,pp,,weight x sniim_change
+
+sniim_change,2024,Tomate verde (Tomate Verde),-7.71,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2024,Tomate verde,-0.0128,pp,,weight x sniim_change
+
+sniim_change,2024,Chile serrano (Chile Serrano),-13.04,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2024,Chile serrano,-0.0121,pp,,weight x sniim_change
+
+sniim_change,2024,Chile poblano (Chile Poblano),-8.85,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2024,Chile poblano,-0.0036,pp,,weight x sniim_change
+
+sniim_change,2024,Cebolla (Cebolla Bola),4.62,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",26,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2024,Cebolla,0.0170,pp,,weight x sniim_change
+
+sniim_change,2024,Calabacita (Calabacita Italiana),1.81,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",33,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2024,Calabacita,0.0025,pp,,weight x sniim_change
+
+sniim_change,2024,Papa y otros tuberculos (Papa Alpha),-2.41,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",43,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2024,Papa y otros tuberculos,-0.0084,pp,,weight x sniim_change
+
+sniim_change,2024,Limon (Limon s/semilla),-12.92,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",24,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2024,Limon,-0.0148,pp,,weight x sniim_change
+
+sniim_change,2024,Naranja (Naranja Valencia mediana),-1.74,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",27,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2024,Naranja,-0.0023,pp,,weight x sniim_change
+
+sniim_change,2024,Platanos (Platano Tabasco),-6.09,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",24,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2024,Platanos,-0.0126,pp,,weight x sniim_change
+
+sniim_change,2024,Aguacate (Aguacate Hass),-2.58,"% Nov 16-29 (last trading day with data) vs Nov 1-15, matched-series geometric mean",43,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2024,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2024,Aguacate,-0.0032,pp,,weight x sniim_change
+
+sniim_change,2025,Jitomate (Tomate Saladette),23.94,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",50,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2025,Jitomate,0.1646,pp,,weight x sniim_change
+
+sniim_change,2025,Tomate verde (Tomate Verde),9.82,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2025,Tomate verde,0.0162,pp,,weight x sniim_change
+
+sniim_change,2025,Chile serrano (Chile Serrano),21.44,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",37,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2025,Chile serrano,0.0199,pp,,weight x sniim_change
+
+sniim_change,2025,Chile poblano (Chile Poblano),-1.25,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",36,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2025,Chile poblano,-0.0005,pp,,weight x sniim_change
+
+sniim_change,2025,Cebolla (Cebolla Bola),-0.63,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",26,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2025,Cebolla,-0.0023,pp,,weight x sniim_change
+
+sniim_change,2025,Calabacita (Calabacita Italiana),15.56,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",33,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2025,Calabacita,0.0211,pp,,weight x sniim_change
+
+sniim_change,2025,Papa y otros tuberculos (Papa Alpha),1.23,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2025,Papa y otros tuberculos,0.0043,pp,,weight x sniim_change
+
+sniim_change,2025,Limon (Limon s/semilla),-2.42,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2025,Limon,-0.0028,pp,,weight x sniim_change
+
+sniim_change,2025,Naranja (Naranja Valencia mediana),-1.26,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",25,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2025,Naranja,-0.0017,pp,,weight x sniim_change
+
+sniim_change,2025,Platanos (Platano Tabasco),-3.01,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2025,Platanos,-0.0062,pp,,weight x sniim_change
+
+sniim_change,2025,Aguacate (Aguacate Hass),5.15,"% Nov 16-28 (last trading day with data) vs Nov 1-15, matched-series geometric mean",41,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2025,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2025,Aguacate,0.0064,pp,,weight x sniim_change
+
+sniim_change,2026,Jitomate (Tomate Saladette),1.96,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",50,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Jitomate,0.006874,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.199 / variation 28.95
+
+implied_incidence,2026,Jitomate,0.0135,pp,,weight x sniim_change
+
+sniim_change,2026,Tomate verde (Tomate Verde),14.83,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Tomate verde,0.001654,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.065 / variation 39.31
+
+implied_incidence,2026,Tomate verde,0.0245,pp,,weight x sniim_change
+
+sniim_change,2026,Chile serrano (Chile Serrano),15.29,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",37,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Chile serrano,0.000930,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.016 / variation 17.2
+
+implied_incidence,2026,Chile serrano,0.0142,pp,,weight x sniim_change
+
+sniim_change,2026,Chile poblano (Chile Poblano),1.60,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",36,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Chile poblano,0.000408,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence 0.011 / variation 26.97
+
+implied_incidence,2026,Chile poblano,0.0007,pp,,weight x sniim_change
+
+sniim_change,2026,Cebolla (Cebolla Bola),-4.00,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",25,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Cebolla,0.003673,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.062 / variation -16.88
+
+implied_incidence,2026,Cebolla,-0.0147,pp,,weight x sniim_change
+
+sniim_change,2026,Calabacita (Calabacita Italiana),2.22,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",33,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Calabacita,0.001355,pp of INPC per 1% change,,INEGI bulletin 701/26 Cuadro 2: incidence -0.016 / variation -11.81
+
+implied_incidence,2026,Calabacita,0.0030,pp,,weight x sniim_change
+
+sniim_change,2026,Papa y otros tuberculos (Papa Alpha),6.11,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",40,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Papa y otros tuberculos,0.003498,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.022 / variation -6.29
+
+implied_incidence,2026,Papa y otros tuberculos,0.0214,pp,,weight x sniim_change
+
+sniim_change,2026,Limon (Limon s/semilla),14.48,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",21,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Limon,0.001149,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.019 / variation -16.53
+
+implied_incidence,2026,Limon,0.0166,pp,,weight x sniim_change
+
+sniim_change,2026,Naranja (Naranja Valencia mediana),-5.31,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",23,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Naranja,0.001348,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.012 / variation -8.9
+
+implied_incidence,2026,Naranja,-0.0072,pp,,weight x sniim_change
+
+sniim_change,2026,Platanos (Platano Tabasco),1.38,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",21,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Platanos,0.002070,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.01 / variation -4.83
+
+implied_incidence,2026,Platanos,0.0029,pp,,weight x sniim_change
+
+sniim_change,2026,Aguacate (Aguacate Hass),2.01,"% Nov 16-27 (last trading day with data) vs Nov 1-15, matched-series geometric mean",39,"SNIIM ResultadosConsultaFechaFrutasYHortalizas.aspx, all markets, precio frecuente MXN/kg"
+
+weight,2026,Aguacate,0.001250,pp of INPC per 1% change,,INEGI bulletin 684/26 Cuadro 2: incidence -0.009 / variation -7.2
+
+implied_incidence,2026,Aguacate,0.0025,pp,,weight x sniim_change
+
+composite,2018,sum of implied incidences (11 generics),0.215,pp,,computed
+
+inegi_headline_q2nov,2018,INPC 2nd half Nov vs 1st half Nov,0.33,%,,INEGI monthly INPC bulletin for November 2018 (published December 2018)
+
+composite,2019,sum of implied incidences (11 generics),0.056,pp,,computed
+
+inegi_headline_q2nov,2019,INPC 2nd half Nov vs 1st half Nov,0.09,%,,INEGI monthly INPC bulletin for November 2019 (published December 2019)
+
+composite,2020,sum of implied incidences (11 generics),-0.086,pp,,computed
+
+inegi_headline_q2nov,2020,INPC 2nd half Nov vs 1st half Nov,-0.1,%,,INEGI monthly INPC bulletin for November 2020 (published December 2020)
+
+composite,2021,sum of implied incidences (11 generics),0.252,pp,,computed
+
+inegi_headline_q2nov,2021,INPC 2nd half Nov vs 1st half Nov,0.51,%,,INEGI monthly INPC bulletin for November 2021 (published December 2021)
+
+composite,2022,sum of implied incidences (11 generics),-0.059,pp,,computed
+
+inegi_headline_q2nov,2022,INPC 2nd half Nov vs 1st half Nov,-0.11,%,,INEGI monthly INPC bulletin for November 2022 (published December 2022)
+
+composite,2023,sum of implied incidences (11 generics),-0.034,pp,,computed
+
+inegi_headline_q2nov,2023,INPC 2nd half Nov vs 1st half Nov,-0.1,%,,INEGI monthly INPC bulletin for November 2023 (published December 2023)
+
+composite,2024,sum of implied incidences (11 generics),-0.113,pp,,computed
+
+inegi_headline_q2nov,2024,INPC 2nd half Nov vs 1st half Nov,-0.12,%,,INEGI monthly INPC bulletin for November 2024 (published December 2024)
+
+composite,2025,sum of implied incidences (11 generics),0.219,pp,,computed
+
+inegi_headline_q2nov,2025,INPC 2nd half Nov vs 1st half Nov,0.24,%,,INEGI monthly INPC bulletin for November 2025 (published December 2025)
+
+composite,2026,sum of implied incidences (11 generics),0.077,pp,,computed
+
+ols,2018-2025,headline = a + b*composite,a=0.005 b=1.546 r=0.96 resid_se=0.071,,8,computed
+
+ols_fit_2026,2026,fitted 2nd-half Nov 2026 headline change,0.125,%,,computed
+

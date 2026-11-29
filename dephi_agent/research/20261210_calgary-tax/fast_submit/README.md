@@ -1,0 +1,9 @@
+# Fast submit: Calgary 2027 tax increase <= 10.0% (0xa0dc997a…)
+
+- Decisive record: the City newsroom release "Council approves 2027-2030 Budget …" (newsroom.calgary.ca, same day as the final vote; 2026 one came out 17:34 MST on vote day). It must give the city-wide "tax revenue increase for existing properties". Typical-residential %, Global/CBC roundings and mid-debate tallies do not count.
+- Expected vote: Council sitting 2026-11-30 09:30 to 12-04 23:55 MST (eScribe Id 9b336bb6…); final vote most likely 12-02 to 12-04 MST (16:30 UTC to about 06:00 UTC next day). Budget item stays open to 12-31, so a slip is possible; evidence cutoff is 2026-12-10 07:00 UTC.
+- Hand checks on vote days (single manual reads; calgary.ca terms ban robots, eScribe PDFs are behind Cloudflare, do not bypass): livestream https://video.isilive.ca/calgary/live.html (Calgary.ca/WatchLive) for the vote; https://newsroom.calgary.ca/city-news-releases/ for the release; later https://www.calgary.ca/our-finances/2027-budget.html and the eScribe minutes HTML (Meeting.aspx?Id=92e1e45e-…&Agenda=PostMinutes).
+- Run (no network): `python -I fill.py --pct 9.8 --vote-time <UTC Z> --published <release UTC Z> --url <release> --title "<headline>" --quote "<sentence with existing-properties %>" --figure existing [--vote 10-5] [--typical X]`.
+- Output `SEND YES` (<= 10.0) or `SEND NO` (> 10.0), compared exactly as stated (10.04 is No). Note goes to `submissions/<UTC YYYYMMDD>_calgary-tax/note_final.txt`; then run the printed commands in order and stop if freshness says STALE.
+- `NO SEND`: wrong figure type, quote lacks "existing propert…" or the number, vote outside the window, or past the cutoff. WARNING lines (non-City host, within 0.1 pp of 10.0) need a look before sending.
+- Test: `python -I fill.py --test` (2026 adjustment, City release 1.6%) -> `test_output.txt`, `test_note_final.txt`. Never submits, never reads `.env`.

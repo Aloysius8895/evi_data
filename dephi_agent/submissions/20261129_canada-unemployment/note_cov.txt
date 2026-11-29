@@ -1,0 +1,16 @@
+Fact and date:
+Statistics Canada's Labour Force Survey for October 2026 (The Daily, Table 1, published 2026-11-06, read 2026-11-29 05:42 UTC) gives, for Canada, 15 years and over, seasonally adjusted: unemployment 1,507.7 thousand and labour force 22,607.7 thousand, published unemployment rate 6.7%; the standard error of the month-to-month change in unemployment is 28.8 thousand. Computed from those two levels, the unrounded October rate is 6.669%, so a published November rate of 6.8% needs an unrounded rate of at least 6.75%, a rise of 0.081 percentage point, or about 18.3 thousand more unemployed with an unchanged labour force.
+
+Source:
+Statistics Canada, The Daily, "Labour Force Survey, October 2026", Table 1 "Labour force characteristics by age group and gender, seasonally adjusted": https://www150.statcan.gc.ca/n1/daily-quotidien/261106/t001a-eng.htm (page "Date modified: 2026-11-06").
+Rows quoted: "Labour force | 22,579.7 | 22,607.7 | 33.5 | 28.0"; "Unemployment | 1,474.9 | 1,507.7 | 28.8 | 32.8"; "Unemployment rate | 6.5 | 6.7 | 0.1 | 0.2". Column 3 is Table note 2, "Average standard error of change between two consecutive months". Table 14-10-0287-01 metadata states that rates are "rounded to the nearest tenth".
+
+Relevance and direction:
+The market resolves Yes if the seasonally adjusted Canada-wide November 2026 rate in the 2026-12-04 Labour Force Survey release is 6.8% or higher, and No if it is lower than 6.8%. The October base sits 0.081 point below the 6.75% rounding line. This points to No.
+
+Working:
+- Unrounded October rate: 1,507.7 / 22,607.7 = 6.669%. September: 1,474.9 / 22,579.7 = 6.532%.
+- Break-even: 0.0675 x 22,607.7 - 1,507.7 = 18.3 thousand. 18.3 / 28.8 = 0.64 of the published standard error of the monthly change.
+- Revision check (The Daily, 63 LFS releases, August 2021 to October 2026 data): the previous month's unemployment and labour force in Table 1 equalled that month's first release in 58 of 63; the 5 exceptions were the February releases after the annual January revisions (2022-02-04, 2023-02-10, 2024-02-09, 2025-02-07, 2026-02-06). The 2026-12-04 release is not a February release.
+- Analog months, table 14-10-0287-01, current vintage, month pairs touching March 2020 to December 2021 excluded: when the unrounded rate sat 0.075 point or more below the next rounding line, the next month's published rate was at least 0.1 point higher in 40 of 137 months (29%) in 1976-2019 and 8 of 23 (35%) in 2022-2026.
+- Against No: in first-release data from April 2022 to October 2026, 21 of 55 monthly changes (38%) were +0.081 point or more.

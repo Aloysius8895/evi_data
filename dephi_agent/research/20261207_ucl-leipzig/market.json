@@ -1,0 +1,25 @@
+{
+ "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
+ "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
+ "delphiUrl": "https://delphi.fyi/market/7b9dedcd-6ef7-4d75-b359-8933e38fb39a",
+ "category": "niche_communities",
+ "marketTier": "B",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.520312,
+  "no": 0.479688
+ },
+ "closesAt": "2026-12-09T23:30:00.000Z",
+ "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
+ "dataSources": [
+  "https://www.uefa.com/uefachampionsleague/standings/"
+ ],
+ "settled": null,
+ "categoryLabel": "Niche communities"
+}

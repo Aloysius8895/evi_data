@@ -1,0 +1,9 @@
+The Node.js release feed https://nodejs.org/dist/index.json (read 2026-11-28T22:18:59Z) contains an entry with version "v26.13.1" and date "2026-11-10", lts "Lithium". The entry was already present in the copy read 2026-11-26 18:19 UTC.
+
+Source: https://nodejs.org/dist/index.json
+Fields quoted from that entry (files list omitted): {"version":"v26.13.1","date":"2026-11-10","npm":"11.20.0","v8":"14.6.202.34","modules":"147","lts":"Lithium","security":true}
+The nodejs/node GitHub release "2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95" has published_at 2026-11-11T16:44:25Z (https://github.com/nodejs/node/releases/tag/v26.13.1). https://nodejs.org/dist/latest/SHASUMS256.txt lists node-v26.13.1 files, Last-Modified 2026-11-11T16:41:01Z.
+
+Relevance to the criteria: the Yes condition needs an index.json entry whose version is "v26.13.1" or a higher v26.x.x (or a later major), whose date is on or before "2026-12-11", and which first appears in the feed strictly after 2026-11-09T00:00:00.000Z. This entry meets the version and date conditions; it was already present in the copy read 2026-11-26 18:19 UTC. It points to Yes.
+
+Calculation: v26.13.1 gives (26, 13, 1); the threshold v26.13.1 gives (26, 13, 1); compared as (major, minor, patch), (26, 13, 1) = (26, 13, 1). The entry date 2026-11-10 is 31 days before 2026-12-11.

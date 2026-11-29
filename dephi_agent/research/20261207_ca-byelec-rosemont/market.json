@@ -1,0 +1,26 @@
+{
+ "address": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
+ "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
+ "delphiUrl": "https://delphi.fyi/market/ad3f4cb6-35f6-4b1f-85f0-2ef040737052",
+ "category": "votes_government",
+ "marketTier": "A",
+ "wave": 2,
+ "status": "open",
+ "odds": {
+  "yes": 0.411433,
+  "no": 0.588567
+ },
+ "closesAt": "2026-12-08T02:00:00.000Z",
+ "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+ "pots": {
+  "judgement": "20000000",
+  "settlement": "30000000"
+ },
+ "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie confirm that Pierre Céré (NDP) received the highest number of valid votes and was declared elected, with those results reported strictly after 2026-11-27T16:20:22.164Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie are available within the same window and confirm that Pierre Céré (NDP) did not receive the highest number of valid votes and was not declared elected.",
+ "dataSources": [
+  "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+  "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+ ],
+ "settled": null,
+ "categoryLabel": "Votes and government"
+}

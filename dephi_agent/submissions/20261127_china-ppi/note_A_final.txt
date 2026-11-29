@@ -1,0 +1,14 @@
+NBS's ten-day release for November 11-20, 2026 (published 2026-11-24 09:30 Beijing time) says: "In mid-November 2026, according to the monitoring of market prices of 50 kinds of important means of production under 9 categories in the national circulation field, the prices of 11 products increased, 38 kinds decreased, and one kind remained flat compared with those in early November 2026." Averaged over November 1-20, the 50 prices were -2.36 log points (-2.33%) from their October average: chemicals -6.40 (-6.2%), non-ferrous metals -1.72 (-1.7%), ferrous metals -1.25 (-1.2%), oil and gas -0.33 (-0.3%), coal -0.15 (-0.1%). On the 2024-2026 link between this survey and NBS's PPI, that gives a November PPI of -0.41% month on month and 5.2% year on year; 6.0% needs at least +0.34% month on month.
+
+Source: National Bureau of Statistics, "Market Prices of Important Means of Production in Circulation, November 11-20, 2026", read 2026-11-26 16:12 UTC: https://www.stats.gov.cn/english/PressRelease/202611/t20261123_1965936.html
+The attached CSV has every product price used (with the November 1-10 release of 2026-11-14 and the October 11-20 and 21-31 releases; NBS issued no October 1-10 release), the monthly index and NBS PPI series, all 84 ten-day average changes since June 2024, and each release URL (October 2026 PPI +5.7% y/y, +0.7% m/m; November 2025 +0.1% m/m).
+
+Relevance and direction: The market resolves Yes only if the NBS November 2026 PPI year-on-year figure in the 9 December release is 6.0% or higher. This points to No.
+
+Working (log points = 100 x ln change; % = exp(log points/100) - 1):
+1) y/y(Nov) = 1.057 x (1 + m) / 1.001 - 1 reaches 5.95% (prints 6.0) when m >= 0.34% (0.24% to 0.43% with input rounding). On published figures this identity matches NBS's y/y with error SD 0.07 pt (largest 0.18), 2024-02 to 2026-10.
+2) X(M) = mean over products of 100 x ln(average price in M / average price in M-1); month M uses its first two ten-day periods, as for every past month.
+3) 2024-08 to 2026-10 (n=27): PPI m/m = 0.038 + 0.177 x X(M) + 0.141 x X(M-1); R-squared 0.87, residual SD 0.22 pt, rolling out-of-sample RMSE 0.27 pt (15 months, largest under-prediction +0.50). It fits October's +0.7% at +0.76% after September's X of +5.42.
+4) November: X = -2.36, X(October) = -0.20 -> m/m -0.41%, y/y 5.16%; the break-even is 0.75 pt higher (2.7 x the combined SD of 0.28). Variants (no farm products; equal category weights; no lag) give m/m -0.51% to -0.26%, y/y 5.1% to 5.3%.
+5) For the full-month model to reach +0.34%, every November 21-30 price would have to be about 15% above November 11-20; the largest rise among the 84 ten-day average changes in the CSV is +3.46 log points (+3.5%, March 1-10, 2026).
+NBS notes that these market prices include circulation costs and can diverge from producer prices for a time.

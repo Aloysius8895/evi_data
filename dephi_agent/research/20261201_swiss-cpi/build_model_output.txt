@@ -1,0 +1,87 @@
+threshold: Nov index >= 101.5632; m/m >= -0.1171%
+oil contribution high: -0.0990 pp
+oil contribution central: -0.1507 pp
+oil contribution low: -0.1981 pp
+heating oil Nov vs Oct: {'low': -0.05202979730900281, 'central': -0.035483399151674644, 'high': -0.013275130060396045}
+fuel: {'BF95': {'low': -0.08920187793427226, 'central': -0.06924882629107981, 'high': -0.04929577464788737}, 'Diesel': {'low': -0.04536082474226799, 'central': -0.03608247422680411, 'high': -0.026804123711340222}}
+2008-2025 oil=high    rent_hist  trend=False: 4/18 analog years print >= 1.6
+2008-2025 oil=high    rent_hist  trend=True : 4/18 analog years print >= 1.6
+2008-2025 oil=high    rent+0.22  trend=False: 4/18 analog years print >= 1.6
+2008-2025 oil=high    rent+0.22  trend=True : 6/18 analog years print >= 1.6
+2008-2025 oil=high    rent+0.45  trend=False: 5/18 analog years print >= 1.6
+2008-2025 oil=high    rent+0.45  trend=True : 6/18 analog years print >= 1.6
+2008-2025 oil=high    rent+0.70  trend=False: 9/18 analog years print >= 1.6
+2008-2025 oil=high    rent+0.70  trend=True : 8/18 analog years print >= 1.6
+2008-2025 oil=central rent_hist  trend=False: 4/18 analog years print >= 1.6
+2008-2025 oil=central rent_hist  trend=True : 4/18 analog years print >= 1.6
+2008-2025 oil=central rent+0.22  trend=False: 3/18 analog years print >= 1.6
+2008-2025 oil=central rent+0.22  trend=True : 5/18 analog years print >= 1.6
+2008-2025 oil=central rent+0.45  trend=False: 4/18 analog years print >= 1.6
+2008-2025 oil=central rent+0.45  trend=True : 6/18 analog years print >= 1.6
+2008-2025 oil=central rent+0.70  trend=False: 5/18 analog years print >= 1.6
+2008-2025 oil=central rent+0.70  trend=True : 6/18 analog years print >= 1.6
+2008-2025 oil=low     rent_hist  trend=False: 2/18 analog years print >= 1.6
+2008-2025 oil=low     rent_hist  trend=True : 3/18 analog years print >= 1.6
+2008-2025 oil=low     rent+0.22  trend=False: 1/18 analog years print >= 1.6
+2008-2025 oil=low     rent+0.22  trend=True : 3/18 analog years print >= 1.6
+2008-2025 oil=low     rent+0.45  trend=False: 3/18 analog years print >= 1.6
+2008-2025 oil=low     rent+0.45  trend=True : 5/18 analog years print >= 1.6
+2008-2025 oil=low     rent+0.70  trend=False: 4/18 analog years print >= 1.6
+2008-2025 oil=low     rent+0.70  trend=True : 6/18 analog years print >= 1.6
+2016-2025 oil=high    rent_hist  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=high    rent_hist  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=high    rent+0.22  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=high    rent+0.22  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=high    rent+0.45  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=high    rent+0.45  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=high    rent+0.70  trend=False: 3/10 analog years print >= 1.6
+2016-2025 oil=high    rent+0.70  trend=True : 2/10 analog years print >= 1.6
+2016-2025 oil=central rent_hist  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=central rent_hist  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=central rent+0.22  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=central rent+0.22  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=central rent+0.45  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=central rent+0.45  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=central rent+0.70  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=central rent+0.70  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent_hist  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent_hist  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent+0.22  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent+0.22  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent+0.45  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent+0.45  trend=True : 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent+0.70  trend=False: 0/10 analog years print >= 1.6
+2016-2025 oil=low     rent+0.70  trend=True : 0/10 analog years print >= 1.6
+2021-2025 oil=high    rent_hist  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=high    rent_hist  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=high    rent+0.22  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=high    rent+0.22  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=high    rent+0.45  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=high    rent+0.45  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=high    rent+0.70  trend=False: 2/5 analog years print >= 1.6
+2021-2025 oil=high    rent+0.70  trend=True : 1/5 analog years print >= 1.6
+2021-2025 oil=central rent_hist  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=central rent_hist  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=central rent+0.22  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=central rent+0.22  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=central rent+0.45  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=central rent+0.45  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=central rent+0.70  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=central rent+0.70  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent_hist  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent_hist  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent+0.22  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent+0.22  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent+0.45  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent+0.45  trend=True : 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent+0.70  trend=False: 0/5 analog years print >= 1.6
+2021-2025 oil=low     rent+0.70  trend=True : 0/5 analog years print >= 1.6
+all variants: 110/432
+2016-2025: 5/240 variants print >= 1.6; Nov y/y range 1.02..1.60; hits: [(2017, 'high', 'rent+0.70', False), (2017, 'high', 'rent+0.70', True), (2021, 'high', 'rent+0.70', False), (2021, 'high', 'rent+0.70', True), (2022, 'high', 'rent+0.70', False)]
+2008-2015: 105/192 variants print >= 1.6; Nov y/y range 1.15..1.84; hits: [(2009, 'central', 'rent+0.22', False), (2009, 'central', 'rent+0.22', True), (2009, 'central', 'rent+0.45', False), (2009, 'central', 'rent+0.45', True), (2009, 'central', 'rent+0.70', False), (2009, 'central', 'rent+0.70', True), (2009, 'central', 'rent_hist', False), (2009, 'central', 'rent_hist', True), (2009, 'high', 'rent+0.22', False), (2009, 'high', 'rent+0.22', True), (2009, 'high', 'rent+0.45', False), (2009, 'high', 'rent+0.45', True)]
+2008-2025: 110/432 variants print >= 1.6; Nov y/y range 1.02..1.84; hits: [(2009, 'central', 'rent+0.22', False), (2009, 'central', 'rent+0.22', True), (2009, 'central', 'rent+0.45', False), (2009, 'central', 'rent+0.45', True), (2009, 'central', 'rent+0.70', False), (2009, 'central', 'rent+0.70', True), (2009, 'central', 'rent_hist', False), (2009, 'central', 'rent_hist', True), (2009, 'high', 'rent+0.22', False), (2009, 'high', 'rent+0.22', True), (2009, 'high', 'rent+0.45', False), (2009, 'high', 'rent+0.45', True)]
+pure analog 2016-2025: 3/10 years with m/m >= -0.117
+pure analog 2008-2025: 7/18 years with m/m >= -0.117
+gas +5%: max y/y 1.625, 17/240 variants >= 1.6 (2016-2025)
+gas +10%: max y/y 1.654, 26/240 variants >= 1.6 (2016-2025)
+-> C:\maven\Trading\Evidence Mining\dephi_agent\research\20261201_swiss-cpi\..\..\submissions\20261126_swiss-cpi\swiss_cpi_nov2026_working.csv

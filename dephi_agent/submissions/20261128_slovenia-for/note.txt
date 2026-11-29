@@ -1,0 +1,22 @@
+Fact and dates
+At Slovenia's previous legislative referendum, on 11 October 2026 (amendment to the Parliamentary Inquiry Act, ZPPre-B), both published pre-vote polls put the law ahead, but the official count put it behind. Mediana for 24ur.com (published 26 Sep 2026) had 36.9% for, 28.8% against and 27.5% undecided. Episcenter for Info360 (fieldwork 29 Sep to 6 Oct 2026, n=706, published 7 Oct) had 54.3% for, 37.0% against and 8.7% undecided. The State Election Commission (DVK) final count, adopted 29 Oct 2026, was FOR 449,824 (48.64% of valid votes) and AGAINST 474,950 (51.36%), with turnout 54.80%. ZPPre-B was a law of the Jansa-led coalition. Svoboda, Levica, SD and Vesna backed the signature drive against it.
+ZIURS has the same alignment. It is a coalition law, and on 6 Nov 2026 the leaders of Svoboda, SD and Levica called on voters to reject it. The two ZIURS polls published on 25 Nov 2026 are Mediana for POP TV (16 to 19 Nov, n=721), with 39% for, 38.6% against and 22.3% undecided, and Ninamedia for Dnevnik (16 to 18 Nov, n=700), with 36.8% for and 48.3% against among respondents who intend to vote.
+
+Original sources
+- DVK, final result of the 11 Oct 2026 referendums (29 Oct 2026): https://www.dvk-rs.si/novica/ugotovitev-koncnega-izida-referendumov-ki-so-bili-11-oktobra-2026/
+- Mediana / 24ur.com, 26 Sep 2026: https://www.24ur.com/novice/slovenija/pri-vseh-stirih-vprasanjih-vec-tistih-ki-bi-glasovali-za.html
+- Episcenter / Info360, via STA on N1, 7 Oct 2026: https://n1info.si/novice/slovenija/anketa-pred-referendumi-vladni-koaliciji-se-obeta-zmaga-pri-vseh-stirih-vprasanjih/
+- ZIURS polls: Siol, 25 Nov 2026 (Mediana and Ninamedia side by side): https://siol.net/novice/slovenija/primerjava-javnomnenjskih-raziskav-pred-referendumom-o-interventnem-zakonu-707201 ; Vecer/STA, 25 Nov 2026 (Ninamedia): https://vecer.com/slovenija/anketa-interventni-zakon-10500909
+- Opposition call to reject ZIURS, N1, 6 Nov 2026: https://n1info.si/novice/slovenija/opozicija-poziva-k-zavrnitvi-interventnega-zakona-v-primeru-zmage-desne-strani-bodo-ljudje-placali-ceno/
+All pages were read on 28 Nov 2026. The attached CSV lists each poll, its fieldwork dates and its URL.
+
+Relation to the resolution criteria
+The market resolves "Yes" only if FOR is more than 50% of valid votes in DVK's election-night results. On 11 Oct 2026 the coalition law polled above 50% among decided respondents with both pollsters and received 48.64% of valid votes. Of the two current ZIURS polls, one is at about 50% among decided respondents and the other is below 50%. This points toward "No, <=50% FOR".
+
+Calculation
+FOR share of decided respondents = for / (for + against).
+- ZPPre-B, Mediana: 36.9 / (36.9 + 28.8) = 56.16%. The result was 48.64%, so the poll was 7.52 points too high.
+- ZPPre-B, Episcenter: 54.3 / (54.3 + 37.0) = 59.47%. The poll was 10.83 points too high.
+- ZIURS, Mediana: 39 / (39 + 38.6) = 50.26%. Siol's article also prints the against figure once as 36.8, which gives 51.45%.
+- ZIURS, Ninamedia: 36.8 / (36.8 + 48.3) = 43.24%.
+If the ZIURS polls are off by the same 7.52 to 10.83 points, FOR would be 39.4% to 42.7% (Mediana) and 32.4% to 35.7% (Ninamedia). Both ranges are below the 50% line.

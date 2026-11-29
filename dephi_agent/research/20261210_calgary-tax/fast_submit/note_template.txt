@@ -1,0 +1,14 @@
+1) Fact and date
+On {vote_local} Calgary time ({vote_utc} UTC) Calgary City Council approved the {budget_name}{vote_clause}. The City of Calgary release "{release_title}", published {release_utc} UTC, gives the approved {tax_year} tax revenue increase for existing properties as {pct_str} per cent. The figure proposed when deliberations began was {proposed_str} per cent.
+
+2) Source
+{source_name}, "{release_title}" ({release_utc} UTC): {url}
+Quoted text: "{quote}"
+
+3) Relevance to the resolution criteria
+The market resolves Yes if Council approves a {tax_year} municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after {win_start} and at or before {win_end}; it resolves No if the approved increase is greater than 10.0%. The quoted figure is the existing-properties revenue figure named in the criteria{typical_clause}. The approval at {vote_utc} UTC is inside that window.
+
+4) Calculation
+Approved increase from existing properties: {pct_str}%. Threshold: 10.0%.
+{pct_str} {cmp} 10.0, which meets the {side} condition.
+Change from the proposal: {pct_str} - {proposed_str} = {delta} percentage points.
