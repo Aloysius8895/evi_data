@@ -1,0 +1,4 @@
+[
+ {"market": "example-1", "label": "fed-rate-decision", "query": "\"Federal Reserve\" \"interest rate\" decision"},
+ {"market": "example-2", "label": "uk-gdp-release", "query": "\"ONS\" \"GDP\" monthly estimate"}
+]
